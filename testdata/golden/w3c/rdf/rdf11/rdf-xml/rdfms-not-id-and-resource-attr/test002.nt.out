@@ -1,0 +1,2 @@
+<http://example.org/object#uriRef> <http://example.org/prop2> "val" .
+_:b0 <http://example.org/prop1> <http://example.org/object#uriRef> .

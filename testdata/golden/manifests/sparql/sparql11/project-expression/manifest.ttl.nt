@@ -1,0 +1,74 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Project Expression" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Expression is equality" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp01.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Expression raise an error" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp02.rq> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reuse a project expression variable in select" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp03.rq> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp03.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b9 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reuse a project expression variable in order by" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp04.rq> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp04.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp04.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Expression may return no value" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp05.rq> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp05.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b11 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp05.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Expression has undefined variable" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp06.rq> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp06.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b12 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp06.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Expression has variable that may be unbound" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_3> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp07.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp07.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/project-expression/manifest#projexp07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp07.srx> .

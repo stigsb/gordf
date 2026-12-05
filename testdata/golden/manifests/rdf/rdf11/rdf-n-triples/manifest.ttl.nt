@@ -1,0 +1,425 @@
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "N-Triples tests" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-01> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-01> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-02> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-03> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-04> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-01> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-02> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-03> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-01> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-02> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-03> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-01> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-02> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-03> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-01> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-02> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-01> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-02> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-03> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-04> .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-05> .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-06> .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b23 .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-07> .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-08> .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-09> .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-prefix-01> .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-base-01> .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-01> .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b29 .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-02> .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b30 .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-01> .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b31 .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-02> .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b32 .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-lang-01> .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b33 .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-01> .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b34 .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-02> .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b35 .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-03> .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b36 .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-01> .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b37 .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-02> .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b38 .
+_:b39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-03> .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b39 .
+_:b40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-04> .
+_:b39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b40 .
+_:b41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-05> .
+_:b40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b41 .
+_:b42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-06> .
+_:b41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b42 .
+_:b43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-07> .
+_:b42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b43 .
+_:b44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-01> .
+_:b43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b44 .
+_:b45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-02> .
+_:b44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b45 .
+_:b46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-03> .
+_:b45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b46 .
+_:b47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-subm-01> .
+_:b46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b47 .
+_:b48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#comment_following_triple> .
+_:b47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b48 .
+_:b49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal> .
+_:b48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b49 .
+_:b50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_controls> .
+_:b49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b50 .
+_:b51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_punctuation> .
+_:b50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b51 .
+_:b52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_ascii_boundaries> .
+_:b51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b52 .
+_:b53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_dquotes> .
+_:b52 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b53 .
+_:b54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_squotes> .
+_:b53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b54 .
+_:b55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_BACKSPACE> .
+_:b54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b55 .
+_:b56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CARRIAGE_RETURN> .
+_:b55 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b56 .
+_:b57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CHARACTER_TABULATION> .
+_:b56 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b57 .
+_:b58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_dquote> .
+_:b57 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b58 .
+_:b59 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_FORM_FEED> .
+_:b58 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b59 .
+_:b60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_LINE_FEED> .
+_:b59 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b60 .
+_:b61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape4> .
+_:b60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b61 .
+_:b62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape8> .
+_:b61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b62 .
+_:b63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS> .
+_:b62 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b63 .
+_:b64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS2> .
+_:b63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b64 .
+_:b65 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_squote> .
+_:b64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b65 .
+_:b66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_UTF8_boundaries> .
+_:b65 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b66 .
+_:b67 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#langtagged_string> .
+_:b66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b67 .
+_:b68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#lantag_with_subtag> .
+_:b67 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b68 .
+_:b69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#minimal_whitespace> .
+_:b68 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b69 .
+_:b69 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-file-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Empty file" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-file-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-file-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-02> <http://www.w3.org/2000/01/rdf-schema#comment> "Only comment" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-file-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-file-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-03> <http://www.w3.org/2000/01/rdf-schema#comment> "One comment, one empty line" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-file-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-file-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-uri-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Only IRIs" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-uri-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-uri-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-02> <http://www.w3.org/2000/01/rdf-schema#comment> "IRIs with Unicode escape" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-uri-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-uri-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-03> <http://www.w3.org/2000/01/rdf-schema#comment> "IRIs with long Unicode escape" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-uri-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-uri-04" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-04> <http://www.w3.org/2000/01/rdf-schema#comment> "Legal IRIs" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-uri-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-uri-04.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-string-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-01> <http://www.w3.org/2000/01/rdf-schema#comment> "string literal" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-string-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-string-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-02> <http://www.w3.org/2000/01/rdf-schema#comment> "langString literal" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-string-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-string-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-03> <http://www.w3.org/2000/01/rdf-schema#comment> "langString literal with region" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-string-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-string-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-str-esc-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-01> <http://www.w3.org/2000/01/rdf-schema#comment> "string literal with escaped newline" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-str-esc-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-str-esc-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-02> <http://www.w3.org/2000/01/rdf-schema#comment> "string literal with Unicode escape" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-str-esc-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-str-esc-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-03> <http://www.w3.org/2000/01/rdf-schema#comment> "string literal with long Unicode escape" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-str-esc-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-str-esc-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bnode-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-01> <http://www.w3.org/2000/01/rdf-schema#comment> "bnode subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bnode-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bnode-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-02> <http://www.w3.org/2000/01/rdf-schema#comment> "bnode object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bnode-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bnode-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-03> <http://www.w3.org/2000/01/rdf-schema#comment> "Blank node labels may start with a digit" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bnode-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bnode-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-datatypes-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-01> <http://www.w3.org/2000/01/rdf-schema#comment> "xsd:byte literal" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-datatypes-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-datatypes-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-02> <http://www.w3.org/2000/01/rdf-schema#comment> "integer as xsd:string" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-datatypes-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-datatypes-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : space (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-02> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : bad escape (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-03> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : bad long escape (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-04" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-04> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : character escapes not allowed (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-04.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-05" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-05> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : character escapes not allowed (2) (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-05.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-06" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-06> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : relative IRI not allowed in subject (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-06.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-07" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-07> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : relative IRI not allowed in predicate (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-07.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-08" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-08> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : relative IRI not allowed in object (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-08.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-uri-09" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-09> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad IRI : relative IRI not allowed in datatype (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-uri-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-uri-09.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-prefix-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-prefix-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-prefix-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-prefix-01> <http://www.w3.org/2000/01/rdf-schema#comment> "@prefix not allowed in n-triples (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-prefix-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-prefix-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-base-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-base-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-base-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-base-01> <http://www.w3.org/2000/01/rdf-schema#comment> "@base not allowed in N-Triples (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-base-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-base-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-bnode-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Colon in bnode label not allowed (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-bnode-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-bnode-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-02> <http://www.w3.org/2000/01/rdf-schema#comment> "Colon in bnode label not allowed (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-bnode-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-bnode-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-struct-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-01> <http://www.w3.org/2000/01/rdf-schema#comment> "N-Triples does not have objectList (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-struct-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-struct-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-02> <http://www.w3.org/2000/01/rdf-schema#comment> "N-Triples does not have predicateObjectList (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-struct-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-struct-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-lang-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-lang-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-lang-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-lang-01> <http://www.w3.org/2000/01/rdf-schema#comment> "langString with bad lang (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-lang-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-lang-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-esc-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad string escape (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-esc-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-esc-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-02> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad string escape (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-esc-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-esc-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-03> <http://www.w3.org/2000/01/rdf-schema#comment> "Bad string escape (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-esc-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-esc-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-01> <http://www.w3.org/2000/01/rdf-schema#comment> "mismatching string literal open/close (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-02> <http://www.w3.org/2000/01/rdf-schema#comment> "mismatching string literal open/close (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-03> <http://www.w3.org/2000/01/rdf-schema#comment> "single quotes (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-04" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-04> <http://www.w3.org/2000/01/rdf-schema#comment> "long single string literal (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-04.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-05" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-05> <http://www.w3.org/2000/01/rdf-schema#comment> "long double string literal (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-05.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-06" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-06> <http://www.w3.org/2000/01/rdf-schema#comment> "string literal with no end (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-06.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-string-07" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-07> <http://www.w3.org/2000/01/rdf-schema#comment> "string literal with no start (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-string-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-string-07.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-num-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-01> <http://www.w3.org/2000/01/rdf-schema#comment> "no numbers in N-Triples (integer) (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-num-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-num-02" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-02> <http://www.w3.org/2000/01/rdf-schema#comment> "no numbers in N-Triples (decimal) (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-num-02.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-bad-num-03" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-03> <http://www.w3.org/2000/01/rdf-schema#comment> "no numbers in N-Triples (float) (negative test)" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-bad-num-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-bad-num-03.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-subm-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-subm-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "nt-syntax-subm-01" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-subm-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Submission test from Original RDF Test Cases" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#nt-syntax-subm-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/nt-syntax-subm-01.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#comment_following_triple> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#comment_following_triple> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "comment_following_triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#comment_following_triple> <http://www.w3.org/2000/01/rdf-schema#comment> "Tests comments after a triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#comment_following_triple> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/comment_following_triple.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_ascii_boundaries> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_ascii_boundaries> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_ascii_boundaries" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_ascii_boundaries> <http://www.w3.org/2000/01/rdf-schema#comment> "literal_ascii_boundaries '\\x00\\x26\\x28...'" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_ascii_boundaries> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_ascii_boundaries.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_UTF8_boundaries> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_UTF8_boundaries> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_UTF8_boundaries" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_UTF8_boundaries> <http://www.w3.org/2000/01/rdf-schema#comment> "literal_with_UTF8_boundaries '\\x80\\x7ff\\x800\\xfff...'" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_UTF8_boundaries> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_UTF8_boundaries.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_controls> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_controls> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_all_controls" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_controls> <http://www.w3.org/2000/01/rdf-schema#comment> "literal_all_controls '\\x00\\x01\\x02\\x03\\x04...'" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_controls> <http://www.w3.org/ns/rdftest#approval> <http://www.w3.org/ns/rdftest#Approved> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_controls> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_all_controls.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_punctuation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_punctuation> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_all_punctuation" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_punctuation> <http://www.w3.org/2000/01/rdf-schema#comment> "literal_all_punctuation '!\"#$%&()...'" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_punctuation> <http://www.w3.org/ns/rdftest#approval> <http://www.w3.org/ns/rdftest#Approved> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_all_punctuation> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_all_punctuation.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_squote> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_squote> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_squote" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_squote> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with squote \"x'y\"" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_squote> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_squote.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_squotes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_squotes> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_2_squotes" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_squotes> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with 2 squotes \"x''y\"" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_squotes> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_2_squotes.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal> <http://www.w3.org/2000/01/rdf-schema#comment> "literal \"\"\"x\"\"\"" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_dquote> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_dquote> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_dquote" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_dquote> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with dquote \"x\"y\"" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_dquote> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_dquote.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_dquotes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_dquotes> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_2_dquotes" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_dquotes> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with 2 dquotes \"\"\"a\"\"b\"\"\"" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_2_dquotes> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_2_dquotes.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_REVERSE_SOLIDUS2" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS2> <http://www.w3.org/2000/01/rdf-schema#comment> "REVERSE SOLIDUS at end of literal" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_REVERSE_SOLIDUS2.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CHARACTER_TABULATION> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CHARACTER_TABULATION> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_CHARACTER_TABULATION" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CHARACTER_TABULATION> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with CHARACTER TABULATION" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CHARACTER_TABULATION> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_CHARACTER_TABULATION.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_BACKSPACE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_BACKSPACE> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_BACKSPACE" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_BACKSPACE> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with BACKSPACE" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_BACKSPACE> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_BACKSPACE.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_LINE_FEED> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_LINE_FEED> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_LINE_FEED" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_LINE_FEED> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with LINE FEED" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_LINE_FEED> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_LINE_FEED.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CARRIAGE_RETURN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CARRIAGE_RETURN> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_CARRIAGE_RETURN" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CARRIAGE_RETURN> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with CARRIAGE RETURN" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_CARRIAGE_RETURN> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_CARRIAGE_RETURN.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_FORM_FEED> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_FORM_FEED> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_FORM_FEED" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_FORM_FEED> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with FORM FEED" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_FORM_FEED> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_FORM_FEED.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_REVERSE_SOLIDUS" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with REVERSE SOLIDUS" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_REVERSE_SOLIDUS> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_REVERSE_SOLIDUS.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_numeric_escape4" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape4> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with numeric escape4 \\u" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_numeric_escape4.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "literal_with_numeric_escape8" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape8> <http://www.w3.org/2000/01/rdf-schema#comment> "literal with numeric escape8 \\U" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#literal_with_numeric_escape8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/literal_with_numeric_escape8.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#langtagged_string> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#langtagged_string> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "langtagged_string" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#langtagged_string> <http://www.w3.org/2000/01/rdf-schema#comment> "langtagged string \"x\"@en" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#langtagged_string> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/langtagged_string.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#lantag_with_subtag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#lantag_with_subtag> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "lantag_with_subtag" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#lantag_with_subtag> <http://www.w3.org/2000/01/rdf-schema#comment> "lantag with subtag \"x\"@en-us" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#lantag_with_subtag> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/lantag_with_subtag.nt> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#minimal_whitespace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNTriplesPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#minimal_whitespace> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "minimal_whitespace" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#minimal_whitespace> <http://www.w3.org/2000/01/rdf-schema#comment> "tests absense of whitespace between subject, predicate, object and end-of-statement" .
+<https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/manifest.ttl#minimal_whitespace> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf11/rdf-n-triples/minimal_whitespace.nt> .

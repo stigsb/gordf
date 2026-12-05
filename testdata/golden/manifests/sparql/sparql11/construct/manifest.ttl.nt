@@ -1,0 +1,72 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/construct/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/construct/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "CONSTRUCT" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/construct/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/construct/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructlist> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "constructwhere01 - CONSTRUCT WHERE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/2000/01/rdf-schema#comment> "CONSTRUCT WHERE { ?S ?P ?O }" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_3> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere01.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere01result.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "constructwhere02 - CONSTRUCT WHERE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/2000/01/rdf-schema#comment> "CONSTRUCT WHERE  with join" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_3> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere02.rq> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere02result.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "constructwhere03 - CONSTRUCT WHERE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/2000/01/rdf-schema#comment> "CONSTRUCT WHERE  with join, using shortcut notation" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_3> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere03.rq> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b9 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere03result.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "constructwhere04 - CONSTRUCT WHERE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/2000/01/rdf-schema#comment> "CONSTRUCT WHERE  with DatasetClause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_3> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere04.rq> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere04result.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "constructwhere05 - CONSTRUCT WHERE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> <http://www.w3.org/2000/01/rdf-schema#comment> "CONSTRUCT WHERE  with FILTER" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere05.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "constructwhere06 - CONSTRUCT WHERE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> <http://www.w3.org/2000/01/rdf-schema#comment> "CONSTRUCT WHERE  with GRAPH" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructwhere06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere06.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructlist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructlist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "CONSTRUCT list" .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructlist.rq> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructlist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b11 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/construct/manifest#constructlist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructlistresult.ttl> .

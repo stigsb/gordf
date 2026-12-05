@@ -1,0 +1,134 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Solution Sequence" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Limit 1" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-01.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Limit 2" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-02.rq> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b14 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-02.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Limit 3" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-03.rq> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-03.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Limit 4" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-04.rq> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b16 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#limit-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-04.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Offset 1" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-10.rq> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b17 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-10.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Offset 2" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-11.rq> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-11.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Offset 3" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-12.rq> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-12.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Offset 4" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-13.rq> .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b20 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#offset-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-13.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Slice 1" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-20.rq> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-20.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Slice 2" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-21.rq> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-21.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Slice 3" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-22.rq> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b23 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-22.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Slice 4" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-23.rq> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b24 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-23.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Slice 5" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes#item03> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-24.rq> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b25 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/solution-seq/manifest#slice-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-results-24.ttl> .

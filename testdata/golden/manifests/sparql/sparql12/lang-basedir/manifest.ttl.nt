@@ -1,0 +1,120 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Language and base direction" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal-invalid> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#datatype> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#concat> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#contains> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-match> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-strlang> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "hasLANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> <http://www.w3.org/2000/01/rdf-schema#comment> "Function hasLANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/haslang.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/data-lang.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/haslang.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "hasLANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> <http://www.w3.org/2000/01/rdf-schema#comment> "Function hasLANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/haslangdir.rq> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/data-lang.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b14 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#haslangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/haslangdir.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "LANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> <http://www.w3.org/2000/01/rdf-schema#comment> "Function LANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang.rq> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/data-lang.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "LANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> <http://www.w3.org/2000/01/rdf-schema#comment> "Function LANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/langdir.rq> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/data-lang.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b16 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/langdir.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "LANGDIR with inline literals" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> <http://www.w3.org/2000/01/rdf-schema#comment> "Function LANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/langdir-literal.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b17 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/langdir-literal.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal-invalid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal-invalid> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal-invalid> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Literal with invalid base direction" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal-invalid> <http://www.w3.org/2000/01/rdf-schema#comment> "Invalid base direction in a literal" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#langdir-literal-invalid> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/langdir-literal-invalid.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "STRLANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> <http://www.w3.org/2000/01/rdf-schema#comment> "Function STRLANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/strlang.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/strlang.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "STRLANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> <http://www.w3.org/2000/01/rdf-schema#comment> "Function STRLANGDIR" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/strlangdir.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#strlangdir> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/strlangdir.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#datatype> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DATATYPE and rdf:dirLangString" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/datatype.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b20 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/datatype.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#concat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#concat> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "CONCAT and rdf:dirLangString" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#concat> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/concat.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#concat> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#concat> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/concat.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#contains> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#contains> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "CONTAINS and rdf:dirLangString" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#contains> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/contains.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#contains> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#contains> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/contains.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-match> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-match> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Language tags differing in case: graph pattern match" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-match> <http://www.w3.org/2000/01/rdf-schema#comment> "\"abc\"@en and \"abc\"@EN are the same literal, so they match the same variable" .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang-case-match.rq> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/data-lang-case.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-match> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b23 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-match> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang-case-match.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-strlang> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Language tags differing in case: STRLANG" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-strlang> <http://www.w3.org/2000/01/rdf-schema#comment> "Literals built at query time with STRLANG are the same term as data literals whose language tags differ only in case" .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang-case-strlang.rq> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/data-lang-case.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b24 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest#lang-case-strlang> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang-case-strlang.srj> .

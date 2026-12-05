@@ -1,0 +1,2 @@
+_:b0 <http://random.ioctl.org/#prop2> "baz" .
+<http://random.ioctl.org/#bar> <http://random.ioctl.org/#someProperty> _:b0 .

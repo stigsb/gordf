@@ -1,0 +1,211 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Basic Update" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Basic SPARQL 1.1 Update test cases" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple insert data 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple insert of a single triple to the unnamed graph of an empty graph store" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b13 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-data-spo1.ru> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+_:b14 <http://www.w3.org/2009/sparql/tests/test-update#result> <http://www.w3.org/2009/sparql/tests/test-update#success> .
+_:b14 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/spo.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b14 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple insert data named 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple insert of a single triple into the named graph <http://example.org/g1> of an empty graph store" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-data-named1.ru> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+_:b16 <http://www.w3.org/2009/sparql/tests/test-update#result> <http://www.w3.org/2009/sparql/tests/test-update#success> .
+_:b17 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/spo.ttl> .
+_:b16 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b17 .
+_:b17 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b16 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple insert data named 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple insert of a single triple into the named graph <http://example.org/g1> of a graph store consisting of an empty unnamed graph and the named graph holds one (different) triple already" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b18 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-data-named2.ru> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/spo.ttl> .
+_:b18 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b19 .
+_:b19 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+_:b20 <http://www.w3.org/2009/sparql/tests/test-update#result> <http://www.w3.org/2009/sparql/tests/test-update#success> .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/spo2.ttl> .
+_:b20 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b21 .
+_:b21 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b20 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple insert data named 3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple insert of a single triple into the named graph <http://example.org/g1> of a graph store consisting of an empty unnamed graph and the named holds the inserted triple already (using the same query as insert-data-named1)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b22 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-data-named1.ru> .
+_:b23 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/spo.ttl> .
+_:b22 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b23 .
+_:b23 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+_:b24 <http://www.w3.org/2009/sparql/tests/test-update#result> <http://www.w3.org/2009/sparql/tests/test-update#success> .
+_:b25 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/spo.ttl> .
+_:b24 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b25 .
+_:b25 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-spo-named3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b24 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERT 01" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a INSERT over a dataset with a single triple in the default graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-01.ru> .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-01-pre.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b26 .
+_:b27 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-01-post.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b27 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERT 02" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a INSERT over a dataset with a single triple in the default graph, inserting into a named graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b28 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-02.ru> .
+_:b28 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-02-pre.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b28 .
+_:b29 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-02-post.ttl> .
+_:b30 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-02-g1-post.ttl> .
+_:b29 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b30 .
+_:b30 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b29 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERT 03" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a INSERT over a dataset with a single triple in a named graph, inserting into the named graph using the WITH keyword" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-03.ru> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-03-pre.ttl> .
+_:b32 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-03-g1-pre.ttl> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b32 .
+_:b32 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b31 .
+_:b33 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-03-post.ttl> .
+_:b34 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-03-g1-post.ttl> .
+_:b33 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b34 .
+_:b34 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b33 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERT 04" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a INSERT of a triple over a dataset with data in named graphs, inserting into the default graph using the USING keyword" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b35 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-04.ru> .
+_:b35 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-04-pre.ttl> .
+_:b36 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-04-g1-pre.ttl> .
+_:b35 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b36 .
+_:b36 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b35 .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-04-post.ttl> .
+_:b38 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-04-g1-post.ttl> .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b38 .
+_:b38 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b37 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERT USING 01" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is an INSERT into the default graph of two triples constructed from the data in two named graphs that are treated as the default graph during matching with the USING keyword." .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b39 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01.ru> .
+_:b39 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01-pre.ttl> .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01-g1-pre.ttl> .
+_:b39 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b40 .
+_:b40 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b41 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01-g2-pre.ttl> .
+_:b39 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b41 .
+_:b41 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b39 .
+_:b42 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01-post.ttl> .
+_:b43 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01-g1-post.ttl> .
+_:b42 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b43 .
+_:b43 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b44 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-using-01-g2-post.ttl> .
+_:b42 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b44 .
+_:b44 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b42 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERT same bnode twice" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/2000/01/rdf-schema#comment> "As per http://lists.w3.org/Archives/Public/public-rdf-dawg/2012AprJun/0165.html" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_3> .
+_:b45 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-05a.ru> .
+_:b46 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-05a-g1-pre.ttl> .
+_:b45 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b46 .
+_:b46 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b45 .
+_:b47 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-05a-g3-post.ttl> .
+_:b48 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b47 .
+_:b47 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-05a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b48 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERTing the same bnode with INSERT DATA into two different Graphs is the same bnode" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/2000/01/rdf-schema#comment> "http://lists.w3.org/Archives/Public/public-rdf-dawg/2012JulSep/0196.html, this can be viewed as a variation of :insert-05a" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-12-11#resolution_5> .
+_:b49 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-data-same-bnode.ru> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b49 .
+_:b50 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-05a-g3-post.ttl> .
+_:b51 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b50 .
+_:b50 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-data-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b51 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERTing the same bnode with two INSERT WHERE statement within one request is NOT the same bnode" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/2000/01/rdf-schema#comment> "http://lists.w3.org/Archives/Public/public-rdf-dawg/2012OctDec/0001.html, this can be viewed as a further variation of :insert-05a" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-12-11#resolution_5> .
+_:b52 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode.ru> .
+_:b52 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode-pre.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b52 .
+_:b53 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode-pre.ttl> .
+_:b54 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode-g3-post.ttl> .
+_:b53 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b54 .
+_:b54 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b53 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "INSERTing the same bnode with two INSERT WHERE statement within one request is NOT the same bnode even if both WHERE clauses have the empty solution mapping as the only solution." .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/2000/01/rdf-schema#comment> "http://lists.w3.org/Archives/Public/public-rdf-dawg/2012OctDec/0001.html, this can be viewed as a further variation of :insert-05a" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-12-11#resolution_5> .
+_:b55 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode2.ru> .
+_:b55 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode-pre.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b55 .
+_:b56 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode-pre.ttl> .
+_:b57 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/basic-update/insert-where-same-bnode-g3-post.ttl> .
+_:b56 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b57 .
+_:b57 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/basic-update/manifest#insert-where-same-bnode2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b56 .

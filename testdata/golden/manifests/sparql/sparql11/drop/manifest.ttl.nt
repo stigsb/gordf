@@ -1,0 +1,84 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/drop/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/drop/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "DROP" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/drop/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/drop/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Tests for SPARQL UPDATE" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/drop/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DROP DEFAULT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a DROP of the default graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b4 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default-01.ru> .
+_:b4 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default.ttl> .
+_:b5 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g1.ttl> .
+_:b4 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b5 .
+_:b5 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b6 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g2.ttl> .
+_:b4 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b6 .
+_:b6 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b4 .
+_:b7 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g1.ttl> .
+_:b8 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b7 .
+_:b7 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b9 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g2.ttl> .
+_:b8 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b9 .
+_:b9 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-default-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b8 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DROP GRAPH" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a DROP of an existing named graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b10 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-graph-01.ru> .
+_:b10 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default.ttl> .
+_:b11 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g1.ttl> .
+_:b10 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b11 .
+_:b11 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b12 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g2.ttl> .
+_:b10 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b12 .
+_:b12 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+_:b13 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default.ttl> .
+_:b14 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g2.ttl> .
+_:b13 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b14 .
+_:b14 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b13 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DROP NAMED" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a DROP of all the named graphs" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-named-01.ru> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default.ttl> .
+_:b16 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g1.ttl> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b16 .
+_:b16 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b17 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g2.ttl> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b17 .
+_:b17 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+_:b18 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-named-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b18 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DROP ALL" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a DROP of all graphs (default and named)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-all-01.ru> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-default.ttl> .
+_:b20 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g1.ttl> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b20 .
+_:b20 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/drop/drop-g2.ttl> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b21 .
+_:b21 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/drop/manifest#dawg-drop-all-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b22 .
