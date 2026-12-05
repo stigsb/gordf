@@ -1,0 +1,160 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/add/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/add/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Add" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/add/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/add/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/2000/01/rdf-schema#comment> "Add the default graph to an existing graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b8 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01.ru> .
+_:b8 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b9 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b8 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b9 .
+_:b9 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+_:b10 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b11 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-post.ttl> .
+_:b10 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b11 .
+_:b11 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b10 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/2000/01/rdf-schema#comment> "Add the default graph to a non-existing graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b12 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01.ru> .
+_:b12 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b12 .
+_:b13 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b14 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b13 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b14 .
+_:b14 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b13 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/2000/01/rdf-schema#comment> "Add a named graph to an existing graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-03.ru> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b16 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b16 .
+_:b16 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b17 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-02-pre.ttl> .
+_:b15 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b17 .
+_:b17 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+_:b18 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b18 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b19 .
+_:b19 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b20 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-02-post.ttl> .
+_:b18 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b20 .
+_:b20 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b18 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 4" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/2000/01/rdf-schema#comment> "Add a named graph to a non-existing graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-03.ru> .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b22 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b22 .
+_:b22 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+_:b23 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b24 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b23 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b24 .
+_:b24 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b25 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b23 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b25 .
+_:b25 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b23 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 5" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/2000/01/rdf-schema#comment> "Add a named graph to an existing graph with overlapping data" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-05.ru> .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b27 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b27 .
+_:b27 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b28 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-03-pre.ttl> .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b28 .
+_:b28 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b26 .
+_:b29 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b30 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b29 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b30 .
+_:b30 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-03-post.ttl> .
+_:b29 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b31 .
+_:b31 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b29 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 6" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/2000/01/rdf-schema#comment> "Add a non-existing graph to an existing graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b32 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-06.ru> .
+_:b32 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b33 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b32 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b33 .
+_:b33 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b32 .
+_:b34 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b35 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b34 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b35 .
+_:b35 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b34 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 7" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/2000/01/rdf-schema#comment> "Add an existing graph to the default graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b36 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-07.ru> .
+_:b36 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b36 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b37 .
+_:b37 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b36 .
+_:b38 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-post.ttl> .
+_:b39 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b38 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b39 .
+_:b39 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b38 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "ADD 8" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/2000/01/rdf-schema#comment> "Add a graph to itself" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-08.ru> .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b41 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b41 .
+_:b41 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b40 .
+_:b42 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-default.ttl> .
+_:b43 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/add/add-01-pre.ttl> .
+_:b42 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b43 .
+_:b43 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/add/manifest#add08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b42 .

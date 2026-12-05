@@ -1,0 +1,49 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Expression" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "not-not" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> <http://www.w3.org/2000/01/rdf-schema#comment> "Double negation !!" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b5 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/not-not.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b5 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#not-not> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/not-not.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "triple on literals" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> <http://www.w3.org/2000/01/rdf-schema#comment> "Evaluation of TRIPLE builtin on literals" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-literals.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b6 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-literals.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "triple on string literals" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> <http://www.w3.org/2000/01/rdf-schema#comment> "Evaluation of TRIPLE builtin on string literals" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-str-literals.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-str-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-str-literals.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "triple on triple terms" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> <http://www.w3.org/2000/01/rdf-schema#comment> "Evaluation of TRIPLE builtin on triple terms" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-triple-terms.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-triple-terms> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-triple-terms.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "triple on undefs" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> <http://www.w3.org/2000/01/rdf-schema#comment> "Evaluation of TRIPLE builtin on UNDEFs" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-undefs.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b9 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest#triple-on-undefs> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-undefs.srj> .

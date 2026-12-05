@@ -1,0 +1,32 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "SPARQL 1.2 tests"@en .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2004/02/skos/core#prefLabel> "La suite des tests pour SPARQL 1.2"@fr .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conjunto de pruebas para SPARQL 1.2"@es .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3c.github.io/rdf-tests/> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://purl.org/dc/terms/licence> <https://www.w3.org/Consortium/Legal/2008/03-bsd-license> .
+_:b0 <http://xmlns.com/foaf/0.1/homepage> <https://w3c.github.io/rdf-star-wg/> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://purl.org/dc/terms/creator> _:b0 .
+_:b0 <http://xmlns.com/foaf/0.1/name> "W3C RDF & SPARQL Working Group" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "\n    These test suites are a product of the [W3C RDF & SPARQL Working Group](https://www.w3.org/groups/wg/rdf-star/) as\n    well as the RDF 1.2 Interest Group within the W3C RDF-DEV Community Group,\n    and has been maintained by the\n    [RDF Test Curation Community Group](https://www.w3.org/community/rdf-tests/)\n    at [https://github.com/w3c/rdf-tests/tree/main/sparql/sparql12](https://github.com/w3c/rdf-tests/tree/main/sparql/sparql12/).\n\n    Conformance with SPARQL 1.2 specifications can be determined via\n    successfully running the tests for relevant specifications along\n    with the relevant SPARQL 1.1 tests.\n  " .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/grouping/manifest.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#include> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest.ttl> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-negative/manifest.ttl> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/manifest.ttl> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest.ttl> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/manifest.ttl> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/manifest.ttl> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest.ttl> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/version/manifest.ttl> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest.ttl> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .

@@ -1,0 +1,373 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Evaluation Triple Terms" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Evaluation tests for triple terms in SPARQL 1.2" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1j> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1x> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1j> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1x> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-2> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-3> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-4> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-5> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-6> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-7> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-8> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-9> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-1> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-2> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3-nomatch> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-4> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-5> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-6> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-7> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8-nomatch> .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-9> .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-10> .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b23 .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-11> .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-1> .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-2> .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-3> .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-4> .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-5> .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b29 .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-1> .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b30 .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-2> .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b31 .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-1> .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b32 .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-2> .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b33 .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-1> .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b34 .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-2> .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b35 .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-1> .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b36 .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-2> .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b37 .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1> .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b38 .
+_:b39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2> .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b39 .
+_:b40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3> .
+_:b39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b40 .
+_:b40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1j> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Triple terms - all graph triples (JSON results)" .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-1.rq> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-0-tripleterms.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b41 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-tripleterms-1.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1x> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Triple terms - all graph triples (XML results)" .
+_:b42 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-1.rq> .
+_:b42 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-0-tripleterms.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b42 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-tripleterms-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-tripleterms-1.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1j> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - all graph triples (JSON results)" .
+_:b43 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-1.rq> .
+_:b43 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-0-reifiedtriples.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b43 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1j> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-reifiedtriples-1.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1x> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - all graph triples (XML results)" .
+_:b44 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-1.rq> .
+_:b44 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-0-reifiedtriples.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b44 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#results-reifiedtriples-1x> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-reifiedtriples-1.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - match constant reified triple" .
+_:b45 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-2.rq> .
+_:b45 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-1.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b45 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-2.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - match reified triple, var subject" .
+_:b46 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-3.rq> .
+_:b46 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-1.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b46 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-3.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - match reified triple, var predicate" .
+_:b47 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-4.rq> .
+_:b47 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-1.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b47 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-4.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - match reified triple, var object" .
+_:b48 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-5.rq> .
+_:b48 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-1.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b48 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-5.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - no match of reified triple" .
+_:b49 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-6.rq> .
+_:b49 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-1.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b49 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-6.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Annotated triple - match constant reified triple" .
+_:b50 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-7.rq> .
+_:b50 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-8.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b50 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-7.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Triple terms - in VALUES" .
+_:b51 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-8.rq> .
+_:b51 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-10.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b51 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-8.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Triple terms - in expressions and equality" .
+_:b52 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-9.rq> .
+_:b52 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-10.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b52 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#basic-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-9.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Asserted and reified triple" .
+_:b53 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-01.rq> .
+_:b53 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b53 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-01.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Asserted and reified triple" .
+_:b54 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-02.rq> .
+_:b54 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b54 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-02.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Variable for reified triple reifier" .
+_:b55 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-03.rq> .
+_:b55 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b55 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-03.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3-nomatch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Variable for reified triple" .
+_:b56 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-03-nomatch.rq> .
+_:b56 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b56 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-3-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-03-nomatch.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - No match" .
+_:b57 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-04.rq> .
+_:b57 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b57 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-04.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - match variables in triple terms" .
+_:b58 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-05.rq> .
+_:b58 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b58 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-05.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Nesting 1" .
+_:b59 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-06.rq> .
+_:b59 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b59 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-06.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Nesting 2" .
+_:b60 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-07.rq> .
+_:b60 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b60 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-07.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Match and nesting" .
+_:b61 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-08.rq> .
+_:b61 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b61 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-08.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8-nomatch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Match for non-equal reifier and nesting" .
+_:b62 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-08-nomatch.rq> .
+_:b62 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b62 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-8-nomatch> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-08-nomatch.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - Same variable" .
+_:b63 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-09.rq> .
+_:b63 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-5.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b63 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-9> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-09.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Pattern - literals or triple terms" .
+_:b64 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-10.rq> .
+_:b64 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-9.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b64 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-10.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Triple terms - Pattern - literals or triple terms" .
+_:b65 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-11.rq> .
+_:b65 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-10.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b65 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#pattern-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-11.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - CONSTRUCT with constant template" .
+_:b66 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-1.rq> .
+_:b66 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-3.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b66 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-1.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - CONSTRUCT WHERE with constant template" .
+_:b67 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-2.rq> .
+_:b67 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-3.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b67 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-2.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - CONSTRUCT - about every triple" .
+_:b68 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-3.rq> .
+_:b68 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-3.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b68 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-3.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - CONSTRUCT with annotation syntax" .
+_:b69 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-4.rq> .
+_:b69 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-3.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b69 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-4.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - CONSTRUCT WHERE with annotation syntax" .
+_:b70 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-5.rq> .
+_:b70 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-3.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b70 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#construct-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-5.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - GRAPH" .
+_:b71 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/graphs-1.rq> .
+_:b71 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-4.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b71 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/graphs-1.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - GRAPHs with blank node" .
+_:b72 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/graphs-2.rq> .
+_:b72 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-4.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b72 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#graphs-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/graphs-2.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Embedded triple - BIND - CONSTRUCT" .
+_:b73 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/expr-01.rq> .
+_:b73 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-4.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b73 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/expr-01.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Embedded triple - Functions" .
+_:b74 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/expr-02.rq> .
+_:b74 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/empty.nq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b74 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#expr-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/expr-02.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Embedded triple - sameTerm" .
+_:b75 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/op-1.rq> .
+_:b75 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-7.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b75 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/op-1.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Embedded triple - value-equality" .
+_:b76 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/op-2.rq> .
+_:b76 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-7.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b76 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#op-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/op-2.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Embedded triple - ORDER BY" .
+_:b77 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/order-by.rq> .
+_:b77 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-order-kind.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b77 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/order-1.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Embedded triple - ordering" .
+_:b78 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/order-by.rq> .
+_:b78 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-order.ttl> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b78 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#order-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/order-2.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Update" .
+_:b79 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/update-1.ru> .
+_:b79 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-6.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b79 .
+_:b80 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/update-result-1.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b80 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Update - annotation" .
+_:b81 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/update-2.ru> .
+_:b81 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/data-6.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b81 .
+_:b82 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/update-result-2.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b82 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Reified triples - Update - data" .
+_:b83 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/update-3.ru> .
+_:b83 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/empty.nq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b83 .
+_:b84 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/update-result-3.trig> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/manifest#update-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b84 .

@@ -1,0 +1,71 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/exists/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/exists/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Positive Exists" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/exists/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/exists/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists-graph-variable> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Exists with one constant" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#exists> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_2> .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.rq> .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b6 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Exists with ground triple" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#exists> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_2> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists02.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Exists within graph pattern" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#exists> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2000/01/rdf-schema#comment> "Checks that exists is interpreted within named graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_2> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists03.rq> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.ttl> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Nested positive exists" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#exists> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_2> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists04.rq> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b9 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists04.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Nested negative exists in positive exists" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#exists> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_2> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists05.rq> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists05.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists-graph-variable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists-graph-variable> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GRAPH variable inside of EXISTS is bound to external variable" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists-graph-variable> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#exists> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists-graph-variable.rq> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists-graph-variable.ttl> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists-graph-variable.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists-graph-variable> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b11 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/exists/manifest#exists-graph-variable> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists-graph-variable.srx> .

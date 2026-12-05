@@ -1,0 +1,173 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "XPath operators" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "SPARQL tests - XPath operators in FILTERs" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-le-2> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-ge-2> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-lt-2> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-gt-2> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-numbers-cast> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#subtract-numbers-cast> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#multiply-numbers-cast> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#divide-numbers-cast> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-2> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-2> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-literals> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Unary Plusn" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/2000/01/rdf-schema#comment> "+A in FILTER expressions" .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-unplus-1.rq> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-unplus-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Unary Minus" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/2000/01/rdf-schema#comment> "-A in FILTER expressions" .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-unminus-1.rq> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-unminus-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Addition" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/2000/01/rdf-schema#comment> "A + B in FILTER expressions" .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-plus-1.rq> .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b20 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#plus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-plus-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Subtraction" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/2000/01/rdf-schema#comment> "A - B in FILTER expressions" .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-minus-1.rq> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-minus-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Multiplication" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/2000/01/rdf-schema#comment> "A * B in FILTER expressions" .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-mul-1.rq> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#mul-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-mul-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Greater-than or equals" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/2000/01/rdf-schema#comment> ">= in FILTER expressions" .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-ge-1.rq> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b23 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#ge-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-ge-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Less-than or equals" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/2000/01/rdf-schema#comment> "<= in FILTER expressions" .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-le-1.rq> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b24 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#le-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-le-1.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-le-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-le-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DateTime Less-than or equals" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-le-2> <http://www.w3.org/2000/01/rdf-schema#comment> "<= in FILTER expressions" .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-le-2.rq> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-dateTime.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-le-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b25 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-le-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-dateTime-le-2.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-ge-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-ge-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DateTime Greater-than or equals" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-ge-2> <http://www.w3.org/2000/01/rdf-schema#comment> "<= in FILTER expressions" .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-ge-2.rq> .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-dateTime.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-ge-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b26 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-ge-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-dateTime-ge-2.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-lt-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-lt-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DateTime Less-than" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-lt-2> <http://www.w3.org/2000/01/rdf-schema#comment> "< in FILTER expressions" .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-lt-2.rq> .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-dateTime.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-lt-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b27 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-lt-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-dateTime-lt-2.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-gt-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-gt-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DateTime Greater-than" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-gt-2> <http://www.w3.org/2000/01/rdf-schema#comment> "> in FILTER expressions" .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-gt-2.rq> .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-dateTime.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-gt-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b28 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#dateTime-gt-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-dateTime-gt-2.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-numbers-cast> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "+ operator on number mixed datatypes" .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-add-numbers-cast.rq> .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-numbers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b29 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-add-numbers-cast.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#subtract-numbers-cast> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#subtract-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "- operator on number mixed datatypes" .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-subtract-numbers-cast.rq> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-numbers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#subtract-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b30 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#subtract-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-subtract-numbers-cast.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#multiply-numbers-cast> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#multiply-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "* operator on number mixed datatypes" .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-multiply-numbers-cast.rq> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-numbers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#multiply-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b31 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#multiply-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-multiply-numbers-cast.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#divide-numbers-cast> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#divide-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "/ operator on number mixed datatypes" .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-divide-numbers-cast.rq> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-numbers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#divide-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b32 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#divide-numbers-cast> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-divide-numbers-cast.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Unary Plus with various datatype" .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-unplus-2.rq> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-numbers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b33 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unplus-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-unplus-2.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Unary Minus with various datatype" .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-unminus-2.rq> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/data-numbers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b34 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#unminus-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-unminus-2.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-literals> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Add literal numbers with + and - prefixes" .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-add-literals.rq> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b35 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/expr-ops/manifest#add-literals> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/result-add-literals.srx> .

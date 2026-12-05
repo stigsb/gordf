@@ -1,0 +1,201 @@
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/2000/01/rdf-schema#label> "RDF 1.2 TriG Syntax Tests"@en .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/2004/02/skos/core#prefLabel> "La suite des tests pour la syntaxe de RDF 1.2 TriG"@fr .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conjunto de pruebas para la sintaxis de RDF 1.2 TriG"@es .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#assumedTestBase> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3c.github.io/rdf-tests/> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://purl.org/dc/terms/licence> <https://www.w3.org/Consortium/Legal/2008/03-bsd-license> .
+_:b0 <http://xmlns.com/foaf/0.1/homepage> <https://w3c.github.io/rdf-star-wg/> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://purl.org/dc/terms/creator> _:b0 .
+_:b0 <http://xmlns.com/foaf/0.1/name> "W3C RDF & SPARQL Working Group" .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#manifest> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b23 .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b29 .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b30 .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b31 .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b32 .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b33 .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b34 .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b35 .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b36 .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b37 .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b38 .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - subject reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-basic-01.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - object reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-basic-02.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - triple term object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-basic-03.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - reified triple outside triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-basic-04.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - reified triple inside blankNodePropertyList" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-inside-01.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - reified triple inside collection" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-inside-02.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - reified triple with IRI identifier" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-inside-03.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - reified triple with blank node identifier" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-inside-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-inside-04.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - nested quoted triple, subject position" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-nested-01.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - nested quoted triple, object position" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-nested-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-nested-02.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - compound forms" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-compound-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-compound.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - blank node subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bnode-01.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - blank node object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bnode-02.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - blank node" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bnode-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bnode-03.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - reified triple as predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-01.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - literal in subject position of reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-02.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - blank node  as predicate in reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-03.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - incomplete reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-04.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - over-long reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-05.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - reified with list object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-06.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - compound blank node expression" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-07.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Annotation form" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-1.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Annotation example" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-2.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Annotation predicateObjecetList" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-3.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Annotation followed by predicate/object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-4.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Reifier without annotation block" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-5.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Empty reifier without annotation block" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-6.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Reifier with annotation block" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-7.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Empty reifier with annotation block" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-ann-8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-annotation-8.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - empty annotation" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-ann-1.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - bad - triple as annotation" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-bad-ann-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-syntax-bad-ann-2.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "base direction ltr" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-1.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "base direction ltr" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-2.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "undefined base direction" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-1.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "upper case LTR" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-2.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Bad - literal with missing language tag" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-3.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Bad - literal with bad language tag" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-4.trig> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestTrigNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "TriG 1.2 - Bad - literal with missing language tag and direction" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax#trig12-base-bad-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-trig/syntax/trig12-base-bad-5.trig> .

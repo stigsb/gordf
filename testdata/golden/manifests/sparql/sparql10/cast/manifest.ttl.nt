@@ -1,0 +1,74 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/cast/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/cast/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Casting" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/cast/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/cast/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:string" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-str.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-str> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-str.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:float" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-flt.rq> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-flt> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-flt.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:double" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-dbl.rq> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b9 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dbl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-dbl.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:decimal" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-dec.rq> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dec> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-dec.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:integer" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-int.rq> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b11 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-int> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-int.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:dateTime" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-dT.rq> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b12 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-dT> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-dT.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Cast to xsd:boolean" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0087/14-dawg-minutes.html> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-bool.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/cast/manifest#cast-bool> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-bool.srx> .

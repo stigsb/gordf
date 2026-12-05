@@ -1,0 +1,31 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "RDF 1.1 literals handling" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DATATYPE on rdf:langString" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> <http://www.w3.org/2000/01/rdf-schema#comment> "plain literals with a language tag have a rdf:langString datatype" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b3 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/langstring-datatype.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b3 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#langstring-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/langstring-datatype.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "DATATYPE on plain string literal" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> <http://www.w3.org/2000/01/rdf-schema#comment> "plain literals without a language tag have the xsd:string datatype" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b4 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/plain-string-datatype.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b4 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-datatype> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/plain-string-datatype.srj> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "xsd:string and plain literals are the same" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> <http://www.w3.org/2000/01/rdf-schema#comment> "xsd:string literals are the same as literals without datatypes" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+_:b5 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/plain-string-same.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b5 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/manifest#plain-string-same> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/plain-string-same.srj> .

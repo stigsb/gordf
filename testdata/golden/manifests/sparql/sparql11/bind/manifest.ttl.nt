@@ -1,0 +1,104 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bind/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bind/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "BIND" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bind/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bind/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind01 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind01.rq> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind02 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind02.rq> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b11 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind03 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind03.rq> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b12 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind04 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind04.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind04.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind05 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind05.rq> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b14 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind05.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind06 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind06.rq> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind06.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind07 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind07.rq> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b16 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind07.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind08 - BIND" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-02-01#resolution_2> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind08.rq> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b17 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind08.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind10 - BIND scoping - Variable in filter not in scope" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-12-06#resolution_2> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind10.rq> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind10.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "bind11 - BIND scoping - Variable in filter in scope" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-12-06#resolution_2> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind11.rq> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bind/manifest#bind11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind11.srx> .

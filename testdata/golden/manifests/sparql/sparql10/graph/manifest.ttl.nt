@@ -1,0 +1,244 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/graph/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/graph/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "GRAPH" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/graph/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/graph/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Tests for GRAPH" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/graph/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-empty> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-exist> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-not-exist> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-scope> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-join> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-optional> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-01" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default graph / Query: default graph" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-01.rq> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-02" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: named graph / Query: default graph" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-02.rq> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-02.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-03" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: named graph / Query: named graph graph" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-03.rq> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b23 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-03.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-04" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: named graph / Query: default graph" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-04.rq> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b24 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-04.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-05" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named / Query: default graph" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-05.rq> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b25 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-05.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-06" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named / Query: named graph" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-06.rq> .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b26 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-06.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-07" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named / Query: all data by UNION" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-07.rq> .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b27 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-07.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-08" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named / Query: common subjects" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-08.rq> .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b28 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-08.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-09" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named (bnodes) / Query: common subjects" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-09.rq> .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g3.ttl> .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g4.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b29 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-09.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-10b" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named (same data, with bnodes) / Query: common subjects" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2007/10/09-dawg-minutes.html> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-10.rq> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g3.ttl> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g3-dup.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b30 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-10b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-10.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-11" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/2000/01/rdf-schema#comment> "Data: default and named (several) / Query: get everything" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0047/31-dawg-minutes> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-11.rq> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g3.ttl> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g4.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b31 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#dawg-graph-11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-11.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-empty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-empty> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-empty" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-empty> <http://www.w3.org/2000/01/rdf-schema#comment> "Variable graph with empty BGP: list all named graphs" .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty.rq> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-empty> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b32 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-empty> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-exist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-exist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-exist" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-exist> <http://www.w3.org/2000/01/rdf-schema#comment> "Set graph with empty BGP: returns an empty tuple because the graph exists" .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty-exist.rq> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-exist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b33 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-exist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty-exist.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-not-exist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-not-exist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-not-exist" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-not-exist> <http://www.w3.org/2000/01/rdf-schema#comment> "Set graph with empty BGP: returns an empty tuple because the graph exists" .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty-not-exist.rq> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-not-exist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b34 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-not-exist> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty-not-exist.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-scope> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-variable-scope" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-scope> <http://www.w3.org/2000/01/rdf-schema#comment> "The variable bound by the GRAPH operator is not in-scope inside it" .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-variable-scope.rq> .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-scope> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b35 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-scope> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-variable-scope.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-join> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-join> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-variable-join" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-join> <http://www.w3.org/2000/01/rdf-schema#comment> "The variable bound by the GRAPH operator is also used in the graph pattern" .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-variable-join.rq> .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-variable-join.ttl> .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-join> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b36 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-variable-join> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-variable-join.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-optional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-optional> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-optional" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-optional> <http://www.w3.org/2000/01/rdf-schema#comment> "The variable bound by the GRAPH operator is not used when evaluating a nested OPTIONAL" .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-optional.rq> .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-optional.ttl> .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-optional> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b37 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-optional> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-optional.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-nested-1" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> <http://www.w3.org/2000/01/rdf-schema#comment> "GRAPH ?g nested in GRAPH ?g (same variable)" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> <http://www.w3.org/2000/01/rdf-schema#comment> "The inner GRAPH is evaluated against all named graphs of the dataset; the shared variable restricts the result to matching graph names" .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-1.rq> .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g1.ttl> .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b38 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-nested-2" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> <http://www.w3.org/2000/01/rdf-schema#comment> "GRAPH ?g0 nested in GRAPH ?g1 (different variables)" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> <http://www.w3.org/2000/01/rdf-schema#comment> "The inner GRAPH is evaluated against all named graphs of the dataset, independently of the outer graph name" .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-2.rq> .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g1.ttl> .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b39 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-nested-3" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> <http://www.w3.org/2000/01/rdf-schema#comment> "GRAPH <iri> nested in GRAPH ?g" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> <http://www.w3.org/2000/01/rdf-schema#comment> "The inner GRAPH selects a fixed named graph, independently of the outer graph name" .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-3.rq> .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g1.ttl> .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b40 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-3.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "graph-nested-4" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> <http://www.w3.org/2000/01/rdf-schema#comment> "GRAPH ?g nested in GRAPH <iri>" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> <http://www.w3.org/2000/01/rdf-schema#comment> "The inner GRAPH is evaluated against all named graphs of the dataset, not only the one selected by the outer GRAPH" .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-4.rq> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g1.ttl> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-nested-g2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b41 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/graph/manifest#graph-nested-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-4.ttl> .
