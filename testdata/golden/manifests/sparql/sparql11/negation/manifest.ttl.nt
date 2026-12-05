@@ -1,0 +1,121 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/negation/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/negation/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Negation" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/negation/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/negation/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#full-minuend> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#partial-minuend> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#graph-minus> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Subsets by exclusion (NOT EXISTS)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl01.rq> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b12 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Subsets by exclusion (MINUS)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl02.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-by-exclusion-minus-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Medical, temporal proximity by exclusion (NOT EXISTS)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/temporalProximity01.rq> .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/temporalProximity01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b14 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#temporal-proximity-by-exclusion-nex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/temporalProximity01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Calculate which sets are subsets of others (include A subsetOf A)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subset-01.rq> .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subset-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Calculate which sets are subsets of others (exclude A subsetOf A)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subset-02.rq> .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b16 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subset-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Calculate which sets have the same elements" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-equals-1.rq> .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b17 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#set-equals-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-equals-1.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Calculate proper subset" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subset-03.rq> .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#subset-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subset-03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Positive EXISTS 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/exists-01.rq> .
+_:b19 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/exists-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Positive EXISTS 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/exists-02.rq> .
+_:b20 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/set-data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b20 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#exists-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/exists-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#full-minuend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#full-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Subtraction with MINUS from a fully bound minuend" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#full-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/full-minuend.rq> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/full-minuend.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#full-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#full-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/full-minuend.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#partial-minuend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#partial-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Subtraction with MINUS from a partially bound minuend" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#partial-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/part-minuend.rq> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/part-minuend.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#partial-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#partial-minuend> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/part-minuend.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#graph-minus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#graph-minus> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "outer GRAPH operator does not affect MINUS disjointness" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#graph-minus> <http://www.w3.org/2000/01/rdf-schema#comment> "The outer GRAPH operator variable is not implied when checking that sides of the MINUS are disjoint." .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/graph-minus.rq> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/graph-minus.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#graph-minus> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b23 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation/manifest#graph-minus> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/graph-minus.srx> .

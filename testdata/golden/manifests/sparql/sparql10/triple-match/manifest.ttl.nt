@@ -1,0 +1,49 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Triple Match" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Some simple DAWG query evaluation test cases" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "dawg-triple-pattern-001" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple triple match" .
+_:b4 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-tp-01.rq> .
+_:b4 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b4 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/result-tp-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2005JanMar/0358> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "dawg-triple-pattern-002" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple triple match" .
+_:b5 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-tp-02.rq> .
+_:b5 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b5 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/result-tp-02.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2005JanMar/0358> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "dawg-triple-pattern-003" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple triple match - repeated variable" .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-tp-03.rq> .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/data-02.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b6 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/result-tp-03.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2005JanMar/0358> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "dawg-triple-pattern-004" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple triple match - two triples, common variable" .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-tp-04.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/result-tp-04.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2005JanMar/0358> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/triple-match/manifest#dawg-triple-pattern-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .

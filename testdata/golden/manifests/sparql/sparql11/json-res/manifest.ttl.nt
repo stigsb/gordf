@@ -1,0 +1,48 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "JSON Result Format" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "jsonres01 - JSON Result Format" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/2000/01/rdf-schema#comment> "SELECT * WHERE { ?S ?P ?O }" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-08-16#resolution_2> .
+_:b4 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres01.rq> .
+_:b4 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b4 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres01.srj> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "jsonres02 - JSON Result Format" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/2000/01/rdf-schema#comment> "SELECT with OPTIONAL (i.e. not all vars bound in all results)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-08-16#resolution_2> .
+_:b5 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres02.rq> .
+_:b5 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b5 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres02.srj> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "jsonres03 - JSON Result Format" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/2000/01/rdf-schema#comment> "ASK - answer: true" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-08-16#resolution_2> .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres03.rq> .
+_:b6 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b6 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres03.srj> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "jsonres04 - JSON Result Format" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/2000/01/rdf-schema#comment> "ASK - answer: false" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-08-16#resolution_2> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres04.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/data.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/json-res/manifest#jsonres04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres04.srj> .

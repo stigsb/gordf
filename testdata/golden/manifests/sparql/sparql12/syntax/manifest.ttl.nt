@@ -1,0 +1,35 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Syntax" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#nested-aggregate-functions> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#duplicated-values-variable> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-1> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-1> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-2> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-3> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#nested-aggregate-functions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#nested-aggregate-functions> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Nested aggregate functions" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#nested-aggregate-functions> <http://www.w3.org/2000/01/rdf-schema#comment> "The expression argument of an aggregate function can not contain an aggregate function." .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#nested-aggregate-functions> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/nested-aggregate-functions.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#duplicated-values-variable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#duplicated-values-variable> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Duplicated variable in a VALUES clause" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#duplicated-values-variable> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/duplicated-values-variable.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#PositiveSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP BY in-scope" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/group-by-scope-1.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP BY variable in-scope (1)" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/group-by-scope-bad-1.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP BY variable in-scope (2)" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/group-by-scope-bad-2.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP BY expression in-scope" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/manifest#group-by-scope-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/group-by-scope-bad-3.rq> .

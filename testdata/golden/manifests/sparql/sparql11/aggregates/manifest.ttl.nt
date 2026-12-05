@@ -1,0 +1,478 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "Aggregates" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-04> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-05> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-06> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-03> .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b23 .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b29 .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b30 .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b31 .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b32 .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-1> .
+_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b33 .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-2> .
+_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b34 .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-graph> .
+_:b34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b35 .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-multiple-having> .
+_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b36 .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-fn> .
+_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b37 .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-builtin> .
+_:b37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b38 .
+_:b39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-distinct> .
+_:b38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b39 .
+_:b40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-distinct> .
+_:b39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b40 .
+_:b41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-rows-distinct> .
+_:b40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b41 .
+_:b42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-distinct> .
+_:b41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b42 .
+_:b43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-distinct> .
+_:b42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b43 .
+_:b44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-distinct> .
+_:b43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b44 .
+_:b45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-distinct> .
+_:b44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b45 .
+_:b46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-distinct> .
+_:b45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b46 .
+_:b46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple count" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b47 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.rq> .
+_:b47 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b47 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2000/01/rdf-schema#comment> "Count with grouping" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b48 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg02.rq> .
+_:b48 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b48 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2000/01/rdf-schema#comment> "Count with grouping and HAVING clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b49 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg03.rq> .
+_:b49 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b49 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 4" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2000/01/rdf-schema#comment> "Count(*)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b50 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg04.rq> .
+_:b50 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b50 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg04.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 5" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2000/01/rdf-schema#comment> "Count(*) with grouping" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b51 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg05.rq> .
+_:b51 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b51 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg05.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 6" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2000/01/rdf-schema#comment> "Count(*) with HAVING Count(*)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b52 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg06.rq> .
+_:b52 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b52 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg06.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 7" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2000/01/rdf-schema#comment> "Count(*) with grouping and HAVING Count(*)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b53 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg07.rq> .
+_:b53 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b53 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg07.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 8" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/2000/01/rdf-schema#comment> "grouping by expression, done wrong" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg08.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 8b" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2000/01/rdf-schema#comment> "grouping by expression, done correctly" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+_:b54 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg08b.rq> .
+_:b54 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg08.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b54 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg08b> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg08b.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 9" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/2000/01/rdf-schema#comment> "Projection of an ungrouped variable (not appearing in the GROUP BY expression)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg09.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 10" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/2000/01/rdf-schema#comment> "Projection of an ungrouped variable (no GROUP BY expression at all)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg10.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 11" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/2000/01/rdf-schema#comment> "Use of an ungrouped variable in a project expression" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg11> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg11.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest11> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT 12" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/2000/01/rdf-schema#comment> "Use of an ungrouped variable in a project expression, where the variable appears in a GROUP BY expression" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-01-31#resolution_3> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg12> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg12.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b55 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-1.rq> .
+_:b55 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-1.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b55 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-1.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b56 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-2.rq> .
+_:b56 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-1.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b56 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-2.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT with SEPARATOR" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b57 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-3.rq> .
+_:b57 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-1.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b57 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-3.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT with same language tag" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+_:b58 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-4.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b58 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-4.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT with different language tags" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+_:b59 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-5.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b59 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-5.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT with one element" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+_:b60 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-6.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b60 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-6.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "AVG" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#avg> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b61 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-01.rq> .
+_:b61 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b61 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "AVG with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#avg> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b62 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-02.rq> .
+_:b62 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric2.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b62 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "AVG with empty group (value defined to be 0)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#avg> .
+_:b63 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-03.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b63 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "MIN" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#min> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b64 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-min-01.rq> .
+_:b64 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b64 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-min-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "MIN with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#min> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b65 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-min-02.rq> .
+_:b65 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b65 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-min-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "MAX" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#max> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b66 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-max-01.rq> .
+_:b66 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b66 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-max-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "MAX with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#max> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b67 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-max-02.rq> .
+_:b67 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b67 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-max-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "SUM" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#sum> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b68 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-01.rq> .
+_:b68 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b68 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "SUM with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#sum> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b69 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-02.rq> .
+_:b69 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric2.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b69 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "SAMPLE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#sample> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b70 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sample-01.rq> .
+_:b70 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b70 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sample-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Error in AVG" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#aggregate> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2000/01/rdf-schema#comment> "Error in AVG return no binding" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b71 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-01.rq> .
+_:b71 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b71 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Protect from error in AVG" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#aggregate> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2000/01/rdf-schema#comment> "Protect from error in AVG using IF and COALESCE" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2010-09-07#resolution_2> .
+_:b72 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-02.rq> .
+_:b72 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b72 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-err-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "agg on empty set, explicit grouping" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> <http://www.w3.org/2000/01/rdf-schema#comment> "aggregating empty results returns no rows, as there are no grouped results." .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#aggregate> .
+_:b73 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-max-1.rq> .
+_:b73 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/empty.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b73 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-max-1.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "agg on empty set, no grouping" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> <http://www.w3.org/2000/01/rdf-schema#comment> "aggregating empty results with no group-by always returns a single result." .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#aggregate> .
+_:b74 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-max-2.rq> .
+_:b74 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/empty.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b74 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-max-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-max-2.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT: no match, with group" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-1> <http://www.w3.org/2000/01/rdf-schema#comment> "counting no results with grouping returns no results." .
+_:b75 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-1.rq> .
+_:b75 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/empty.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b75 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-1.srj> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT: no match, no group" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-2> <http://www.w3.org/2000/01/rdf-schema#comment> "counting no results without grouping always returns a single result." .
+_:b76 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-2.rq> .
+_:b76 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/empty.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b76 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-2.srj> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-graph> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT: no GROUP BY inside of GRAPH" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-graph> <http://www.w3.org/2000/01/rdf-schema#comment> "counting without grouping always returns a single result per named graph." .
+_:b77 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-graph.rq> .
+_:b77 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/empty.ttl> .
+_:b77 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/singleton.ttl> .
+_:b77 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/pair.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-graph> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b77 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-empty-group-count-graph> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-graph.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-multiple-having> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-multiple-having> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "HAVING: multiple conditions" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-multiple-having> <http://www.w3.org/2000/01/rdf-schema#comment> "HAVING can contain multiple conditions." .
+_:b78 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-multiple-having.rq> .
+_:b78 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-multiple-having> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b78 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-multiple-having> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-multiple-having.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-fn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-fn> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP BY with a function" .
+_:b79 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-group-fn.rq> .
+_:b79 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-fn> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b79 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-fn> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-group-fn.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-builtin> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-builtin> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP BY with a built-in function" .
+_:b80 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-group-builtin.rq> .
+_:b80 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-builtin> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b80 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-group-builtin> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-group-builtin.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "AVG DISTINCT with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#avg> .
+_:b81 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-distinct.rq> .
+_:b81 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b81 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-avg-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT DISTINCT with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+_:b82 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-count-distinct.rq> .
+_:b82 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b82 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-count-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-rows-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-rows-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "COUNT(DISTINCT *) with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-rows-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#count> .
+_:b83 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-count-rows-distinct.rq> .
+_:b83 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-rows-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b83 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-count-rows-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-count-rows-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GROUP_CONCAT DISTINCT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#group_concat> .
+_:b84 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-distinct.rq> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b84 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-groupconcat-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "MAX DISTINCT with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#max> .
+_:b85 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-max-distinct.rq> .
+_:b85 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b85 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-max-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-max-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "MIN DISTINCT with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#min> .
+_:b86 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-min-distinct.rq> .
+_:b86 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b86 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-min-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-min-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "SAMPLE DISTINCT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#sample> .
+_:b87 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sample-distinct.rq> .
+_:b87 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b87 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sample-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sample-01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "SUM DISTINCT with GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#feature> <http://www.w3.org/ns/sparql#sum> .
+_:b88 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-distinct.rq> .
+_:b88 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-numeric-duplicates.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b88 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/aggregates/manifest#agg-sum-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-distinct.srx> .
