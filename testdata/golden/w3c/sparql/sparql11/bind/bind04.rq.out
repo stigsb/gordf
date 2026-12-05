@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind04.rq>
+SELECT ?o ?p ?s (?nova AS ?z) WHERE { ?s ?p ?o . }

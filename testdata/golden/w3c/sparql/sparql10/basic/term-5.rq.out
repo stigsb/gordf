@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/term-5.rq>
+SELECT ?p WHERE { <http://example.org/ns#x> ?p "123.0"^^<http://www.w3.org/2001/XMLSchema#decimal> . }

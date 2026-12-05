@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/nps_direct_and_inverse.rq>
+SELECT ?s ?o WHERE { ?s (!(<http://example.org/pd>) | ^(!(<http://example.org/pr>))) ?o . }

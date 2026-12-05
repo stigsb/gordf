@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-1.rq>
+SELECT ?g ?x  FROM NAMED <http://example.org/g1> WHERE { GRAPH ?g { VALUES ( ?g ?x ) { ( UNDEF "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/g1> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/g2> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/unknown> "4"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } }

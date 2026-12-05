@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-graph.rq>
+SELECT ?g ?c WHERE { GRAPH ?g { { SELECT (?g0 AS ?c) WHERE { {SELECT (COUNT(*) AS ?g0) WHERE { ?s <http://example/p> ?x . FILTER(!(?x = <http://example/o>)) }} } } } }

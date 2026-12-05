@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/cast/cast-double.rq>
+SELECT ?a ?v (<http://www.w3.org/2001/XMLSchema#double>(?v) AS ?double) WHERE { ?a <http://example.org/p> ?v . }

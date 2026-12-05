@@ -1,0 +1,2 @@
+<http://example/s1> <http://example/p> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://example/s2> <http://example/p> <<( <http://example/s1> <http://example/p> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> )>> .

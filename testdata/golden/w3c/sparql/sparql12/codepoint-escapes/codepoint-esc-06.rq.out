@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-06.rq>
+SELECT ?v WHERE { VALUES ( ?v ) { ( "abc👾" )  } }

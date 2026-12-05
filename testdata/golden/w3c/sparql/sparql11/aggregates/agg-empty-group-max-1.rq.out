@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-max-1.rq>
+SELECT ?x (?g0 AS ?max) WHERE { {SELECT (MAX(?value) AS ?g0) ?x WHERE { ?x <http://example.com/p> ?value . } GROUP BY ?x} }

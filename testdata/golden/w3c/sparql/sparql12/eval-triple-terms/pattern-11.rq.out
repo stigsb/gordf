@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/pattern-11.rq>
+SELECT ?s WHERE { { { { ?s ?p <<( ?st ?pt "o" )>> . } UNION { ?s ?p <<( ?st ?pt "1"^^<http://www.w3.org/2001/XMLSchema#integer> )>> . } } UNION { ?s ?p <<( ?st ?pt "true"^^<http://www.w3.org/2001/XMLSchema#boolean> )>> . } } UNION { ?s ?p <<( ?st ?pt <<( ?st2 ?pt2 ?ot2 )>> )>> . } }

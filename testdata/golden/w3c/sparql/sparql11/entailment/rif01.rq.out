@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rif01.rq>
+SELECT ?nephew ?uncle WHERE { ?nephew <http://example.org/ns#uncle> ?uncle . }

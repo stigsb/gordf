@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/lcase01.rq>
+SELECT ?s (LCASE(?str) AS ?lstr) WHERE { ?s <http://example.org/str> ?str . }

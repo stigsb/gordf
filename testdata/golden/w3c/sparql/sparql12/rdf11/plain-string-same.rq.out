@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/plain-string-same.rq>
+ASK WHERE { SELECT * WHERE {  FILTER(sameTerm("foo", "foo")) } }

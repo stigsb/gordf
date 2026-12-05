@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-builtin/q-langMatches-4.rq>
+SELECT ?p ?v WHERE { <http://example.org/#x> ?p ?v . FILTER(!LANGMATCHES(LANG(?v), "*")) }

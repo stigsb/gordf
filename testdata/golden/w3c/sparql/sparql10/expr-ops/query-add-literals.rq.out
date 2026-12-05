@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-add-literals.rq>
+ASK WHERE { SELECT * WHERE {  FILTER((+"1"^^<http://www.w3.org/2001/XMLSchema#integer> + -"1"^^<http://www.w3.org/2001/XMLSchema#integer> + +"2.0"^^<http://www.w3.org/2001/XMLSchema#decimal> + -"2.0"^^<http://www.w3.org/2001/XMLSchema#decimal> + +"3e0"^^<http://www.w3.org/2001/XMLSchema#double> + -"3e0"^^<http://www.w3.org/2001/XMLSchema#double> = "0"^^<http://www.w3.org/2001/XMLSchema#integer>)) } }

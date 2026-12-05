@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syn-pname-01.rq>
+ASK WHERE { SELECT * WHERE {  } }

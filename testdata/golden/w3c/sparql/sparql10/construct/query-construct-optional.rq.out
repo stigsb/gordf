@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/construct/query-construct-optional.rq>
+CONSTRUCT { ?x <http://example/p2> ?v . } WHERE { SELECT ?o ?v ?x WHERE { ?x <http://example/p> ?o . OPTIONAL { ?o <http://example/q> ?v . } } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/reduced/reduced-1.rq>
+SELECT REDUCED ?o ?s WHERE { { ?s <http://example/p> ?o . } UNION { ?s <http://example/q> ?o . } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-7.rq>
+SELECT ?o ?p WHERE { _:b0 ?p ?o ._:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/a> <http://example/b> <http://example/c> )>> .<http://example/a> <http://example/b> <http://example/c> . }

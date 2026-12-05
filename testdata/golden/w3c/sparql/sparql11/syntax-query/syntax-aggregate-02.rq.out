@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-aggregate-02.rq>
+SELECT (?g0 AS ?count) WHERE { {SELECT (COUNT(DISTINCT *) AS ?g0) WHERE {  }} }

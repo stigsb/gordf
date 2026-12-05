@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-join.rq>
+SELECT ?s (?g0 AS ?c) WHERE { {SELECT (COUNT(*) AS ?g0) ?s WHERE { ?s ?p ?o . } GROUP BY ?s} VALUES ( ?s ) { ( <http://example.org/a> ) ( <http://example.org/d> )  } }

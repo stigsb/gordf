@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/path-ng-02.rq>
+SELECT ?t WHERE { GRAPH ?g { ?s (<http://www.example.org/p1>)* ?t . } FILTER((?g = <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/ng-01.ttl>)) }

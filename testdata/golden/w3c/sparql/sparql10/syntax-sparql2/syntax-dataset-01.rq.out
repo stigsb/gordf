@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-dataset-01.rq>
+SELECT ?x  FROM <http://example.org/graph> WHERE {  }

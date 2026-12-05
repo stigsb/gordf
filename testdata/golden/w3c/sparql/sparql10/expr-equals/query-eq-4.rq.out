@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-equals/query-eq-4.rq>
+SELECT ?x WHERE { ?x <http://example.org/things#p> ?v . FILTER((?v = "zzz")) }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq13.rq>
+SELECT DISTINCT ?O1 ?O2 WHERE { _:b0 <http://www.w3.org/2000/01/rdf-schema#label> ?L .?O1 <http://www.example.orghasItem> _:b0 . { SELECT ?O2 WHERE { _:b1 <http://www.w3.org/2000/01/rdf-schema#label> ?L .?O2 <http://www.example.orghasItem> _:b1 . } } } ORDER BY ASC(?O1) ASC(?O2)

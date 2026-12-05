@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/bind07.rq>
+SELECT ?s ?p ?o ?z WHERE { ?s ?p ?o .?p <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> . {  BIND(?o + "1"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?z) } UNION {  BIND(?o + "2"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?z) } }

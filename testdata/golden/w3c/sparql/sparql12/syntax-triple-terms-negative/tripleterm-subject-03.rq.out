@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-negative/tripleterm-subject-03.rq>
+SELECT (TRIPLE(TRIPLE(<http://example.com/ns#s>, <http://example.com/ns#p>, <http://example.com/ns#o>), <http://example.com/ns#q>, <http://example.com/ns#z>) AS ?X) WHERE {  }

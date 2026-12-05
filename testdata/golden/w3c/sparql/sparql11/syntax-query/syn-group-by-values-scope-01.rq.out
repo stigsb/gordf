@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syn-group-by-values-scope-01.rq>
+SELECT ?s ?v WHERE { {SELECT ?s WHERE { ?s <http://example/p> ?o . } GROUP BY ?s} VALUES ( ?v ) { ( "1"^^<http://www.w3.org/2001/XMLSchema#integer> )  } }

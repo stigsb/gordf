@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql4/syn-10.rq>
+SELECT ?p ?q ?v WHERE { { _:b0 ?p ?v ._:b0 ?q _:b0 . } UNION { _:b1 ?q _:b2 . } }

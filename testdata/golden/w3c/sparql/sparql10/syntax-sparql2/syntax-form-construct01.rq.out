@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-form-construct01.rq>
+CONSTRUCT { ?s <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/p1> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/o> . ?s <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/p2> ?o . } WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/grouping/group01.rq>
+SELECT ?v (?g0 AS ?cnt) WHERE { {SELECT (COUNT(*) AS ?g0) ?v WHERE { ?s <http://example/p> ?v . } GROUP BY ?v} }

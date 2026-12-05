@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/op-1.rq>
+SELECT ?left ?right ?x WHERE { ?x <http://example/left> ?left .?x <http://example/right> ?right . FILTER(sameTerm(?left, ?right)) }

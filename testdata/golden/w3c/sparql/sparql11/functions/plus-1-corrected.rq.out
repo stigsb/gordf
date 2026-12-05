@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/plus-1-corrected.rq>
+SELECT ?x ?y (?x + ?y AS ?sum) WHERE { ?s <http://example/p> ?x .?s <http://example/q> ?y . }

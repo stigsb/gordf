@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syn-pname-09.rq>
+SELECT * WHERE { <http://example/a> <http://example/123> <http://example/12.3> .<http://example/:> <http://example/z#:> <http://example/_12.3_> . }

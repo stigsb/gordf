@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql3/syn-bad-26.rq>
+SELECT * WHERE {  FILTER(((?x < ?a) && (?b > ?y))) }

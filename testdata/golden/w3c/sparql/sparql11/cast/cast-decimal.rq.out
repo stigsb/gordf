@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/cast/cast-decimal.rq>
+SELECT ?a ?v (<http://www.w3.org/2001/XMLSchema#decimal>(?v) AS ?decimal) WHERE { ?a <http://example.org/p> ?v . }

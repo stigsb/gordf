@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/contains01.rq>
+SELECT ?s ?str WHERE { ?s <http://example.org/str> ?str . FILTER(CONTAINS(?str, "a")) }

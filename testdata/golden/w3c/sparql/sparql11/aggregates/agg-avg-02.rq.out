@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-avg-02.rq>
+SELECT ?s (?g0 AS ?avg) WHERE { {SELECT (AVG(?o) AS ?g0) ?s WHERE { ?s ?p ?o . } GROUP BY ?s} FILTER((?g0 <= "2.0"^^<http://www.w3.org/2001/XMLSchema#decimal>)) }

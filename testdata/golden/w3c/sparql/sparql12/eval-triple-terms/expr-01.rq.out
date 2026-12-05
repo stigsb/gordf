@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/expr-01.rq>
+CONSTRUCT { ?g <http://example/graphContains> ?t . } WHERE { SELECT ?g ?o ?p ?s ?t WHERE { GRAPH ?g { ?s ?p ?o . BIND(TRIPLE(?s, ?p, ?o) AS ?t) } } }

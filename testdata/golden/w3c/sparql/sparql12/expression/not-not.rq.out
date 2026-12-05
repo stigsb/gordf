@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/not-not.rq>
+SELECT ?v (!!?v AS ?ebv) WHERE { VALUES ( ?v ) { ( "true"^^<http://www.w3.org/2001/XMLSchema#boolean> ) ( "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "a" ) ( "false"^^<http://www.w3.org/2001/XMLSchema#boolean> ) ( "0"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "" ) ( "a"@en ) ( "z"^^<http://www.w3.org/2001/XMLSchema#boolean> ) ( "2020-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> ) ( <http://example/a> )  } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql3/syn-08.rq>
+SELECT * WHERE { <http://example/ns#s> <http://example/ns#p> <http://example/ns#o> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/boolean-effective-value/query-bev-3.rq>
+SELECT ?a WHERE { ?a <http://example.org/ns#p> ?v . FILTER(("true"^^<http://www.w3.org/2001/XMLSchema#boolean> && ?v)) }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/zero_or_one_set_start.rq>
+SELECT ?s WHERE { ?s (<http://example/p>)? <http://example/o> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-qname-06.rq>
+SELECT * WHERE { <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-qname-06.rq#> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-qname-06.rq#> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-qname-06.rq#> . }

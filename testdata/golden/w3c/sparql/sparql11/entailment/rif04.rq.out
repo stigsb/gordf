@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rif04.rq>
+ASK WHERE { SELECT * WHERE { <http://example.org/testOntology.owl#g1> <http://example.org/testOntology.owl#isMAEConnectedTo> <http://example.org/testOntology.owl#pcg0> . } }

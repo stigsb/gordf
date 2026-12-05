@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/md5-01.rq>
+SELECT (MD5(?l) AS ?hash) WHERE { <http://example.org/s1> <http://example.org/str> ?l . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/expression/triple-on-undefs.rq>
+SELECT ?subject ?predicate ?object (TRIPLE(?subject, ?predicate, ?object) AS ?triple) WHERE { VALUES ( ?subject ?predicate ?object ) { ( <http://example/a> <http://example/b> <http://example/c> ) ( UNDEF <http://example/b> <http://example/c> ) ( <http://example/a> UNDEF <http://example/c> ) ( <http://example/a> <http://example/b> UNDEF )  } }

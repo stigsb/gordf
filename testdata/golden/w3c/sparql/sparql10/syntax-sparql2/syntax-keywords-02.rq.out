@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-keywords-02.rq>
+SELECT ?x ?z WHERE { ?x <http://example.org/ns#FILTER> ?z . FILTER(?z) }

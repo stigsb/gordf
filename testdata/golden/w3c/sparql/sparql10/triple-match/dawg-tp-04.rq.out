@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-tp-04.rq>
+SELECT ?name WHERE { ?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .?x <http://xmlns.com/foaf/0.1/name> ?name . }

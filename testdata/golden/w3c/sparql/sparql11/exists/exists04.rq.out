@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/exists/exists04.rq>
+SELECT ?p ?s WHERE { ?s ?p <http://www.example.org/o> . FILTER(EXISTS { ?s ?p <http://www.example.org/o1> . FILTER(EXISTS { ?s ?p <http://www.example.org/o2> . }) }) }

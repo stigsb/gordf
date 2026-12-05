@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strafter02.rq>
+SELECT ?s ?str (STRAFTER(?str, "b") AS ?ab) (STRAFTER(?str, "ab") AS ?aab) (STRAFTER(?str, "b"@cy) AS ?abcy) (STRAFTER(?str, "") AS ?a) (STRAFTER(?str, ""@en) AS ?aen) (STRAFTER(?str, "b") AS ?abx) (STRAFTER(?str, "xyz") AS ?axyzx) WHERE { ?s <http://example.org/str> ?str . }

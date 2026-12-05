@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/i18n/normalization-03.rq>
+SELECT ?S WHERE { ?S <http://example/vocab#p> <http://example.com:80/#abc> . }

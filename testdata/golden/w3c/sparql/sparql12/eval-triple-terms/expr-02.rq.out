@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/expr-02.rq>
+SELECT ?t WHERE { VALUES ( ?t ) { ( <<( <http://example/s> <http://example/p> <http://example/o> )>> ) ( <http://example/x> ) ( <<( <http://example/s> <http://example/p> <http://example/o1> )>> )  } FILTER((((isTRIPLE(?t) && (SUBJECT(?t) = <http://example/s>)) && (PREDICATE(?t) = <http://example/p>)) && (OBJECT(?t) = <http://example/o>))) }

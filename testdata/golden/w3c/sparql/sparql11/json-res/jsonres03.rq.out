@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres03.rq>
+ASK WHERE { SELECT * WHERE { <http://example.org/s1> <http://example.org/p1> <http://example.org/s2> . } }

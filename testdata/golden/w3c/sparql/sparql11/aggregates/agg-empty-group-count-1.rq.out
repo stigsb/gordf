@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-empty-group-count-1.rq>
+SELECT (?g0 AS ?C) WHERE { {SELECT (COUNT(*) AS ?g0) ?s WHERE { ?s <http://example/p> ?x . } GROUP BY ?s} }

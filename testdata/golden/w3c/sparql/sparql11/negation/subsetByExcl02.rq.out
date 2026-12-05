@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/subsetByExcl02.rq>
+SELECT ?animal WHERE { ?animal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation#Animal> . MINUS { ?animal <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?type . FILTER(((?type = <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation#Reptile>) || (?type = <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/negation#Insect>))) } }

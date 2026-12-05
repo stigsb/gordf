@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/bnode02.rq>
+SELECT (BNODE() AS ?b1) (BNODE() AS ?b2) WHERE {  }

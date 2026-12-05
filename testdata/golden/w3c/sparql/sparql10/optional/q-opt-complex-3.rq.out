@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-3.rq>
+SELECT ?name ?nick ?plan ?dept WHERE { ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .?person <http://xmlns.com/foaf/0.1/name> ?name . GRAPH ?x { _:b0 <http://xmlns.com/foaf/0.1/name> ?name ._:b0 <http://xmlns.com/foaf/0.1/nick> ?nick . } OPTIONAL { ?person <http://example.org/things#healthplan> ?plan . OPTIONAL { ?person <http://example.org/things#department> ?dept . } } }

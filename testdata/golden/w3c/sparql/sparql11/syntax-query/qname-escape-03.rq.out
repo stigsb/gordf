@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/qname-escape-03.rq>
+SELECT ?page ?title WHERE { ?page <http://ogp.me/ns#audio:title> ?title . }

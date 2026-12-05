@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-order-by.rq>
+SELECT ?s (?g0 AS ?count) WHERE { {SELECT (COUNT(*) AS ?g0) ?s WHERE { ?s ?p ?o . } GROUP BY ?s} VALUES ( ?s ?name ) { ( <http://example.org/a> "beta" ) ( <http://example.org/b> "Gamma" ) ( <http://example.org/c> "Alpha" )  } } ORDER BY ASC(LCASE(?name))

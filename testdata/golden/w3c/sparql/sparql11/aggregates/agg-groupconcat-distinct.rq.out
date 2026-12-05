@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-distinct.rq>
+ASK WHERE { SELECT ?g WHERE { { SELECT (?g0 AS ?g) WHERE { {SELECT (GROUP_CONCAT(DISTINCT ?o) AS ?g0) WHERE { VALUES ( ?o ) { ( "1" ) ( "2" ) ( "1" )  } }} } } FILTER(((?g = "1 2") || (?g = "2 1"))) } }

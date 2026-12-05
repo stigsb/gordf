@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax/group-by-scope-1.rq>
+SELECT ("123"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?z) WHERE { {SELECT ?s WHERE { ?s <http://example/p> ?z . } GROUP BY ?s} }

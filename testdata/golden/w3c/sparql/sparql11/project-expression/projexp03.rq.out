@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp03.rq>
+SELECT ?x ?y ?z ?sum ("2"^^<http://www.w3.org/2001/XMLSchema#integer> * ?sum AS ?twice) WHERE { ?x <http://www.example.org/schema#p> ?y .?x <http://www.example.org/schema#q> ?z . BIND(?y + ?z AS ?sum) }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-11.rq>
+SELECT ?v WHERE { _:b0 <http://example.org/ns#num> ?v . } ORDER BY ASC(?v)

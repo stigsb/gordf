@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/open-world/open-eq-04.rq>
+SELECT ?v ?x WHERE { ?x <http://example/ns#p> ?v . FILTER(!(?v = "1"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

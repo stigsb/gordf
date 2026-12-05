@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/nps_a.rq>
+SELECT ?s ?o WHERE { ?s !(<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>) ?o . }

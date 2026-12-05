@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/replace-case-insensitive.rq>
+SELECT (REPLACE("aAbBaC", "a", "~/", "i") AS ?new) WHERE {  }

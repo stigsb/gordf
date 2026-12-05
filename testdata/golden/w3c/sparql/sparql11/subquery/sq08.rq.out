@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq08.rq>
+SELECT ?x ?max WHERE { { SELECT (?g0 AS ?max) WHERE { {SELECT (MAX(?y) AS ?g0) WHERE { ?x <http://www.example.org/schema#p> ?y . }} } } ?x <http://www.example.org/schema#p> ?max . }

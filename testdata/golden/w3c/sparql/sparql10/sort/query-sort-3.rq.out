@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/sort/query-sort-3.rq>
+SELECT ?name ?mbox WHERE { ?x <http://xmlns.com/foaf/0.1/name> ?name . OPTIONAL { ?x <http://xmlns.com/foaf/0.1/mbox> ?mbox . } } ORDER BY ASC(?mbox)

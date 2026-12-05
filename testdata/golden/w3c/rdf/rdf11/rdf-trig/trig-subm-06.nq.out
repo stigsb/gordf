@@ -1,0 +1,8 @@
+_:b0 <http://example.org/base#a> <http://example.org/base#b> .
+_:b0 <http://example.org/base#c> <http://example.org/base#d> .
+_:b1 <http://example.org/base#g> <http://example.org/base#h> .
+<http://example.org/base#e> <http://example.org/base#f> _:b1 .
+_:b2 <http://example.org/base#a> <http://example.org/base#b> <http://example/graph> .
+_:b2 <http://example.org/base#c> <http://example.org/base#d> <http://example/graph> .
+_:b3 <http://example.org/base#g> <http://example.org/base#h> <http://example/graph> .
+<http://example.org/base#e> <http://example.org/base#f> _:b3 <http://example/graph> .

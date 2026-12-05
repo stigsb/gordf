@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strlang02.rq>
+SELECT ?s (STRLANG(STR(?str), "en-US") AS ?s2) WHERE { ?s <http://example.org/str> ?str . FILTER(LANGMATCHES(LANG(?str), "en")) }

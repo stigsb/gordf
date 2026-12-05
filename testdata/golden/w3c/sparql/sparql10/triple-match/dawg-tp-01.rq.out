@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/triple-match/dawg-tp-01.rq>
+SELECT ?p ?q WHERE { <http://example.org/data/x> ?p ?q . }

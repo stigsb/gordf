@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/pp03.rq>
+SELECT ?x WHERE { <http://www.example.org/instance#a> <http://www.example.org/schema#p1> _:b0 ._:b0 <http://www.example.org/schema#p2> _:b1 ._:b1 <http://www.example.org/schema#p3> _:b2 ._:b2 <http://www.example.org/schema#p4> ?x . }

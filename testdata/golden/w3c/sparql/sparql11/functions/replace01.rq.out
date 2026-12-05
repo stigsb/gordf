@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/replace01.rq>
+SELECT ?s (REPLACE(?str, "[^a-z0-9]", "-") AS ?new) WHERE { ?s <http://example.org/str> ?str . }

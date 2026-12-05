@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq09.rq>
+SELECT ?x ?y WHERE { { SELECT ?x WHERE { { SELECT ?x WHERE { ?x <http://www.example.org/schema#q> ?t . } } } } ?x <http://www.example.org/schema#p> ?y . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/grouping/group04.rq>
+SELECT ?X (?g0 AS ?S) WHERE { {SELECT (SAMPLE(?v) AS ?g0) ?X WHERE { ?s <http://example/p> ?v . OPTIONAL { ?s <http://example/q> ?w . } BIND(COALESCE(?w, "1605-11-05"^^<http://www.w3.org/2001/XMLSchema#date>) AS ?X) } GROUP BY ?X} }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/basic-tripleterm-03.rq>
+SELECT ?Y ?Z ?o ?p ?s WHERE { <<( ?s ?p ?o )>> ?Y ?Z . }

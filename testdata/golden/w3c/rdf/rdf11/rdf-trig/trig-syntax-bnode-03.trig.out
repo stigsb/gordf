@@ -1,0 +1,2 @@
+_:b0 <http://example/q> <http://example/o> .
+<http://example/s> <http://example/p> _:b0 .

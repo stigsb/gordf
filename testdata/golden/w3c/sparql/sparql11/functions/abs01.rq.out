@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/abs01.rq>
+SELECT ?num ?s WHERE { ?s <http://example.org/num> ?num . FILTER((ABS(?num) >= "2"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

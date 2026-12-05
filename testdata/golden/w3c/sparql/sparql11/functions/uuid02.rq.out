@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/uuid02.rq>
+ASK WHERE { SELECT ?u1 ?u2 WHERE {  BIND(UUID() AS ?u1) BIND(UUID() AS ?u2) FILTER(!(?u1 = ?u2)) } }

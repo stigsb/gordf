@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/exists-02.rq>
+SELECT ?set WHERE { ?set <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example/Set> . FILTER(EXISTS { ?set <http://example/member> "7"^^<http://www.w3.org/2001/XMLSchema#integer> . }) }

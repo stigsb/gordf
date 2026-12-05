@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strbefore02.rq>
+SELECT ?s ?str (STRBEFORE(?str, "b") AS ?bb) (STRBEFORE(?str, "bc") AS ?bbc) (STRBEFORE(?str, "b"@cy) AS ?bbcy) (STRBEFORE(?str, "") AS ?b) (STRBEFORE(?str, ""@en) AS ?ben) (STRBEFORE(?str, "b") AS ?bbx) (STRBEFORE(?str, "xyz") AS ?bxyzx) WHERE { ?s <http://example.org/str> ?str . }

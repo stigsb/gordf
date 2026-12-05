@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/basic-tripleterm-07.rq>
+CONSTRUCT { <http://example.com/ns#s> ?q <<( ?s ?p <http://example.com/ns#o> )>> . ?a ?b <<( ?s ?p ?o )>> . } WHERE { SELECT ?a ?b ?o ?p ?q ?s WHERE { <http://example.com/ns#s> ?q <<( ?s ?p <http://example.com/ns#o> )>> .?a ?b <<( ?s ?p ?o )>> . } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/round01.rq>
+SELECT ?s ?num (ROUND(?num) AS ?round) WHERE { ?s <http://example.org/num> ?num . }

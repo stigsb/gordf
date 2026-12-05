@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-ask.rq>
+ASK WHERE { SELECT ?o ?s WHERE { ?s <http://example.org/p> ?o . VALUES ( ?o ) { ( "42"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } }

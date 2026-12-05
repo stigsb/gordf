@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-01.rq>
+SELECT ?g (?g0 AS ?avg) (?g1 + ?g2 / "2"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?c) WHERE { {SELECT (AVG(?p) AS ?g0) (MIN(?p) AS ?g1) (MAX(?p) AS ?g2) ?g WHERE { ?g <http://example.com/data/#p> ?p . } GROUP BY ?g} }

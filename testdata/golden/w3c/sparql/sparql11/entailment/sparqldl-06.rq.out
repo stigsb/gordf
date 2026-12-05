@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/sparqldl-06.rq>
+ASK WHERE { SELECT * WHERE { <http://example.org/test#a> <http://example.org/test#p> _:b0 ._:b0 <http://example.org/test#r> _:b1 ._:b1 <http://example.org/test#t> _:b2 ._:b2 <http://example.org/test#s> <http://example.org/test#a> . } }

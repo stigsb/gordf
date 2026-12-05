@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/open-world/date-1.rq>
+SELECT ?v ?x WHERE { ?x <http://example/r> ?v . FILTER((?v = "2006-08-23"^^<http://www.w3.org/2001/XMLSchema#date>)) }

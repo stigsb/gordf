@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg03.rq>
+SELECT ?P (?g0 AS ?C) WHERE { {SELECT (COUNT(?O) AS ?g0) ?P WHERE { ?S ?P ?O . } GROUP BY ?P} FILTER((?g0 > "2"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-esc-02.rq>
+SELECT * WHERE { <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/x> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/p> "x\t" . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-nested-2.rq>
+SELECT ?g0 ?g1 ?o ?s WHERE { GRAPH ?g1 { GRAPH ?g0 { ?s <http://example.com/p> ?o . } } }

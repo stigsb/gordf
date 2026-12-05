@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-3.rq>
+SELECT ?mbox ?name WHERE { { ?x <http://xmlns.com/foaf/0.1/mbox> ?mbox . } UNION { ?x <http://xmlns.com/foaf/0.1/mbox> ?mbox .?x <http://xmlns.com/foaf/0.1/name> ?name . } }

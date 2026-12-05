@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/service/service07.rq>
+SELECT ?s ?o1 ?o2 WHERE { ?s ?p ?o1 . SERVICE SILENT <http://invalid.endpoint.org/sparql> { ?s ?p2 ?o2 . } }
