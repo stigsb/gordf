@@ -1,0 +1,2 @@
+BASE <https://example.test/046-pattern-optional-filter.rq>
+SELECT ?claim ?label WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . OPTIONAL { ?topic <http://www.w3.org/2004/02/skos/core#prefLabel> ?label . FILTER((LANG(?label) = "en")) } }

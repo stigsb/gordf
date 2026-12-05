@@ -1,0 +1,2 @@
+BASE <https://example.test/273-lex-iri-with-query-fragment.rq>
+SELECT * WHERE { <https://example.org/a?b=c&d=e#frag> <urn:isbn:0451450523> <mailto:someone@example.org> . }

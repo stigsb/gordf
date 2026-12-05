@@ -1,0 +1,2 @@
+BASE <https://example.test/132-lex-lang-tags.rq>
+SELECT ?p ?s WHERE { ?s ?p "a"@en-gb .?s ?p "b"@zh-hant-tw .?s ?p "c"@x-private .?s ?p "d"@de-ch-1996 . }

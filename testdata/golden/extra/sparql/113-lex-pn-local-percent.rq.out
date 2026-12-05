@@ -1,0 +1,2 @@
+BASE <https://example.test/113-lex-pn-local-percent.rq>
+SELECT * WHERE { <http://example.org/ns/caf%C3%A9> <http://example.org/ns/a%20b> <http://example.org/ns/100%25> . }

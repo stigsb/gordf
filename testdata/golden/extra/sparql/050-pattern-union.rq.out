@@ -1,0 +1,2 @@
+BASE <https://example.test/050-pattern-union.rq>
+SELECT ?entity ?name WHERE { { { ?entity <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .?entity <https://schema.org/name> ?name . } UNION { ?entity <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Organization> .?entity <https://schema.org/legalName> ?name . } } UNION { ?entity <http://www.w3.org/2000/01/rdf-schema#label> ?name . } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/175-rdf12-triple-term-subject.rq>
+SELECT ?o WHERE { <<( <https://data.sunstone.example/id/a> <https://w3id.org/sunstone/claim#b> <https://data.sunstone.example/id/c> )>> <https://w3id.org/sunstone/claim#p> ?o . }

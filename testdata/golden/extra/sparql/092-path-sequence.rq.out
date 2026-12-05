@@ -1,0 +1,2 @@
+BASE <https://example.test/092-path-sequence.rq>
+SELECT ?claim ?orgName WHERE { ?claim <https://w3id.org/sunstone/claim#assertedBy> _:b0 ._:b0 <https://schema.org/affiliation> _:b1 ._:b1 <https://schema.org/name> ?orgName . }

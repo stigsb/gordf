@@ -1,0 +1,2 @@
+BASE <https://example.test/247-dp-timeline-bins.rq>
+SELECT ?bin (?g0 AS ?n) WHERE { {SELECT (COUNT(?claim) AS ?g0) ?bin WHERE { ?claim <http://purl.org/dc/terms/date> ?date . BIND(CONCAT(STR(YEAR(?date)), "-", IF((MONTH(?date) < "10"^^<http://www.w3.org/2001/XMLSchema#integer>), CONCAT("0", STR(MONTH(?date))), STR(MONTH(?date)))) AS ?bin) } GROUP BY ?bin} } ORDER BY ASC(?bin)

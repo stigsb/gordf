@@ -1,0 +1,2 @@
+BASE <https://example.test/276-lex-tabs.rq>
+SELECT ?s WHERE { ?s ?p ?o . }

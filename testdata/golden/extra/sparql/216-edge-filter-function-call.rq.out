@@ -1,0 +1,2 @@
+BASE <https://example.test/216-edge-filter-function-call.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(((<http://example.org/fn#ok>(?o) && STRSTARTS(?o, "a")) && ?o)) }

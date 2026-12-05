@@ -1,0 +1,2 @@
+BASE <https://example.test/110-lex-no-whitespace.rq>
+SELECT ?o ?p ?q ?r ?s WHERE { ?s ?p ?o .?o ?q ?r . }

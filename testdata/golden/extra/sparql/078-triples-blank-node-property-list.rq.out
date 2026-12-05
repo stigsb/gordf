@@ -1,0 +1,2 @@
+BASE <https://example.test/078-triples-blank-node-property-list.rq>
+SELECT ?claim ?name WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> ._:b0 <https://schema.org/name> ?name .?claim <https://w3id.org/sunstone/claim#assertedBy> _:b0 . }

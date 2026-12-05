@@ -1,0 +1,2 @@
+BASE <https://example.test/217-edge-bind-in-optional.rq>
+SELECT ?copy ?o ?p ?s WHERE { ?s ?p ?o . OPTIONAL {  BIND(?o AS ?copy) } }

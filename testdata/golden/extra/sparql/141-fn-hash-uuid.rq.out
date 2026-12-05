@@ -1,0 +1,2 @@
+BASE <https://example.test/141-fn-hash-uuid.rq>
+SELECT (MD5(?t) AS ?md5) (SHA1(?t) AS ?sha1) (SHA256(?t) AS ?sha256) (SHA384(?t) AS ?sha384) (SHA512(?t) AS ?sha512) (UUID() AS ?u) (STRUUID() AS ?su) WHERE { ?s <https://w3id.org/sunstone/claim#text> ?t . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/119-lex-string-u-escapes.rq>
+SELECT ?p ?q ?s WHERE { ?s ?p "café 😀 A\n" .?s ?q "single é" . }

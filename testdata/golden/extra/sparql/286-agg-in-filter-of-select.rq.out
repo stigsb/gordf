@@ -1,0 +1,2 @@
+BASE <https://example.test/286-agg-in-filter-of-select.rq>
+SELECT ?t (?g0 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g0) ?t WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} FILTER((?n > "2"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

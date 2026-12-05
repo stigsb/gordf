@@ -1,0 +1,2 @@
+PREFIX ex: <http://example.org/ns/>
+SELECT * WHERE { ex:a\.b ex:c\-d ex:e\~f . ex:g\,h ex:i\;j ex:k\/l\?m\#n\@o\%p . ex:q\(r\) ex:s\*t\+u ex:v\=w\!x\$y\&z\' }

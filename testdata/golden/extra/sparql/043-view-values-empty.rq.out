@@ -1,0 +1,2 @@
+BASE <https://example.test/043-view-values-empty.rq>
+SELECT ?x WHERE { VALUES ( ?x ) {  } }

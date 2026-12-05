@@ -1,0 +1,2 @@
+BASE <https://example.test/261-dp-strlang-dir.rq>
+SELECT (STRLANGDIR(?t, "ar", "rtl") AS ?ar) (STRLANG(?t, "hi") AS ?hi) WHERE { ?c <https://w3id.org/sunstone/claim#text> ?t . FILTER((hasLANGDIR(?t) = "false"^^<http://www.w3.org/2001/XMLSchema#boolean>)) }

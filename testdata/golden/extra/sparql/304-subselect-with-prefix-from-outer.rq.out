@@ -1,0 +1,2 @@
+BASE <https://example.test/304-subselect-with-prefix-from-outer.rq>
+SELECT ?c ?s WHERE { { SELECT ?c WHERE { ?c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } } { SELECT ?c (STR(?c) AS ?s) WHERE { ?c ?p ?o . } } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/280-expr-unary-chains.rq>
+SELECT (-"- 1"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?a) (+"-1"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?b) (!!!?x AS ?c) WHERE { ?s ?p ?x . }

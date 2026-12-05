@@ -1,0 +1,2 @@
+BASE <https://example.test/040-view-values-multi-undef.rq>
+SELECT ?claim ?lang ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic .?claim <https://w3id.org/sunstone/claim#lang> ?lang . VALUES ( ?topic ?lang ) { ( <https://data.sunstone.example/id/topic-elections> "hi" ) ( <https://data.sunstone.example/id/topic-elections> UNDEF ) ( UNDEF "ta" )  } }

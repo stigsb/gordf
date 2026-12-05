@@ -1,0 +1,2 @@
+BASE <https://example.test/174-rdf12-expr-triple-term.rq>
+SELECT ?o ?p ?s ?t WHERE { ?s ?p ?o . BIND(TRIPLE(?s, <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>, ?o) AS ?t) FILTER((TRIPLE(?s, ?p, ?o) = TRIPLE(<https://data.sunstone.example/id/a>, <https://w3id.org/sunstone/claim#b>, "c"))) }

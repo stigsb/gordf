@@ -1,0 +1,2 @@
+BASE <https://example.test/094-path-star-plus-opt.rq>
+SELECT ?leaf ?rel ?root ?t WHERE { ?t (<http://www.w3.org/2004/02/skos/core#broader>)* ?root . ?t (<http://www.w3.org/2004/02/skos/core#narrower>)+ ?leaf . ?t (<http://www.w3.org/2004/02/skos/core#related>)? ?rel . }

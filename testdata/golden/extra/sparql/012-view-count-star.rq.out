@@ -1,0 +1,2 @@
+BASE <https://example.test/012-view-count-star.rq>
+SELECT (?g0 AS ?n) WHERE { {SELECT (COUNT(*) AS ?g0) WHERE { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . }} }

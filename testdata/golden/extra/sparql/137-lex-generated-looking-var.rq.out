@@ -1,0 +1,2 @@
+BASE <https://example.test/137-lex-generated-looking-var.rq>
+SELECT ?g0 WHERE { ?g0 ?p ?o . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/163-rdf12-reified-triple.rq>
+SELECT ?c ?claim ?topic WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?claim <https://w3id.org/sunstone/claim#about> ?topic )>> ._:b0 <https://w3id.org/sunstone/claim#confidence> ?c . }

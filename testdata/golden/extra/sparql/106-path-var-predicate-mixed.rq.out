@@ -1,0 +1,2 @@
+BASE <https://example.test/106-path-var-predicate-mixed.rq>
+SELECT ?o ?p ?q ?s ?x ?y WHERE { ?s ?p ?o .?s <https://w3id.org/sunstone/claim#a> _:b0 ._:b0 <https://w3id.org/sunstone/claim#b> ?x .?s ?q ?y . }

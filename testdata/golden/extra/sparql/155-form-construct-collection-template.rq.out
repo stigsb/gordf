@@ -1,0 +1,2 @@
+BASE <https://example.test/155-form-construct-collection-template.rq>
+CONSTRUCT { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ?b . _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> . _:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ?a . _:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b0 . ?s <https://w3id.org/sunstone/claim#pair> _:b1 . } WHERE { SELECT ?a ?b ?s WHERE { ?s <https://w3id.org/sunstone/claim#a> ?a .?s <https://w3id.org/sunstone/claim#b> ?b . } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/294-values-triple-term-dir-lang.rq>
+SELECT ?a ?b WHERE { VALUES ( ?a ?b ) { ( "x"@he--rtl <<( <https://data.sunstone.example/id/s> <https://data.sunstone.example/id/p> "o"@en--ltr )>> )  } }

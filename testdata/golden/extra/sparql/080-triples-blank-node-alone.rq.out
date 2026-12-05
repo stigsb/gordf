@@ -1,0 +1,2 @@
+BASE <https://example.test/080-triples-blank-node-alone.rq>
+SELECT ?name WHERE { _:b0 <https://schema.org/name> ?name . }

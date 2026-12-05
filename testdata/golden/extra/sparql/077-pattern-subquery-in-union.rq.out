@@ -1,0 +1,2 @@
+BASE <https://example.test/077-pattern-subquery-in-union.rq>
+SELECT ?x WHERE { { { SELECT ?x WHERE { ?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } LIMIT 1 } } UNION { { SELECT ?x WHERE { ?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Review> . } LIMIT 1 } } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/253-dp-inverse-functional-dupes.rq>
+SELECT ?email (?g0 AS ?people) WHERE { {SELECT (GROUP_CONCAT(STR(?p); SEPARATOR = " ") AS ?g0) (COUNT(?p) AS ?g1) ?email WHERE { ?p <https://schema.org/email> ?email . } GROUP BY ?email} FILTER((?g1 > "1"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

@@ -1,0 +1,2 @@
+BASE <https://example.test/029-view-having-multiple.rq>
+SELECT ?t (?g0 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g0) (SUM(?c) AS ?g1) ?t WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} FILTER((((?g0 > "1"^^<http://www.w3.org/2001/XMLSchema#integer>) && (?g1 < "100"^^<http://www.w3.org/2001/XMLSchema#integer>)) && STRSTARTS(STR(?t), "http"))) }

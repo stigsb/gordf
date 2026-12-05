@@ -1,0 +1,2 @@
+BASE <https://example.test/285-agg-nested-subselect-ids.rq>
+SELECT ?t (?g0 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g0) ?t ?reviews WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . { SELECT ?t (?g1 AS ?reviews) WHERE { {SELECT (COUNT(?r) AS ?g1) ?t WHERE { ?r <https://w3id.org/sunstone/claim#reviews> _:b0 ._:b0 <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} } } } GROUP BY ?t ?reviews} }

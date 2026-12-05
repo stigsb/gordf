@@ -1,0 +1,2 @@
+BASE <https://example.test/277-lex-variable-forms.rq>
+SELECT ?_x ?0abc ?x·y ?a‿b WHERE { ?_x ?0abc ?x·y .?a‿b ?p ?o . }

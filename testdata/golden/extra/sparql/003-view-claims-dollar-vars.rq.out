@@ -1,0 +1,2 @@
+BASE <https://example.test/003-view-claims-dollar-vars.rq>
+SELECT ?claim ?speaker WHERE { ?claim <https://w3id.org/sunstone/claim#assertedBy> ?speaker .?speaker <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> . }

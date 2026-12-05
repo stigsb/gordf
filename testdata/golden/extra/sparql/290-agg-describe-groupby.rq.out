@@ -1,0 +1,2 @@
+BASE <https://example.test/290-agg-describe-groupby.rq>
+DESCRIBE * WHERE { SELECT ?t WHERE { {SELECT ?t WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} } }

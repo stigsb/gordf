@@ -1,0 +1,2 @@
+BASE <https://example.test/035-view-bind-concat.rq>
+SELECT ?claim (CONCAT(?who, ": ", SUBSTR(?text, "1"^^<http://www.w3.org/2001/XMLSchema#integer>, "80"^^<http://www.w3.org/2001/XMLSchema#integer>), "...") AS ?display) WHERE { ?claim <https://w3id.org/sunstone/claim#text> ?text .?claim <https://w3id.org/sunstone/claim#assertedBy> _:b0 ._:b0 <https://schema.org/name> ?who . }

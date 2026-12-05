@@ -1,0 +1,2 @@
+BASE <https://example.test/047-pattern-optional-nested.rq>
+SELECT ?b ?c ?t WHERE { ?c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . OPTIONAL { ?c <https://w3id.org/sunstone/claim#about> ?t . OPTIONAL { ?t <http://www.w3.org/2004/02/skos/core#broader> ?b . } } }

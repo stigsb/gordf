@@ -1,0 +1,2 @@
+PREFIX ex: <http://example.org/ns/>
+SELECT * WHERE { ex:caf%C3%A9 ex:a%20b ex:100%25 }

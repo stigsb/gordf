@@ -1,0 +1,2 @@
+BASE <https://example.test/131-lex-booleans.rq>
+SELECT ?p ?q ?s WHERE { ?s ?p "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .?s ?q "false"^^<http://www.w3.org/2001/XMLSchema#boolean> . FILTER((!(?s = "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) || "true"^^<http://www.w3.org/2001/XMLSchema#boolean>)) }

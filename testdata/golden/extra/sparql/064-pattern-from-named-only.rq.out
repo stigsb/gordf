@@ -1,0 +1,2 @@
+BASE <https://example.test/064-pattern-from-named-only.rq>
+SELECT ?g ?o ?p ?s  FROM NAMED <https://data.sunstone.example/id/g> WHERE { GRAPH ?g { ?s ?p ?o . } }

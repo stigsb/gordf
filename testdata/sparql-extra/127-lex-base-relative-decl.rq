@@ -1,0 +1,4 @@
+BASE <sub/>
+PREFIX ex: <ns#>
+BASE <../other/>
+SELECT * WHERE { <s> ex:p <o> }

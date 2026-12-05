@@ -1,0 +1,2 @@
+BASE <https://example.test/100-path-seq-with-object-list.rq>
+SELECT ?o1 ?o2 ?o3 ?s WHERE { ?s <https://w3id.org/sunstone/claim#a> _:b0 ._:b0 <https://w3id.org/sunstone/claim#b> ?o1 .?s <https://w3id.org/sunstone/claim#a> _:b1 ._:b1 <https://w3id.org/sunstone/claim#b> ?o2 .?s <https://w3id.org/sunstone/claim#c> ?o3 . }

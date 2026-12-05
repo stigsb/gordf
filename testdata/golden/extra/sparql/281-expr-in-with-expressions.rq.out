@@ -1,0 +1,2 @@
+BASE <https://example.test/281-expr-in-with-expressions.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER((?o + "1"^^<http://www.w3.org/2001/XMLSchema#integer> IN ("1"^^<http://www.w3.org/2001/XMLSchema#integer>, "2"^^<http://www.w3.org/2001/XMLSchema#integer> * "3"^^<http://www.w3.org/2001/XMLSchema#integer>, STR(?s), ?p))) }

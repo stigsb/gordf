@@ -1,0 +1,2 @@
+BASE <https://example.test/038-view-select-expression-uses-earlier.rq>
+SELECT ?claim ?len (?len * "2"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?double) WHERE { ?claim <https://w3id.org/sunstone/claim#text> ?text . BIND(STRLEN(?text) AS ?len) }

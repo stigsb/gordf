@@ -1,0 +1,2 @@
+PREFIX ex: <http://example.org/one/>
+SELECT * WHERE { ex:s ex:p ?o }

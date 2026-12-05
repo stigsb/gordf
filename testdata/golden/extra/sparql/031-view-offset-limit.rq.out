@@ -1,0 +1,2 @@
+BASE <https://example.test/031-view-offset-limit.rq>
+SELECT ?claim WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } ORDER BY ASC(?claim) OFFSET 100 LIMIT 50

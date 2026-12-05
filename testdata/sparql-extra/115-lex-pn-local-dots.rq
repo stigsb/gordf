@@ -1,0 +1,2 @@
+PREFIX ex: <http://example.org/ns/>
+SELECT * WHERE { ex:a.b.c ex:p ex:o }

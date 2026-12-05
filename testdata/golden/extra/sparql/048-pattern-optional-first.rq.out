@@ -1,0 +1,2 @@
+BASE <https://example.test/048-pattern-optional-first.rq>
+SELECT ?c ?t WHERE {  OPTIONAL { ?c <https://w3id.org/sunstone/claim#about> ?t . } ?c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/260-dp-math-functions.rq>
+SELECT ?c (ROUND(?s * "100"^^<http://www.w3.org/2001/XMLSchema#integer>) / "100"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?rounded) (ABS(?s - "0.5"^^<http://www.w3.org/2001/XMLSchema#decimal>) AS ?dist) WHERE { ?c <https://w3id.org/sunstone/claim#score> ?s . FILTER(((?s >= "0"^^<http://www.w3.org/2001/XMLSchema#integer>) && (?s <= "1"^^<http://www.w3.org/2001/XMLSchema#integer>))) }

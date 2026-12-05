@@ -1,0 +1,2 @@
+BASE <https://example.test/168-rdf12-annotation.rq>
+SELECT ?c ?claim ?run ?topic WHERE { _:b0 <https://w3id.org/sunstone/claim#confidence> ?c ._:b0 <http://www.w3.org/ns/prov#wasGeneratedBy> ?run ._:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?claim <https://w3id.org/sunstone/claim#about> ?topic )>> .?claim <https://w3id.org/sunstone/claim#about> ?topic . }

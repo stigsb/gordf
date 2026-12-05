@@ -1,0 +1,2 @@
+BASE <https://example.test/144-fn-cast.rq>
+SELECT (<http://www.w3.org/2001/XMLSchema#integer>(?s) AS ?i) (<http://www.w3.org/2001/XMLSchema#double>("1.5") AS ?d) (<http://www.w3.org/2001/XMLSchema#boolean>(?b) AS ?bb) (<http://www.w3.org/2001/XMLSchema#dateTime>(?dt) AS ?x) WHERE { ?c <https://w3id.org/sunstone/claim#score> ?s .?c <https://w3id.org/sunstone/claim#flag> ?b .?c <http://purl.org/dc/terms/date> ?dt . }

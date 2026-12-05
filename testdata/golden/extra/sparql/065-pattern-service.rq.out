@@ -1,0 +1,2 @@
+BASE <https://example.test/065-pattern-service.rq>
+SELECT ?item ?label WHERE { ?claim <https://w3id.org/sunstone/claim#wikidata> ?item . SERVICE <https://query.wikidata.org/sparql> { ?item <http://www.w3.org/2000/01/rdf-schema#label> ?label . FILTER((LANG(?label) = "en")) } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/005-view-select-star-distinct-order.rq>
+SELECT DISTINCT ?claim ?label ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . OPTIONAL { ?topic <http://www.w3.org/2004/02/skos/core#prefLabel> ?label . } } ORDER BY DESC(?claim) ASC(?topic)

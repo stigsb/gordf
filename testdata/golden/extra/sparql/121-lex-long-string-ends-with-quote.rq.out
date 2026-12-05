@@ -1,0 +1,2 @@
+BASE <https://example.test/121-lex-long-string-ends-with-quote.rq>
+SELECT ?s WHERE { ?s <https://w3id.org/sunstone/claim#text> "ends with a quote\"" .?s <https://w3id.org/sunstone/claim#t2> "" .?s <https://w3id.org/sunstone/claim#t3> "" . }

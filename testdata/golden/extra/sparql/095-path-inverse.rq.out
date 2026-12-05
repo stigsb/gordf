@@ -1,0 +1,2 @@
+BASE <https://example.test/095-path-inverse.rq>
+SELECT ?claim ?s WHERE { ?claim <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/topic-elections> ._:b0 <https://w3id.org/sunstone/claim#reviews> ?claim ._:b0 <https://w3id.org/sunstone/claim#score> ?s . }

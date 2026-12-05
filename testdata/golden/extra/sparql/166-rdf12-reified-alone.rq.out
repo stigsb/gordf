@@ -1,0 +1,2 @@
+BASE <https://example.test/166-rdf12-reified-alone.rq>
+SELECT * WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <https://data.sunstone.example/id/a> <https://w3id.org/sunstone/claim#b> <https://data.sunstone.example/id/c> )>> . }

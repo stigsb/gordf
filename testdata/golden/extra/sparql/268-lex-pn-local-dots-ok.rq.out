@@ -1,0 +1,2 @@
+BASE <https://example.test/268-lex-pn-local-dots-ok.rq>
+SELECT * WHERE { <http://example.org/ns/a.b> <http://example.org/ns/p> <http://example.org/ns/o.o> .<http://example.org/ns/x..y> <http://example.org/ns/p> <http://example.org/ns/z> . }

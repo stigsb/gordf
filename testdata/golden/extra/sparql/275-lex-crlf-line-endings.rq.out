@@ -1,0 +1,2 @@
+BASE <https://example.test/275-lex-crlf-line-endings.rq>
+SELECT ?s WHERE { ?s ?p ?o . }

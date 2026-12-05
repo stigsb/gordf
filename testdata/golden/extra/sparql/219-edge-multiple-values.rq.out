@@ -1,0 +1,2 @@
+BASE <https://example.test/219-edge-multiple-values.rq>
+SELECT ?a ?b ?c WHERE { VALUES ( ?a ) { ( "1"^^<http://www.w3.org/2001/XMLSchema#integer> )  } VALUES ( ?b ) { ( "2"^^<http://www.w3.org/2001/XMLSchema#integer> )  } ?a ?b ?c . }

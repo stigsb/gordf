@@ -1,0 +1,2 @@
+BASE <https://example.test/055-pattern-filter-middle.rq>
+SELECT ?l ?o ?p ?s WHERE { ?s ?p ?o .?s <http://www.w3.org/2000/01/rdf-schema#label> ?l . FILTER(((?o > "3"^^<http://www.w3.org/2001/XMLSchema#integer>) && isLITERAL(?l))) }

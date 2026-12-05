@@ -1,0 +1,1 @@
+SELECT ?𝔸 WHERE { ?𝔸 ?p ?o }

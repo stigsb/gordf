@@ -1,0 +1,2 @@
+BASE <https://example.test/020-view-aggregate-in-order.rq>
+SELECT ?topic WHERE { {SELECT (COUNT(?claim) AS ?g0) ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . } GROUP BY ?topic} } ORDER BY DESC(?g0) LIMIT 10

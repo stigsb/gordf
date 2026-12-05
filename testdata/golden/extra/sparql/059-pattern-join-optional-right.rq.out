@@ -1,0 +1,2 @@
+BASE <https://example.test/059-pattern-join-optional-right.rq>
+SELECT ?l ?o ?p ?q ?r ?s WHERE { ?s ?p ?o . { ?s ?q ?r . OPTIONAL { ?r <http://www.w3.org/2000/01/rdf-schema#label> ?l . } } }

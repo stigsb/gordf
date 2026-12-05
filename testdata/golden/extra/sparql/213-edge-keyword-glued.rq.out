@@ -1,0 +1,2 @@
+BASE <https://example.test/213-edge-keyword-glued.rq>
+SELECT ?s WHERE { ?s ?p ?o . } ORDER BY ASC(?s) LIMIT 1

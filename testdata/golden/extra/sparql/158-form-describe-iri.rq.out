@@ -1,0 +1,2 @@
+BASE <https://example.test/158-form-describe-iri.rq>
+DESCRIBE * WHERE { SELECT (<https://data.sunstone.example/id/claim-1> AS ?g0) (<https://data.sunstone.example/id/claim-2> AS ?g1) WHERE {  } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/270-lex-keywords-mixed-case-ok.rq>
+SELECT ?s WHERE { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?o . OPTIONAL { ?s ?p ?q . } FILTER((isIRI(?s) && STRSTARTS(STR(?s), "h"))) } ORDER BY DESC(?s) LIMIT 1

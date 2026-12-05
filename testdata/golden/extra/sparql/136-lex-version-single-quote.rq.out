@@ -1,0 +1,2 @@
+BASE <https://example.test/136-lex-version-single-quote.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . }

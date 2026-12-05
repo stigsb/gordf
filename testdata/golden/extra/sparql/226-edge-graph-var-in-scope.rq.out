@@ -1,0 +1,2 @@
+BASE <https://example.test/226-edge-graph-var-in-scope.rq>
+SELECT ?g ?o ?p ?s WHERE { GRAPH ?g { ?s ?p ?o . } }

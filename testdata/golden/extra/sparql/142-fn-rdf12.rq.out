@@ -1,0 +1,2 @@
+BASE <https://example.test/142-fn-rdf12.rq>
+SELECT ?dir ?o ?p ?s ?sld ?t ?to ?tp ?ts WHERE { ?s ?p ?o . BIND(TRIPLE(?s, ?p, ?o) AS ?t) BIND(SUBJECT(?t) AS ?ts) BIND(PREDICATE(?t) AS ?tp) BIND(OBJECT(?t) AS ?to) BIND(LANGDIR(?o) AS ?dir) BIND(STRLANGDIR("x", "ar", "rtl") AS ?sld) FILTER(((isTRIPLE(?t) && hasLANG(?o)) || hasLANGDIR(?o))) }

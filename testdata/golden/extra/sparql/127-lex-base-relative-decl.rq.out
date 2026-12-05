@@ -1,0 +1,2 @@
+BASE <https://example.test/other/>
+SELECT * WHERE { <https://example.test/other/s> <https://example.test/sub/ns#p> <https://example.test/other/o> . }

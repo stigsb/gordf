@@ -1,0 +1,2 @@
+BASE <https://example.test/220-edge-extend-projection-order.rq>
+SELECT (?o AS ?x) ?s (STR(?s) AS ?y) WHERE { ?s ?p ?o . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/267-lex-pn-local-escapes-ok.rq>
+SELECT * WHERE { <http://example.org/ns/a.b> <http://example.org/ns/c-d> <http://example.org/ns/e~f> .<http://example.org/ns/g,h> <http://example.org/ns/i;j> <http://example.org/ns/k/l?m#n@o> .<http://example.org/ns/q(r)> <http://example.org/ns/s*t+u> <http://example.org/ns/v=w!x$y&z'> .<http://example.org/ns/_> <http://example.org/ns/p%41> <http://example.org/ns/o> . }

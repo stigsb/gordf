@@ -1,0 +1,2 @@
+BASE <https://example.test/283-expr-iri-comparison.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(((?p = <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>) || (?p = <http://example.org/p>))) }

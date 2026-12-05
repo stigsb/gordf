@@ -1,0 +1,2 @@
+BASE <https://example.test/063-pattern-from.rq>
+SELECT ?claim  FROM <https://data.sunstone.example/id/graph-claims> FROM <https://data.sunstone.example/id/graph-reviews> FROM NAMED <https://data.sunstone.example/id/graph-a> FROM NAMED <https://data.sunstone.example/id/graph-b> WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . }

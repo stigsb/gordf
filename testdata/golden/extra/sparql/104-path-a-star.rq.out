@@ -1,0 +1,2 @@
+BASE <https://example.test/104-path-a-star.rq>
+SELECT ?c ?s WHERE { ?s (<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>)* ?c . ?c (<http://www.w3.org/2000/01/rdf-schema#subClassOf>)+ <http://www.w3.org/2002/07/owl#Thing> . }

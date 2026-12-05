@@ -1,0 +1,2 @@
+BASE <https://example.test/249-dp-label-fallback.rq>
+SELECT ?x (COALESCE(?en, ?any, STR(?x)) AS ?label) WHERE { ?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> . OPTIONAL { ?x <http://www.w3.org/2004/02/skos/core#prefLabel> ?en . FILTER(LANGMATCHES(LANG(?en), "en")) } OPTIONAL { ?x <http://www.w3.org/2000/01/rdf-schema#label> ?any . } }

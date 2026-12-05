@@ -1,0 +1,2 @@
+BASE <https://example.test/146-fn-concat-empty-coalesce.rq>
+SELECT (CONCAT() AS ?c) (COALESCE() AS ?d) WHERE {  }

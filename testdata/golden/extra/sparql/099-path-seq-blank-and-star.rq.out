@@ -1,0 +1,2 @@
+BASE <https://example.test/099-path-seq-blank-and-star.rq>
+SELECT ?o ?s WHERE { ?s <https://w3id.org/sunstone/claim#a> _:b0 . _:b0 (<https://w3id.org/sunstone/claim#b>)* _:b1 . _:b1 <https://w3id.org/sunstone/claim#c> ?o . }

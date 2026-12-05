@@ -1,0 +1,2 @@
+BASE <https://example.test/060-pattern-join-minus-right.rq>
+SELECT ?o ?p ?q ?r ?s WHERE { ?s ?p ?o . { ?s ?q ?r . MINUS { ?r <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Thing> . } } }

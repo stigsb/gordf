@@ -1,0 +1,2 @@
+BASE <https://example.test/145-fn-in-empty.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(((?o IN ()) && !(?o IN ()))) }

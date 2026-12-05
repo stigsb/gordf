@@ -1,0 +1,2 @@
+BASE <https://example.test/289-agg-order-by-group-var.rq>
+SELECT ?t (?g0 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g0) ?t WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} } ORDER BY ASC(?n) ASC(?t)

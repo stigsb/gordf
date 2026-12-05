@@ -1,0 +1,2 @@
+BASE <https://example.test/235-dp-provenance-chain.rq>
+SELECT ?claim ?activity ?agent ?started WHERE { ?claim <http://www.w3.org/ns/prov#wasGeneratedBy> ?activity .?activity <http://www.w3.org/ns/prov#wasAssociatedWith> ?agent .?activity <http://www.w3.org/ns/prov#startedAtTime> ?started . OPTIONAL { ?activity <http://www.w3.org/ns/prov#used> _:b0 ._:b0 <http://purl.org/dc/terms/title> ?inputTitle . } FILTER((?started >= "2026-01-01T00:00:00Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>)) } ORDER BY DESC(?started)

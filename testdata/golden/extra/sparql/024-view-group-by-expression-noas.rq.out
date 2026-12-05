@@ -1,0 +1,2 @@
+BASE <https://example.test/024-view-group-by-expression-noas.rq>
+SELECT (?g0 AS ?n) WHERE { {SELECT (COUNT(?claim) AS ?g0) ?g1 WHERE { ?claim <http://purl.org/dc/terms/date> ?date . BIND(YEAR(?date) AS ?g1) } GROUP BY ?g1} }

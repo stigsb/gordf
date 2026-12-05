@@ -1,0 +1,2 @@
+BASE <https://example.test/002-view-claims-lang.rq>
+SELECT ?claim ?text WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> .?claim <https://w3id.org/sunstone/claim#text> ?text . FILTER(LANGMATCHES(LANG(?text), "en")) } ORDER BY ASC(?claim) LIMIT 100

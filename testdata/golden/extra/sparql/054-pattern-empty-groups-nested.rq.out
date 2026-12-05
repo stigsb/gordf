@@ -1,0 +1,2 @@
+BASE <https://example.test/054-pattern-empty-groups-nested.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/251-dp-graph-sizes.rq>
+SELECT ?g (?g0 AS ?triples) WHERE { {SELECT (COUNT(*) AS ?g0) ?g WHERE { GRAPH ?g { ?s ?p ?o . } } GROUP BY ?g} } ORDER BY DESC(?triples)

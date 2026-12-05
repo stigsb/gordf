@@ -1,0 +1,2 @@
+BASE <https://example.test/140-fn-numeric-date.rq>
+SELECT (ABS(?n) AS ?a) (CEIL(?n) AS ?c) ?d (DAY(?d) AS ?da) (FLOOR(?n) AS ?f) (HOURS(?d) AS ?h) (MINUTES(?d) AS ?mi) (MONTH(?d) AS ?mo) ?n (NOW() AS ?now) (ROUND(?n) AS ?r) (RAND() AS ?rnd) ?s (SECONDS(?d) AS ?se) (TIMEZONE(?d) AS ?tz1) (TZ(?d) AS ?tz2) (YEAR(?d) AS ?y) WHERE { ?s <http://purl.org/dc/terms/date> ?d .?s <https://w3id.org/sunstone/claim#score> ?n . }

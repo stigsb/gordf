@@ -1,0 +1,2 @@
+BASE <https://example.test/222-edge-order-then-distinct.rq>
+SELECT DISTINCT ?s (STR(?o) AS ?str) WHERE { ?s ?p ?o . } ORDER BY ASC(?str) LIMIT 3

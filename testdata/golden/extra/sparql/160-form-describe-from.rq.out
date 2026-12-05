@@ -1,0 +1,2 @@
+BASE <https://example.test/160-form-describe-from.rq>
+DESCRIBE * FROM <https://data.sunstone.example/id/g> FROM NAMED <https://data.sunstone.example/id/h> WHERE { SELECT ?s WHERE { ?s ?p ?o . } }

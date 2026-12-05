@@ -1,0 +1,2 @@
+BASE <https://example.test/023-view-group-by-expression.rq>
+SELECT ?year (?g0 AS ?n) WHERE { {SELECT (COUNT(?claim) AS ?g0) ?year WHERE { ?claim <http://purl.org/dc/terms/date> ?date . BIND(YEAR(?date) AS ?year) } GROUP BY ?year} } ORDER BY ASC(?year)

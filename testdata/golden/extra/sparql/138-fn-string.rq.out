@@ -1,0 +1,2 @@
+BASE <https://example.test/138-fn-string.rq>
+SELECT ?ab ?enc ?first ?norm ?rest ?s ?t ?tail WHERE { ?s <https://w3id.org/sunstone/claim#text> ?t . BIND(STRBEFORE(?t, " ") AS ?first) BIND(STRAFTER(?t, " ") AS ?rest) BIND(REPLACE(?t, "\\s+", " ", "i") AS ?norm) BIND(REPLACE(?t, "a", "b") AS ?ab) BIND(SUBSTR(?t, "2"^^<http://www.w3.org/2001/XMLSchema#integer>) AS ?tail) BIND(ENCODE_FOR_URI(?t) AS ?enc) FILTER((((CONTAINS(?t, "vote") || STRENDS(?t, "?")) || REGEX(?t, "^Elect", "i")) || REGEX(?t, "x"))) }

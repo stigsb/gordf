@@ -1,0 +1,2 @@
+BASE <https://example.test/118-lex-string-escapes.rq>
+SELECT ?p ?s WHERE { ?s ?p "tab\there\nnewline\r\"quoted\" \\backslash 'apos' \b\f" . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/254-dp-union-labels-lang.rq>
+SELECT ?x ?l WHERE { { { ?x <http://www.w3.org/2000/01/rdf-schema#label> ?l . } UNION { ?x <http://www.w3.org/2004/02/skos/core#prefLabel> ?l . } } UNION { ?x <http://www.w3.org/2004/02/skos/core#altLabel> ?l . FILTER((LANG(?l) = "")) } FILTER((STRLEN(?l) > "2"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

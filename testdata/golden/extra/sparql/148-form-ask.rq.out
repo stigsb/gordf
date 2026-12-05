@@ -1,0 +1,2 @@
+BASE <https://example.test/148-form-ask.rq>
+ASK WHERE { SELECT ?claim WHERE { ?claim <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/topic-elections> .?claim <https://w3id.org/sunstone/claim#lang> "hi" . } }

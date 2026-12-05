@@ -1,0 +1,2 @@
+BASE <https://example.test/037-view-select-expressions.rq>
+SELECT ?claim (STRLEN(?text) AS ?len) (UCASE(?text) AS ?upper) (LCASE(?text) AS ?lower) WHERE { ?claim <https://w3id.org/sunstone/claim#text> ?text . }

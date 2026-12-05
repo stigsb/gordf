@@ -1,0 +1,2 @@
+BASE <https://example.test/159-form-describe-var.rq>
+DESCRIBE * WHERE { SELECT ?claim (<https://data.sunstone.example/id/topic> AS ?g0) WHERE { ?claim <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/topic> . } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/296-graph-nested-union-minus.rq>
+SELECT ?g ?s WHERE { GRAPH ?g { { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } UNION { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Review> . } MINUS { ?s <https://w3id.org/sunstone/claim#hidden> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> . } } }

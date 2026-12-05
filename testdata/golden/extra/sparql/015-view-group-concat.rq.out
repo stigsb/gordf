@@ -1,0 +1,2 @@
+BASE <https://example.test/015-view-group-concat.rq>
+SELECT ?claim (?g0 AS ?labels) WHERE { {SELECT (GROUP_CONCAT(DISTINCT ?label; SEPARATOR = ", ") AS ?g0) ?claim WHERE { ?claim <https://w3id.org/sunstone/claim#about> _:b0 ._:b0 <http://www.w3.org/2004/02/skos/core#prefLabel> ?label . } GROUP BY ?claim} }

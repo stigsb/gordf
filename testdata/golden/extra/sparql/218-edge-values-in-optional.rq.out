@@ -1,0 +1,2 @@
+BASE <https://example.test/218-edge-values-in-optional.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . OPTIONAL { VALUES ( ?o ) { ( "1"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } }

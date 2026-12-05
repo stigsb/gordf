@@ -1,0 +1,2 @@
+BASE <https://example.test/069-pattern-filter-not-exists-paren.rq>
+SELECT ?claim WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . FILTER((NOT EXISTS { ?claim <https://w3id.org/sunstone/claim#verdict> ?v . } && BOUND(?claim))) }

@@ -1,0 +1,2 @@
+BASE <https://example.test/101-path-in-bnode-list.rq>
+SELECT ?x ?y WHERE { _:b0 <https://w3id.org/sunstone/claim#a> _:b1 ._:b1 <https://w3id.org/sunstone/claim#b> ?x ._:b0 <https://w3id.org/sunstone/claim#c> ?y . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/287-agg-same-expression-twice.rq>
+SELECT (?g0 AS ?a) (?g0 AS ?b) (?g1 AS ?c) WHERE { {SELECT (SUM(?w) AS ?g0) (SUM(DISTINCT ?w) AS ?g1) WHERE { ?x <https://w3id.org/sunstone/claim#weight> ?w . }} }

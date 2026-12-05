@@ -1,0 +1,2 @@
+BASE <https://example.test/129-lex-numbers-in-expressions.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER((((((?o > -"1"^^<http://www.w3.org/2001/XMLSchema#integer>) && (?o < +"10.5"^^<http://www.w3.org/2001/XMLSchema#decimal>)) && !(?o = "1e3"^^<http://www.w3.org/2001/XMLSchema#double>)) && (?o - "1"^^<http://www.w3.org/2001/XMLSchema#integer> >= "0"^^<http://www.w3.org/2001/XMLSchema#integer>)) && (?o * "2"^^<http://www.w3.org/2001/XMLSchema#integer> <= ?o / "3"^^<http://www.w3.org/2001/XMLSchema#integer>))) }

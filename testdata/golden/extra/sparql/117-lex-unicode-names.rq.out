@@ -1,0 +1,2 @@
+BASE <https://example.test/117-lex-unicode-names.rq>
+SELECT ?café ?名前 WHERE { ?café <http://example.org/ré/nom> ?名前 .?café <http://example.org/ré/ñandú> <http://example.org/ré/Ωmega> . }

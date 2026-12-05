@@ -1,0 +1,2 @@
+BASE <https://example.test/017-view-group-concat-sep-escape.rq>
+SELECT (?g0 AS ?all) WHERE { {SELECT (GROUP_CONCAT(?l; SEPARATOR = "\t|\n") AS ?g0) WHERE { ?x <http://www.w3.org/2000/01/rdf-schema#label> ?l . }} }
