@@ -24,3 +24,8 @@ Suites and the base IRI each input is parsed with (base + path):
 |---|---|---|
 | `w3c` | `testdata/rdf-tests` (Turtle, TriG, N-Triples, N-Quads, SPARQL 1.0–1.2 `.rq`) | `https://w3c.github.io/rdf-tests/` |
 | `oxigraph` | `testdata/oxigraph-tests` | `https://oxigraph.test/` |
+
+`units.jsonl.gz` holds unit-level results from `oracle units` for the
+requests made by `internal/gen/units_corpus.py`: language tag parsing and
+normalization, parsing every kind of term from text, canonical literal
+strings, and error messages. `langtag` and `rdf` test against it.

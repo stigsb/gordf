@@ -11,7 +11,12 @@
 //!     relabelled g0, g1, ... by first appearance, because spargebra makes
 //!     both up at random.
 //!
+//! oracle units < requests.jsonl
+//!     Unit-level results for langtag and rdf terms; see units.rs.
+//!
 //! Parse errors print the error to stderr and exit with status 1.
+
+mod units;
 
 use oxrdf::{BlankNode, GraphName, NamedOrBlankNode, Quad, Term, Triple};
 use oxttl::{NQuadsParser, NTriplesParser, TriGParser, TurtleParser};
@@ -216,6 +221,9 @@ fn generated_var_len(rest: &[char]) -> usize {
 
 fn main() {
     let args: Vec<String> = std::env::args().skip(1).collect();
+    if args.first().map(String::as_str) == Some("units") {
+        return units::run();
+    }
     let mut input = Vec::new();
     io::stdin()
         .read_to_end(&mut input)

@@ -24,7 +24,11 @@ it), or in https://github.com/oxigraph/oxigraph under `lib/`. Fixtures in
   flags. Streaming uses `io.Reader`; there is no async API.
 - Shared lexical rules go in `internal/lex`, as small functions over runes.
   Do not build a shared token stream.
-- Depend only on the standard library and `github.com/stigsb/goiri`.
+- Depend only on the standard library and `github.com/stigsb/goiri`. In a
+  sandbox without proxy.golang.org, fetch goiri straight from GitHub with
+  `GOPRIVATE=github.com/stigsb`.
+- Generated files, never edited by hand: `rdf/vocab.go`
+  (`internal/gen/vocab.py`) and everything under `testdata/golden`.
 - `gofmt`, `go vet` and `go test -race ./...` must pass (see CI).
 
 ## Suggested order
