@@ -6,6 +6,10 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      # Keep absolute checkout paths out of build outputs, so build cache
+      # entries don't depend on where the repository is checked out.
+      GOFLAGS: -trimpath
     steps:
       - uses: actions/checkout@v4
         with:
@@ -14,6 +18,7 @@ jobs:
         with:
           go-version-file: go.mod
       - run: test -z "$(gofmt -l $(git ls-files '*.go'))"
+      - run: go build ./...
       - run: go vet ./...
       - run: go test -race ./...
   # The committed golden files must be exactly what the pinned Rust crates
