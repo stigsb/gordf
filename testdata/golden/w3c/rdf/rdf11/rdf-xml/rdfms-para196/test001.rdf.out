@@ -1,0 +1,3 @@
+<http://example.org/> <http://www.w3.org/TR/REC-rdf-syntaxfoo> "permitted" .
+<http://example.org/> <http://www.w3.org/TR/REC-rdf-syntax-blah-blahbar> "also permitted" .
+<http://example.org/> <http://www.w3.org/TR/REC-rdf-syntax#baz> "this one also permitted" .

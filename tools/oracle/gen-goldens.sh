@@ -35,6 +35,7 @@ gen() { # suite srcdir base find-args...
       *.trig) run "$suite" "$rel" "$base" "$src" rdf trig ;;
       *.nt)   run "$suite" "$rel" "$base" "$src" rdf ntriples ;;
       *.nq)   run "$suite" "$rel" "$base" "$src" rdf nquads ;;
+      *.rdf)  run "$suite" "$rel" "$base" "$src" rdf rdfxml ;;
     esac
   done
 }
@@ -42,6 +43,7 @@ gen() { # suite srcdir base find-args...
 W3C=testdata/rdf-tests
 gen w3c "$W3C" "$BASE_W3C" \( -path './rdf/rdf1[12]/rdf-turtle/*' -o -path './rdf/rdf1[12]/rdf-trig/*' \
   -o -path './rdf/rdf1[12]/rdf-n-triples/*' -o -path './rdf/rdf1[12]/rdf-n-quads/*' \
+  -o -path './rdf/rdf1[12]/rdf-xml/*' \
   -o -path './sparql/sparql1[012]/*.rq' \)
 gen oxigraph testdata/oxigraph-tests "$BASE_OXI" -path '*'
 echo "accepted: $(find "$OUT" -name '*.out' | wc -l)  rejected: $(find "$OUT" -name '*.err' | wc -l)"

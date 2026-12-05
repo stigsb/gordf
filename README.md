@@ -8,8 +8,8 @@ pinned to the versions `sunstoneinstitute/data-platform` runs today. IRIs come
 from [goiri](https://github.com/stigsb/goiri).
 
 Status: `langtag` and `rdf` (terms, triples, quads, vocabularies, term
-parsing) are ported. The parsers and serializers in `ttl`, `sparql`, `rdfio`
-and `rdfxml` are not yet.
+parsing) and `rdfxml` (RDF/XML parser and serializer) are ported. The parsers
+and serializers in `ttl`, `sparql` and `rdfio` are not yet.
 
 | Package | Ports | Upstream lines (Rust) |
 |---|---|---|

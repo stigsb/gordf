@@ -1,0 +1,2 @@
+<http://example.org/file2#frag> <http://example.org/value> "v" .
+<http://example.org/dir/relFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/type> .
