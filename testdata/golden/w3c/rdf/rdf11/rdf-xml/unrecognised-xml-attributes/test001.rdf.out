@@ -1,0 +1,2 @@
+<http://example.org/thing> <http://example.org/schema#prop1> "blah" .
+<http://example.org/thing> <http://example.org/schema#prop2> "more" .

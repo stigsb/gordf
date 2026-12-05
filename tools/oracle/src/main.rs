@@ -103,6 +103,16 @@ fn rdf(format: &str, base: Option<&str>, input: &[u8]) {
             .for_slice(input)
             .collect::<Result<_, _>>()
             .unwrap_or_else(|e| fail(e)),
+        "rdfxml" => {
+            let mut p = oxrdfxml::RdfXmlParser::new();
+            if let Some(b) = base {
+                p = p.with_base_iri(b).unwrap_or_else(|e| fail(e));
+            }
+            p.for_slice(input)
+                .map(|r| r.map(|t| t.in_graph(GraphName::DefaultGraph)))
+                .collect::<Result<_, _>>()
+                .unwrap_or_else(|e| fail(e))
+        }
         other => fail(format!("unknown format {other}")),
     };
     let mut relabel = Relabel(HashMap::new());
