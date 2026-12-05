@@ -1,0 +1,16 @@
+[package]
+name = "oracle"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Reference output from the Rust crates that gordf ports"
+
+# Exact pins: these are the versions gordf ports, and the versions
+# sunstoneinstitute/data-platform runs today. Change them only together
+# with the port.
+[dependencies]
+oxrdf = { version = "=0.3.3", features = ["rdf-12"] }
+oxttl = { version = "=0.2.3", features = ["rdf-12"] }
+spargebra = { version = "=0.4.6", features = ["sparql-12"] }
+
+[workspace]
