@@ -1,0 +1,185 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/regex/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/regex/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "REGEX" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/regex/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/regex/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "SPARQL regex test cases" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/regex/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-optional> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-zero-or-more> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-one-or-more> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-exact> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-bound> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-upper-bounds> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot-all> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-case-insensitive> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters-case-insensitive> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end-multiline> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-char-class-expression> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-negative-char-class-expression> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces-class-expression> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "regex-query-001" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0029.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Simple unanchored match test" .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-query-001.rq> .
+_:b21 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-result-001.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "regex-query-002" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0029.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/2000/01/rdf-schema#comment> "Case insensitive unanchored match test" .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-query-002.rq> .
+_:b22 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b22 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-result-002.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "regex-query-003" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0029.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/2000/01/rdf-schema#comment> "Use/mention test" .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-query-003.rq> .
+_:b23 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b23 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-003> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-result-003.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "regex-query-004" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0029.html> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/2000/01/rdf-schema#comment> "str()+URI test" .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-query-004.rq> .
+_:b24 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-01.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b24 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#dawg-regex-004> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-result-004.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-optional> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-optional> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an ? quantifier" .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-optional.rq> .
+_:b25 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-optional> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b25 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-optional> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-optional.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-zero-or-more> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-zero-or-more> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an * quantifier" .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-zero-or-more.rq> .
+_:b26 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-zero-or-more> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b26 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-zero-or-more> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-zero-or-more.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-one-or-more> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-one-or-more> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with a + quantifier" .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-one-or-more.rq> .
+_:b27 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-one-or-more> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b27 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-one-or-more> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-one-or-more.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-exact> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-exact> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an {2} quantifier" .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-counted-exact.rq> .
+_:b28 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-exact> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b28 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-exact> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-counted-exact.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-bound> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an {,2} quantifier" .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-counted-lower-bound.rq> .
+_:b29 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-bound> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b29 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-bound> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-counted-lower-bound.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-upper-bounds> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-upper-bounds> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an {2,} quantifier" .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-counted-lower-upper-bounds.rq> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-upper-bounds> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b30 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-quantifier-counted-lower-upper-bounds> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-quantifier-counted-lower-upper-bounds.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an . operator" .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-dot.rq> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b31 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-dot.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot-all> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot-all> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with an . operator and the s option" .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-dot-all.rq> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot-all> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b32 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-dot-all> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-dot-all.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-case-insensitive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-case-insensitive> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with the i option" .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-case-insensitive.rq> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-case-insensitive> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b33 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-case-insensitive> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-case-insensitive.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with the q option" .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-no-metacharacters.rq> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b34 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-no-metacharacters.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters-case-insensitive> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters-case-insensitive> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with the iq option" .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-no-metacharacters-case-insensitive.rq> .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters-case-insensitive> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b35 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-no-metacharacters-case-insensitive> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-no-metacharacters.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with ^ and $" .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-start-end.rq> .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b36 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-start-end.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end-multiline> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end-multiline> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with ^ and $ and m option" .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-start-end-multiline.rq> .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end-multiline> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b37 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-start-end-multiline> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-start-end-multiline.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-char-class-expression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-char-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with [] expression" .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-char-class-expression.rq> .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-char-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b38 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-char-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-char-class-expression.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-negative-char-class-expression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-negative-char-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with a [^] expression" .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-negative-char-class-expression.rq> .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-negative-char-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b39 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-negative-char-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-negative-char-class-expression.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with the ignore spacing (x) option" .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-ignore-whitespaces.rq> .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b40 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-ignore-whitespaces.srx> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces-class-expression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "REGEX with the ignore spacing (x) option with class expression" .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-ignore-whitespaces-class-expression.rq> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-data-quantifiers.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b41 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/regex/manifest#regex-ignore-whitespaces-class-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-ignore-whitespaces-class-expression.srx> .

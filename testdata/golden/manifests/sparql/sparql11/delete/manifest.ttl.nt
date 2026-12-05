@@ -1,0 +1,390 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/delete/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/delete/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "DELETE" .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/delete/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/delete/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Tests for SPARQL UPDATE" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/delete/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of an existing triple from the default graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-01.ru> .
+_:b19 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b19 .
+_:b20 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b20 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of an existing triple from a named graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-02.ru> .
+_:b22 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b21 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b22 .
+_:b22 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b21 .
+_:b23 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s.ttl> .
+_:b24 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b23 .
+_:b23 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b24 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of a non-existing triple from the default graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b25 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-03.ru> .
+_:b25 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b25 .
+_:b26 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b26 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 4" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of a non-existing triple from a named graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b27 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-04.ru> .
+_:b28 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b27 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b28 .
+_:b28 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b27 .
+_:b29 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b30 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b29 .
+_:b29 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b30 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph-specific DELETE 1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/2000/01/rdf-schema#comment> "Test 1 for DELETE only modifying the desired graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-05.ru> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b32 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b32 .
+_:b32 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b33 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b31 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b33 .
+_:b33 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b31 .
+_:b34 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s.ttl> .
+_:b35 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b34 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b35 .
+_:b35 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b36 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b34 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b36 .
+_:b36 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b34 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph-specific DELETE 2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/2000/01/rdf-schema#comment> "Test 2 for DELETE only modifying the desired graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-06.ru> .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b38 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b38 .
+_:b38 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b39 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b37 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b39 .
+_:b39 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b37 .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b41 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02s.ttl> .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b41 .
+_:b41 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b42 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b40 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b42 .
+_:b42 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b40 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 7" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete to test that unbound variables in the DELETE clause do not act as wildcards" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b43 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-07.ru> .
+_:b43 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b43 .
+_:b44 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b44 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 1 (WITH)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete using a WITH clause to identify the active graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b45 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-with-01.ru> .
+_:b46 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b45 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b46 .
+_:b46 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b45 .
+_:b47 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s.ttl> .
+_:b48 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b47 .
+_:b47 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b48 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 2 (WITH)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple test to make sure the GRAPH clause overrides the WITH clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b49 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-with-02.ru> .
+_:b50 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b49 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b50 .
+_:b50 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b51 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b49 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b51 .
+_:b51 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b49 .
+_:b52 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s.ttl> .
+_:b53 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b52 .
+_:b52 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b54 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b53 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b54 .
+_:b54 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b53 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 3 (WITH)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of a non-existing triple using a WITH clause to identify the active graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b55 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-with-03.ru> .
+_:b56 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b55 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b56 .
+_:b56 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b55 .
+_:b57 <http://www.w3.org/2009/sparql/tests/test-update#result> <http://www.w3.org/2009/sparql/tests/test-update#success> .
+_:b58 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b57 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b58 .
+_:b58 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b57 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 4 (WITH)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of a non-existing triple making sure that the GRAPH clause overrides the WITH clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b59 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-with-04.ru> .
+_:b60 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b59 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b60 .
+_:b60 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b61 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b59 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b61 .
+_:b61 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b59 .
+_:b62 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b63 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b62 .
+_:b62 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b64 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b63 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b64 .
+_:b64 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b63 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph-specific DELETE 1 (WITH)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/2000/01/rdf-schema#comment> "Test 1 for DELETE only modifying the desired graph using a WITH clause to specify the active graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b65 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-with-05.ru> .
+_:b66 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b65 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b66 .
+_:b66 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b67 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b65 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b67 .
+_:b67 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b68 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b65 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b68 .
+_:b68 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b65 .
+_:b69 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s2.ttl> .
+_:b70 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b69 .
+_:b69 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b71 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b70 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b71 .
+_:b71 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b72 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b70 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b72 .
+_:b72 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b70 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph-specific DELETE 2 (WITH)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/2000/01/rdf-schema#comment> "Test 2 for DELETE only modifying the desired graph making sure the GRAPH clause overrides the WITH clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b73 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-with-06.ru> .
+_:b73 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b74 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b73 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b74 .
+_:b74 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b75 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b73 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b75 .
+_:b75 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b73 .
+_:b76 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b77 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02s.ttl> .
+_:b76 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b77 .
+_:b77 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b78 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b76 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b78 .
+_:b78 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-with-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b76 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 1 (USING)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete using a USING clause to identify the active graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b79 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-using-01.ru> .
+_:b79 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b80 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b79 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b80 .
+_:b80 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b79 .
+_:b81 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s.ttl> .
+_:b82 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b81 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b82 .
+_:b82 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b81 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 2 (USING)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple test to make sure the GRAPH clause does not override the USING clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-09-25#resolution_3> .
+_:b83 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-using-02.ru> .
+_:b83 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b84 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b83 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b84 .
+_:b84 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b85 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b83 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b85 .
+_:b85 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b83 .
+_:b86 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b87 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b86 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b87 .
+_:b87 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b88 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b86 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b88 .
+_:b88 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-02a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b86 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 3 (USING)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of a non-existing triple using a USING clause to identify the active graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b89 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-using-03.ru> .
+_:b89 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b90 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b89 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b90 .
+_:b90 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b89 .
+_:b91 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b92 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b91 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b92 .
+_:b92 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b91 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Simple DELETE 4 (USING)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/2000/01/rdf-schema#comment> "This is a simple delete of a non-existing triple making sure that the GRAPH clause overrides the USING clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b93 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-using-04.ru> .
+_:b93 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b94 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b93 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b94 .
+_:b94 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b95 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b93 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b95 .
+_:b95 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b93 .
+_:b96 <http://www.w3.org/2009/sparql/tests/test-update#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b97 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b96 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b97 .
+_:b97 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b98 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b96 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b98 .
+_:b98 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b96 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph-specific DELETE 1 (USING)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/2000/01/rdf-schema#comment> "Test 1 for DELETE only modifying the desired graph using a USING clause to specify the active graph" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-02-07#resolution_3> .
+_:b99 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-using-05.ru> .
+_:b100 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b99 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b100 .
+_:b100 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b101 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b99 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b101 .
+_:b101 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b102 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b99 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b102 .
+_:b102 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b99 .
+_:b103 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01s2.ttl> .
+_:b104 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b103 .
+_:b103 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b105 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b104 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b105 .
+_:b105 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b106 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b104 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b106 .
+_:b106 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b104 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#UpdateEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph-specific DELETE 2 (USING)" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/2000/01/rdf-schema#comment> "Test 2 for DELETE only modifying the desired graph making sure the GRAPH clause does not override the USING clause" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-09-25#resolution_3> .
+_:b107 <http://www.w3.org/2009/sparql/tests/test-update#request> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-using-06.ru> .
+_:b108 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-01.ttl> .
+_:b107 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b108 .
+_:b108 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b109 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-02.ttl> .
+_:b107 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b109 .
+_:b109 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b110 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-pre-03.ttl> .
+_:b107 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b110 .
+_:b110 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b107 .
+_:b111 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-01f.ttl> .
+_:b112 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b111 .
+_:b111 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g1" .
+_:b113 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-02f.ttl> .
+_:b112 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b113 .
+_:b113 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g2" .
+_:b114 <http://www.w3.org/2009/sparql/tests/test-update#graph> <https://w3c.github.io/rdf-tests/sparql/sparql11/delete/delete-post-03f.ttl> .
+_:b112 <http://www.w3.org/2009/sparql/tests/test-update#graphData> _:b114 .
+_:b114 <http://www.w3.org/2000/01/rdf-schema#label> "http://example.org/g3" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/delete/manifest#dawg-delete-using-06a> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> _:b112 .

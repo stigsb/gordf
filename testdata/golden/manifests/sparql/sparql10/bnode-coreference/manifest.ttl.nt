@@ -1,0 +1,16 @@
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+_:b0 <http://www.w3.org/2000/01/rdf-schema#label> "bnode co-reference" .
+_:b0 <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+_:b0 <http://www.w3.org/2000/01/rdf-schema#comment> "DAWG test cases on bnode co-reference" .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> .
+_:b0 <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b1 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "dawg-bnode-coreference" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Query results must maintain bnode co-references in the dataset" .
+_:b2 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/bnode-coreference/query.rq> .
+_:b2 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/bnode-coreference/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b2 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/bnode-coreference/result.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0006> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/bnode-coreference/manifest#dawg-bnode-coref-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .

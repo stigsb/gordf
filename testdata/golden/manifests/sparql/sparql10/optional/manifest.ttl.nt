@@ -1,0 +1,85 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql10/optional/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/optional/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "OPTIONAL" .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/optional/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.0> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/optional/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "OPTIONAL test cases" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> .
+<https://w3c.github.io/rdf-tests/sparql/sparql10/optional/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Complex optional semantics: 1" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/2000/01/rdf-schema#comment> "Complex optional: LeftJoin(LeftJoin(BGP(..),{..}),Join(BGP(..),Union(..,..)))" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0096/21-dawg-minutes.html> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-1.rq> .
+_:b7 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b7 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-complex-1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Complex optional semantics: 2" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/2000/01/rdf-schema#comment> "Complex optional: LeftJoin(Join(BGP(..),Graph(var,{..})),Union(..,..))" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0096/21-dawg-minutes.html> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-2.rq> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-1.ttl> .
+_:b8 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b8 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-complex-2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Complex optional semantics: 3" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/2000/01/rdf-schema#comment> "Complex optional: LeftJoin(Join(BGP(..),Graph(var,{..})),LeftJoin(BGP(..),{..}))" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0096/21-dawg-minutes.html> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-3.rq> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-1.ttl> .
+_:b9 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b9 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-complex-3.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Complex optional semantics: 4" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/2000/01/rdf-schema#comment> "Complex optional: LeftJoin(Join(BGP(..),Union(..,..)),Join(BGP(..),Graph(varOrIRI,{..})))" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007JulSep/att-0096/21-dawg-minutes.html> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-4.rq> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-1.ttl> .
+_:b10 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/complex-data-2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b10 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-complex-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-complex-4.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "One optional clause" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/2000/01/rdf-schema#comment> "One optional clause" .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-1.rq> .
+_:b11 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b11 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-1.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0006> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Two optional clauses" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/2000/01/rdf-schema#comment> "One optional clause" .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-2.rq> .
+_:b12 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b12 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-2.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0006> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-optional-002> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Union is not optional" .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/2000/01/rdf-schema#comment> "Union is not optional" .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-3.rq> .
+_:b13 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/data.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b13 .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/result-opt-3.ttl> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://lists.w3.org/Archives/Public/public-rdf-dawg/2007AprJun/0006> .
+<http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional/manifest#dawg-union-001> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .

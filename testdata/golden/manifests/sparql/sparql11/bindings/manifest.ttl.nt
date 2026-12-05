@@ -1,0 +1,288 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#comment> "Bindings" .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> .
+<https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-no-var> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-1> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-2> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-3> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-order-by> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-offset-limit> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-distinct> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-order-by> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-select-star> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-no-rows> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-two-rows> .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-subquery-offset-limit> .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-ask> .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b23 .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct> .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-group-by> .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-limit> .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-projection> .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-select-expression> .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-join> .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b29 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with subj-var, 1 row" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values01.rq> .
+_:b30 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b30 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with obj-var, 1 row" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values02.rq> .
+_:b31 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b31 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with 2 obj-vars, 1 row" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values03.rq> .
+_:b32 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data03.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b32 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values03.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with 2 obj-vars, 1 row with UNDEF" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values04.rq> .
+_:b33 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data04.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b33 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values04.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with 2 obj-vars, 2 rows with UNDEF" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values05.rq> .
+_:b34 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data05.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b34 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values05.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with pred-var, 1 row" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values06.rq> .
+_:b35 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data06.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b35 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values6> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values06.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with (OPTIONAL) obj-var, 1 row" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2011-05-24#resolution_4> .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values07.rq> .
+_:b36 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data07.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b36 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values7> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values07.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with subj/obj-vars, 2 rows with UNDEF" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values08.rq> .
+_:b37 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data08.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b37 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values8> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values08.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Inline VALUES graph pattern" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/inline01.rq> .
+_:b38 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data01.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b38 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/inline01.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-subquery VALUES" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Approved> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approvedBy> <http://www.w3.org/2009/sparql/meeting/2012-08-07#resolution_2> .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/inline02.rq> .
+_:b39 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b39 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#inline2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/inline02.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "VALUES inside GRAPH binding the same variable as the graph name" .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph.rq> .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/empty.ttl> .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data01.ttl> .
+_:b40 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b40 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-no-var> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-no-var> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "VALUES inside GRAPH not mentioning the graph name variable" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-no-var> <http://www.w3.org/2000/01/rdf-schema#comment> "Each VALUES row is joined with every named graph" .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-no-var.rq> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/empty.ttl> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data01.ttl> .
+_:b41 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#graphData> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data02.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-no-var> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b41 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-no-var> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-no-var.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "VALUES inside GRAPH binding the graph name variable, with FROM NAMED" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-1> <http://www.w3.org/2000/01/rdf-schema#comment> "Only graphs named by FROM NAMED are iterated; rows binding the graph variable to a graph excluded by FROM NAMED (ex:g2) or to an IRI that is no graph name at all (ex:unknown) are removed" .
+_:b42 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-1.rq> .
+_:b42 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named.trig> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b42 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-1.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Graph name variable bound outside GRAPH to graphs outside the dataset, with FROM NAMED" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-2> <http://www.w3.org/2000/01/rdf-schema#comment> "GRAPH ?g does not produce solutions for graph names outside the dataset, even if they are bound by a joined pattern and the inner pattern contains no triple patterns" .
+_:b43 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-2.rq> .
+_:b43 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named.trig> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b43 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-2.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "GRAPH with a fixed IRI outside the dataset around VALUES, with FROM NAMED" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-3> <http://www.w3.org/2000/01/rdf-schema#comment> "GRAPH <iri> evaluates to the empty multiset if <iri> is not a graph name of the dataset, even if the inner pattern contains no triple patterns" .
+_:b44 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-3.rq> .
+_:b44 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named.trig> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b44 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#graph-from-named-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph-from-named-3.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-order-by> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-order-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with ORDER BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-order-by> <http://www.w3.org/2000/01/rdf-schema#comment> "ORDER BY sorts by a variable that only the trailing VALUES clause binds" .
+_:b45 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-order-by.rq> .
+_:b45 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-order-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b45 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-order-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-order-by.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-offset-limit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-offset-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with OFFSET and LIMIT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-offset-limit> <http://www.w3.org/2000/01/rdf-schema#comment> "OFFSET and LIMIT apply after the join with the trailing VALUES clause" .
+_:b46 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-offset-limit.rq> .
+_:b46 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-offset-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b46 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-offset-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-offset-limit.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-distinct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with DISTINCT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-distinct> <http://www.w3.org/2000/01/rdf-schema#comment> "DISTINCT applies after the join with the trailing VALUES clause, which duplicates each solution" .
+_:b47 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-distinct.rq> .
+_:b47 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b47 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-distinct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-distinct.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-order-by> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-order-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with GROUP BY and ORDER BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-order-by> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause is joined after grouping, so ORDER BY can use an expression over a variable that only the trailing VALUES clause binds" .
+_:b48 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-order-by.rq> .
+_:b48 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-order-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b48 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-order-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-order-by.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-select-star> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-select-star> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with SELECT *" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-select-star> <http://www.w3.org/2000/01/rdf-schema#comment> "SELECT * includes the variables of the trailing VALUES clause" .
+_:b49 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-select-star.rq> .
+_:b49 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-select-star> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b49 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-select-star> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-select-star.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-no-rows> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-no-rows> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES without variables and without rows" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-no-rows> <http://www.w3.org/2000/01/rdf-schema#comment> "A trailing VALUES clause without rows makes the result empty" .
+_:b50 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-no-vars-no-rows.rq> .
+_:b50 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-no-rows> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b50 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-no-rows> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-no-vars-no-rows.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-two-rows> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-two-rows> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES without variables and with two rows" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-two-rows> <http://www.w3.org/2000/01/rdf-schema#comment> "A trailing VALUES clause with two empty rows duplicates each solution" .
+_:b51 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-no-vars-two-rows.rq> .
+_:b51 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-two-rows> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b51 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-no-vars-two-rows> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-no-vars-two-rows.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-subquery-offset-limit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-subquery-offset-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-subquery VALUES with OFFSET and LIMIT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-subquery-offset-limit> <http://www.w3.org/2000/01/rdf-schema#comment> "OFFSET and LIMIT of the subquery apply after the join with its trailing VALUES clause" .
+_:b52 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-subquery-offset-limit.rq> .
+_:b52 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-subquery-offset-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b52 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-subquery-offset-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-subquery-offset-limit.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-ask> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-ask> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with ASK" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-ask> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause removes all solutions, so the answer is false" .
+_:b53 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-ask.rq> .
+_:b53 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-ask> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b53 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-ask> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-ask.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with CONSTRUCT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct> <http://www.w3.org/2000/01/rdf-schema#comment> "The template uses a variable that only the trailing VALUES clause binds" .
+_:b54 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct.rq> .
+_:b54 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b54 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-group-by> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-group-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with CONSTRUCT and GROUP BY" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-group-by> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause is joined after grouping, so the template can use a variable that only the trailing VALUES clause binds" .
+_:b55 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct-group-by.rq> .
+_:b55 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-group-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b55 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-group-by> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct-group-by.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-limit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with CONSTRUCT and LIMIT" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-limit> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause is joined before LIMIT. The template has a single triple, so LIMIT gives the same result whether it applies to the solutions or to the constructed triples" .
+_:b56 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct-limit.rq> .
+_:b56 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b56 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-construct-limit> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct-limit.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-projection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-projection> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with GROUP BY and projected VALUES variable" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-projection> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause is joined after grouping, so the projection can use a variable that only the trailing VALUES clause binds" .
+_:b57 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-projection.rq> .
+_:b57 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-projection> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b57 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-projection> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-projection.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-select-expression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-select-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with GROUP BY and VALUES variable in SELECT expression" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-select-expression> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause is joined after grouping, so a SELECT expression can use a variable that only the trailing VALUES clause binds" .
+_:b58 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-select-expression.rq> .
+_:b58 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-select-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b58 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-select-expression> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-select-expression.srx> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-join> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-join> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "Post-query VALUES with GROUP BY joined on the grouping variable" .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-join> <http://www.w3.org/2000/01/rdf-schema#comment> "The trailing VALUES clause is joined with the grouped solutions on the grouping variable" .
+_:b59 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-join.rq> .
+_:b59 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#data> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data-modifiers.ttl> .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-join> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b59 .
+<http://www.w3.org/2009/sparql/docs/tests/data-sparql11/bindings/manifest#values-group-by-join> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-group-by-join.srx> .

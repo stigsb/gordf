@@ -1,0 +1,166 @@
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/2000/01/rdf-schema#label> "RDF 1.2 N-Quads Syntax Tests"@en .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/2004/02/skos/core#prefLabel> "La suite des tests pour RDF 1.2 N-Quads"@fr .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conjunto de pruebas para RDF 1.2 N-Quads"@es .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#assumedTestBase> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://purl.org/dc/terms/licence> <https://www.w3.org/Consortium/Legal/2008/03-bsd-license> .
+_:b0 <http://xmlns.com/foaf/0.1/homepage> <https://w3c.github.io/rdf-star-wg/> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://purl.org/dc/terms/creator> _:b0 .
+_:b0 <http://xmlns.com/foaf/0.1/name> "W3C RDF & SPARQL Working Group" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/README> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-01> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#manifest> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> .
+_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> .
+_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> .
+_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> .
+_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> .
+_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> .
+_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> .
+_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> .
+_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> .
+_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b23 .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> .
+_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> .
+_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> .
+_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> .
+_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> .
+_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> .
+_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b29 .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> .
+_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b30 .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> .
+_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b31 .
+_:b31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - object triple term" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-syntax-01.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - object triple term, no whitespace" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-syntax-02.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Nested, no whitespace" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-syntax-03.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Blank node subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bnode-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Nested object term" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-nested-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads literal with base direction ltr" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsPositiveSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads literal with base direction rtl" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-2.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - reified triple as predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-01> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-01.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - reified triple, literal subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-02> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-02.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - reified triple, literal predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-03> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-03.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - reified triple, blank node predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-04> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-04.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - triple term as predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-05.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - triple term, literal subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-06.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - triple term, literal predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-07.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - triple term, blank node predicate" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-08.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - reified triple object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-09.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - triple term as subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-10> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-syntax-10.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads - Bad - invalid IRI" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-iri-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-iri-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - subject reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-reified-syntax-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - object reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-reified-syntax-2.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - subject and object reified triples" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-reified-syntax-3.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - predicate reified triple" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bad-reified-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bad-reified-syntax-4.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - annotated triple, blank node subject" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bnode-bad-annotated-syntax-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - annotated triple, blank node object" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-bnode-bad-annotated-syntax-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-bnode-bad-annotated-syntax-2.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - annotated triple, nested subject term" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-nested-bad-annotated-syntax-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads-12 - Bad - annotated triple, nested object term" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads12-nested-bad-annotated-syntax-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads12-nested-bad-annotated-syntax-2.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads literal- Bad - undefined base direction" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-1> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-bad-1.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads literal- Bad - upper case LTR" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-2> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-bad-2.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads - Bad - literal with missing language tag" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-3> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-bad-3.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads - Bad - literal with bad language tag" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-4> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-bad-4.nq> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/rdftest#TestNQuadsNegativeSyntax> .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "N-Quads - Bad - literal with missing language tag and direction" .
+<https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax#nquads-langdir-bad-5> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/rdf/rdf12/rdf-n-quads/syntax/nquads-langdir-bad-5.nq> .

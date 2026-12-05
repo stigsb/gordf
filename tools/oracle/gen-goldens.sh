@@ -51,3 +51,15 @@ echo "accepted: $(find "$OUT" -name '*.out' | wc -l)  rejected: $(find "$OUT" -n
 langtag_tests=$(ls -d "${CARGO_HOME:-$HOME/.cargo}"/registry/src/*/oxilangtag-0.1.6 | head -1)/tests/lib.rs
 python3 internal/gen/units_corpus.py "$langtag_tests" | "$O" units | gzip -n -9 > "$OUT/units.jsonl.gz"
 echo "units: $(zcat "$OUT/units.jsonl.gz" | wc -l) results"
+
+# W3C test manifests as N-Triples, for internal/w3c (gordf has no Turtle
+# parser of its own yet). Blank nodes are relabelled b0, b1, ...; the
+# rdf:List nodes only need to be consistent within one file.
+rm -rf "$OUT/manifests"
+(cd "$W3C" && find rdf/rdf1[12]/rdf-turtle rdf/rdf1[12]/rdf-trig rdf/rdf1[12]/rdf-n-triples \
+  rdf/rdf1[12]/rdf-n-quads rdf/rdf1[12]/rdf-xml sparql/sparql1[012] -type f -name 'manifest*.ttl' | sort) |
+while read -r rel; do
+  mkdir -p "$(dirname "$OUT/manifests/$rel")"
+  "$O" rdf turtle "$BASE_W3C$rel" < "$W3C/$rel" > "$OUT/manifests/$rel.nt"
+done
+echo "manifests: $(find "$OUT/manifests" -name '*.nt' | wc -l)"

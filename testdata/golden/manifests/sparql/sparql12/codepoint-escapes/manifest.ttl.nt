@@ -1,0 +1,112 @@
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#Manifest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest.ttl> <http://www.w3.org/2000/01/rdf-schema#label> "SPARQL Codepoint-Escaping Tests" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#specVersion> <http://www.w3.org/ns/sparql#version-1.2> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-01-bad> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest.ttl> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#entries> _:b0 .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-02-bad> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b1 .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-03-bad> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-04-bad> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-01-bad> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-02-bad> .
+_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-03-bad> .
+_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-04-bad> .
+_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-05-bad> .
+_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .
+_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-01-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-01-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-01-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-01-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-01-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Whole query in codepoint escapes" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-01-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-01-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-02-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-02-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-02-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-02-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-02-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in PNAME_NS of a prefixed name" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-02-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-02-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-03-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-03-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-03-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-03-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-03-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in PN_LOCAL of a prefixed name" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-03-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-03-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-04-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-04-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-04-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-04-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-04-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in variable" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-04-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-04-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-05.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in IRI" .
+_:b14 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-05.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b14 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-05> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-05.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-06.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in string - double quoted string" .
+_:b15 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-06.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b15 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-06> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-06.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-07.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in string - single quoted string" .
+_:b16 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-07.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b16 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-07> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-07.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-08.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in string - special characters" .
+_:b17 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-08.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b17 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-08> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-08.nt> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#QueryEvaluationTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "codepoint-esc-09.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> <http://www.w3.org/2000/01/rdf-schema#comment> "Codepoint escape in string - parsing rules" .
+_:b18 <http://www.w3.org/2001/sw/DataAccess/tests/test-query#query> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-09.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> _:b18 .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#codepoint-esc-09> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#result> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/codepoint-esc-09.srx> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-01-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-01-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-01-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "surrogate-esc-01-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-01-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Surrogate pair - not accepted" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-01-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/surrogate-esc-01-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-02-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-02-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-02-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "surrogate-esc-02-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-02-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Surrogate - low-high - not accepted" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-02-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/surrogate-esc-02-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-03-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-03-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-03-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "surrogate-esc-03-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-03-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Surrogate - lone high escape sequence" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-03-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/surrogate-esc-03-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-04-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-04-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-04-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "surrogate-esc-04-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-04-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Surrogate - lone low escape sequence" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-04-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/surrogate-esc-04-bad.rq> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-05-bad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#NegativeSyntaxTest> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-05-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#approval> <http://www.w3.org/2001/sw/DataAccess/tests/test-dawg#Proposed> .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-05-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#name> "surrogate-esc-05-bad.rq" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-05-bad> <http://www.w3.org/2000/01/rdf-schema#comment> "Surrogate pair - IRI" .
+<https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/manifest#surrogate-esc-05-bad> <http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#action> <https://w3c.github.io/rdf-tests/sparql/sparql12/codepoint-escapes/surrogate-esc-05-bad.rq> .

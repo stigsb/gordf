@@ -29,3 +29,7 @@ Suites and the base IRI each input is parsed with (base + path):
 requests made by `internal/gen/units_corpus.py`: language tag parsing and
 normalization, parsing every kind of term from text, canonical literal
 strings, and error messages. `langtag` and `rdf` test against it.
+
+`manifests/<path>.nt` holds every W3C `manifest*.ttl` in scope converted to
+N-Triples by the oracle (blank nodes relabelled), so `internal/w3c` can load
+manifests before gordf has its own Turtle parser.
