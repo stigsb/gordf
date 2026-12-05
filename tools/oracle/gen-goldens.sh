@@ -45,3 +45,9 @@ gen w3c "$W3C" "$BASE_W3C" \( -path './rdf/rdf1[12]/rdf-turtle/*' -o -path './rd
   -o -path './sparql/sparql1[012]/*.rq' \)
 gen oxigraph testdata/oxigraph-tests "$BASE_OXI" -path '*'
 echo "accepted: $(find "$OUT" -name '*.out' | wc -l)  rejected: $(find "$OUT" -name '*.err' | wc -l)"
+
+# Unit-level results for the langtag and rdf packages.
+# The build above put oxilangtag's source in the cargo registry cache.
+langtag_tests=$(ls -d "${CARGO_HOME:-$HOME/.cargo}"/registry/src/*/oxilangtag-0.1.6 | head -1)/tests/lib.rs
+python3 internal/gen/units_corpus.py "$langtag_tests" | "$O" units | gzip -n -9 > "$OUT/units.jsonl.gz"
+echo "units: $(zcat "$OUT/units.jsonl.gz" | wc -l) results"

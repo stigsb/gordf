@@ -12,5 +12,7 @@ description = "Reference output from the Rust crates that gordf ports"
 oxrdf = { version = "=0.3.3", features = ["rdf-12"] }
 oxttl = { version = "=0.2.3", features = ["rdf-12"] }
 spargebra = { version = "=0.4.6", features = ["sparql-12"] }
+oxilangtag = "=0.1.6"
+serde_json = "1"
 
 [workspace]

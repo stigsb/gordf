@@ -7,8 +7,9 @@ A port of the Rust crates from [Oxigraph](https://github.com/oxigraph/oxigraph),
 pinned to the versions `sunstoneinstitute/data-platform` runs today. IRIs come
 from [goiri](https://github.com/stigsb/goiri).
 
-Status: scaffold only. The test data and reference output are in place; the
-ports have not started.
+Status: `langtag` and `rdf` (terms, triples, quads, vocabularies, term
+parsing) are ported. The parsers and serializers in `ttl`, `sparql`, `rdfio`
+and `rdfxml` are not yet.
 
 | Package | Ports | Upstream lines (Rust) |
 |---|---|---|
@@ -34,7 +35,9 @@ Three layers:
    tests and 499 SPARQL query syntax tests, run from their manifests.
 2. **Oxigraph fixtures** (`testdata/oxigraph-tests`): parser edge cases.
 3. **Golden files** (`testdata/golden`): byte-exact output of the Rust crates
-   for every input above. This is what covers canonical term strings and
+   for every input above, plus `units.jsonl.gz`: about 21,000 unit-level
+   results (language tags, term parsing, canonical term strings, error
+   messages) that `langtag` and `rdf` must match. This is what covers canonical term strings and
    spargebra's normalized query text, which no W3C test checks. See
    `testdata/golden/README.md`. Regenerate with `tools/oracle/gen-goldens.sh`
    (needs a Rust toolchain).
