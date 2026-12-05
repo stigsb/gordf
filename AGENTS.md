@@ -29,7 +29,9 @@ it), or in https://github.com/oxigraph/oxigraph under `lib/`. Fixtures in
   `GOPRIVATE=github.com/stigsb`.
 - Generated files, never edited by hand: `rdf/vocab.go`
   (`internal/gen/vocab.py`) and everything under `testdata/golden`.
-- `gofmt`, `go vet` and `go test -race ./...` must pass (see CI).
+- `gofmt`, `go build`, `go vet` and `go test -race ./...` must pass (see CI).
+  CI sets `GOFLAGS=-trimpath`; use it locally too to share build cache
+  entries across checkouts and worktrees.
 
 ## Suggested order
 
