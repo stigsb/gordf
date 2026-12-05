@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/pp08.rq>
+ASK WHERE { SELECT * WHERE { <http://www.example.org/instance#a> <http://www.example.org/schema#p> <http://www.example.org/instance#b> . } }

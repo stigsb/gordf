@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/list-3.rq>
+SELECT ?p ?v WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ?v ._:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .<http://example.org/ns#x> ?p _:b0 . }

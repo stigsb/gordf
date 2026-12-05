@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/path-3-3.rq>
+SELECT ?t WHERE { <http://example/a> ((<http://example/p> / <http://example/p>))? ?t . }

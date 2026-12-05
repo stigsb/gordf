@@ -1,0 +1,2 @@
+<http://example/s1> <http://example/p> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/s1> <http://example/p> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> )>> .

@@ -13,6 +13,8 @@
 
 # Code coverage profiles and other test artifacts
 *.out
+# ...but golden reference output is test data and must be committed.
+!testdata/golden/**/*.out
 coverage.html
 coverage.txt
 coverage.xml

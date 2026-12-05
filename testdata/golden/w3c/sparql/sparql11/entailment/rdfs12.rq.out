@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rdfs12.rq>
+SELECT ?f WHERE { <http://example.org/ns#favourite-fruit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_2> ?f . }

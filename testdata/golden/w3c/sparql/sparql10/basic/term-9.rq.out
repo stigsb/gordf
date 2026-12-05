@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/term-9.rq>
+SELECT ?p WHERE { <http://example.org/ns#x> ?p "-18"^^<http://www.w3.org/2001/XMLSchema#integer> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-BINDscope4.rq>
+SELECT ?Y WHERE { {  BIND("1"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?Y) } UNION { <http://www.example.orgs> <http://www.example.orgp> ?Y . } }

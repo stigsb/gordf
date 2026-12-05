@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/pp37.rq>
+SELECT ?X WHERE { <http://example.org/A0> ((<http://example.org/P>)*)* ?X . } ORDER BY ASC(?X)

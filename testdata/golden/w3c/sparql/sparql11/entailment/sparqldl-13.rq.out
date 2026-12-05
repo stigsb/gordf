@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/sparqldl-13.rq>
+SELECT ?a ?b ?x WHERE { ?a <http://example.org/test#p> ?b .?b <http://www.w3.org/2002/07/owl#sameAs> ?x .?x <http://example.org/test#q> ?x . }

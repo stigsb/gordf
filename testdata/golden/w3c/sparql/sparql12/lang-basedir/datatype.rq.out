@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/datatype.rq>
+SELECT (DATATYPE("foo"@en--ltr) AS ?dt) WHERE {  }

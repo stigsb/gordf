@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/grouping/group03.rq>
+SELECT ?w (?g0 AS ?S) WHERE { {SELECT (SAMPLE(?v) AS ?g0) ?w WHERE { ?s <http://example/p> ?v . OPTIONAL { ?s <http://example/q> ?w . } } GROUP BY ?w} }

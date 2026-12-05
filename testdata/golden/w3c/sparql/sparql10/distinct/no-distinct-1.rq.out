@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/distinct/no-distinct-1.rq>
+SELECT ?v WHERE { ?x ?p ?v . }

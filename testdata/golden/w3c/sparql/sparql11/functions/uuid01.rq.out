@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/uuid01.rq>
+SELECT (STRLEN(STR(?uuid)) AS ?length) WHERE {  BIND(UUID() AS ?uuid) FILTER((isIRI(?uuid) && REGEX(STR(?uuid), "^urn:uuid:[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$", "i"))) }

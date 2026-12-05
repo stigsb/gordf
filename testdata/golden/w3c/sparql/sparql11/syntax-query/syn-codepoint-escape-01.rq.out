@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syn-codepoint-escape-01.rq>
+SELECT ?p ?s WHERE { ?s ?p "👪" . }

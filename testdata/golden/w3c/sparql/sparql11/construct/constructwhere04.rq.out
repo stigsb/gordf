@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere04.rq>
+CONSTRUCT { ?s ?p ?o . } FROM <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/data.ttl> WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } }

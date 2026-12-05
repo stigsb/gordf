@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang-case-strlang.rq>
+SELECT ?x WHERE {  BIND(STRLANG("abc", "EN") AS ?v1) BIND(STRLANG("abc", "en") AS ?v2) ?x <http://example/p> ?v1 .?x <http://example/q> ?v2 . }

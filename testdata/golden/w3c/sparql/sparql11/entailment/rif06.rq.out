@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rif06.rq>
+ASK WHERE { SELECT * WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/example#named> . } }

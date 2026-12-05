@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq15.rq>
+SELECT ?x WHERE { GRAPH ?g { { SELECT ?x WHERE { VALUES ( ?x ) { ( "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "2"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "3"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } ORDER BY ASC(?x) OFFSET 1 LIMIT 1 } } }

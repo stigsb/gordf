@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/pp14.rq>
+SELECT ?X ?Y WHERE { ?X (<http://xmlns.com/foaf/0.1/knows>)* ?Y . } ORDER BY ASC(?X) ASC(?Y)

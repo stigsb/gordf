@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct-limit.rq>
+CONSTRUCT { ?s <http://example.org/rank> ?rank . } WHERE { SELECT ?o ?rank ?s WHERE { ?s <http://example.org/p> ?o . VALUES ( ?s ?rank ) { ( <http://example.org/b> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/c> "3"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } ORDER BY ASC(?s) LIMIT 1 }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/construct-4.rq>
+CONSTRUCT { _:b0 <http://example/source> <http://example/ABC> . _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/a> <http://example/b> ?c )>> . <http://example/a> <http://example/b> ?c . } WHERE { SELECT ?c WHERE { <http://example/a> <http://example/b> ?c . } }

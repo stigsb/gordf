@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values06.rq>
+SELECT ?s ?p1 ?o1 WHERE { ?s ?p1 ?o1 . VALUES ( ?p1 ) { ( <http://xmlns.com/foaf/0.1/knows> )  } }

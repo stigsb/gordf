@@ -1,0 +1,9 @@
+<http://example/s> <http://example/p> <http://example/o1> <http://example/G> .
+<http://example/s> <http://example/p> <http://example/o2> <http://example/G> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:b1 <http://example/G> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/s> <http://example/p> <http://example/o1> )>> <http://example/G> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b2 <http://example/G> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:b3 <http://example/G> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/s> <http://example/p> <http://example/o2> )>> <http://example/G> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> <http://example/G> .
+_:b0 <http://example/q> "123"^^<http://www.w3.org/2001/XMLSchema#integer> <http://example/G> .

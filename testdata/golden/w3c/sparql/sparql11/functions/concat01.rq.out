@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/concat01.rq>
+SELECT (CONCAT(?str1, ?str2) AS ?str) WHERE { <http://example.org/s6> <http://example.org/str> ?str1 .<http://example.org/s7> <http://example.org/str> ?str2 . }

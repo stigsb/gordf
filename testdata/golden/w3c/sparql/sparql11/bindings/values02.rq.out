@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values02.rq>
+SELECT ?s ?o WHERE { ?s ?p ?o . VALUES ( ?o ) { ( <http://example.org/b> )  } }

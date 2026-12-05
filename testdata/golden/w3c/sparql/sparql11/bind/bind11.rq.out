@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind11.rq>
+SELECT ?s ?v ?z WHERE {  BIND("4"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?z) ?s <http://example.org/p> ?v . FILTER((?v = ?z)) }

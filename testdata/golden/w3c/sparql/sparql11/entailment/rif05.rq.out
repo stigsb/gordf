@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rif05.rq>
+ASK WHERE { SELECT * WHERE { _:b0 <http://xmlns.com/foaf/0.1/homepage> <http://www.example.org/> . } }

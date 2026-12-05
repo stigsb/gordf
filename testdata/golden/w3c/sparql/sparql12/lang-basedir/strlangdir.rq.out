@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/strlangdir.rq>
+SELECT (STRLANGDIR("abc", "en", "ltr") AS ?term1) (STRLANGDIR("abc", "en", "LTR") AS ?term2) (STRLANGDIR("abc", "en", "") AS ?term3) (STRLANGDIR("قطة", "ar", "rtl") AS ?term4) (STRLANGDIR("abc", "en", "") AS ?term5) (STRLANGDIR("abc", "", "ltr") AS ?term6) (STRLANGDIR("123"^^<http://www.w3.org/2001/XMLSchema#integer>, "", "ltr") AS ?term7) (STRLANGDIR(<http://example/x>, "en", "ltr") AS ?term8) WHERE {  }

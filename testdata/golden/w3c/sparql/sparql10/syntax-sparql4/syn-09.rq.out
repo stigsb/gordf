@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql4/syn-09.rq>
+SELECT ?p ?q ?v WHERE { _:b0 ?p ?v ._:b0 ?q "1"^^<http://www.w3.org/2001/XMLSchema#integer> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/algebra/join-combo-2.rq>
+SELECT ?x ?y ?z WHERE { GRAPH ?g { ?x ?p "1"^^<http://www.w3.org/2001/XMLSchema#integer> . } { ?x <http://example/p> ?y . } UNION { ?p <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?z . } }

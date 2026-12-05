@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/service/service01.rq>
+SELECT ?s ?o1 ?o2 WHERE { ?s ?p1 ?o1 . SERVICE <http://example.org/sparql> { ?s ?p2 ?o2 . } }

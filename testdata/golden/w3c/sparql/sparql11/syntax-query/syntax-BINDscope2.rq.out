@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-BINDscope2.rq>
+SELECT ?o ?o1 WHERE { <http://www.example.orgs> <http://www.example.orgp> ?o .<http://www.example.orgs> <http://www.example.orgq> ?o1 . {  BIND("1"^^<http://www.w3.org/2001/XMLSchema#integer> + ?o AS ?o1) } }

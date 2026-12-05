@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/lang.rq>
+SELECT ?x WHERE { ?x <http://xmlns.com/foaf/0.1/name> "name"@en . }

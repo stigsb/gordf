@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/coalesce01.rq>
+SELECT (COALESCE(?x, -"1"^^<http://www.w3.org/2001/XMLSchema#integer>) AS ?cx) (COALESCE(?o / ?x, -"2"^^<http://www.w3.org/2001/XMLSchema#integer>) AS ?div) (COALESCE(?z, -"3"^^<http://www.w3.org/2001/XMLSchema#integer>) AS ?def) (COALESCE(?z) AS ?err) WHERE { ?s <http://example.org/p> ?o . OPTIONAL { ?s <http://example.org/q> ?x . } }

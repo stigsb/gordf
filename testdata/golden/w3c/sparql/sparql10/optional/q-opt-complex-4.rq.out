@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-4.rq>
+SELECT ?name ?plan ?dept ?img WHERE { ?person <http://xmlns.com/foaf/0.1/name> ?name . { ?person <http://example.org/things#healthplan> ?plan . } UNION { ?person <http://example.org/things#department> ?dept . } OPTIONAL { ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> . GRAPH ?g { _:b0 <http://xmlns.com/foaf/0.1/name> ?name ._:b0 <http://xmlns.com/foaf/0.1/depiction> ?img . } } }

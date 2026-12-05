@@ -1,0 +1,2 @@
+BASE <http://example.org/>
+SELECT * WHERE { <http://example.org/#x> <http://example.org/#p> "123.0"^^<http://www.w3.org/2001/XMLSchema#decimal> . }

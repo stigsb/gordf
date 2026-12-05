@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/regex/regex-no-metacharacters.rq>
+SELECT ?val WHERE { <http://example.com/#foo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#value> ?val . FILTER(REGEX(?val, "a?+*.{}()[]c", "q")) }

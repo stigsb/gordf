@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/graph.rq>
+SELECT ?g ?t WHERE { GRAPH ?g { VALUES ( ?g ?t ) { ( UNDEF "foo" ) ( <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/data01.ttl> "bar" )  } } }

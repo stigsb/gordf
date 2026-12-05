@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/lang-case-match.rq>
+SELECT ?x WHERE { ?x <http://example/p> ?v .?x <http://example/q> ?v . }

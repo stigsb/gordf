@@ -1,0 +1,2 @@
+BASE <http://example.org/>
+SELECT (IRI(<http://example.org/uri>) AS ?uri) (IRI(<http://example.org/iri>) AS ?iri) WHERE {  }

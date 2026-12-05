@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-plus-1.rq>
+SELECT ?s WHERE { ?s <http://example.org/p> ?o .?s2 <http://example.org/p> ?o2 . FILTER((?o + ?o2 = "3"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

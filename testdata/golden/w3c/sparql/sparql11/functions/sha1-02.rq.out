@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/sha1-02.rq>
+SELECT (SHA1(?l) AS ?hash) WHERE { <http://example.org/s8> <http://example.org/str> ?l . }

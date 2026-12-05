@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-bnodes-03.rq>
+SELECT ?b ?pa ?x ?y WHERE { _:b0 ?x ?y ._:b1 ?pa ?b ._:b0 <http://example.org/ns#p> _:b1 . }

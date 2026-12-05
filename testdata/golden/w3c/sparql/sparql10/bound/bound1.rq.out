@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/bound/bound1.rq>
+SELECT ?a ?c WHERE { ?a <http://example.org/ns#b> ?c . OPTIONAL { ?c <http://example.org/ns#d> ?e . } FILTER(!BOUND(?e)) }

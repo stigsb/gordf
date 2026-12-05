@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty.rq>
+SELECT ?g WHERE { GRAPH ?g {  } }

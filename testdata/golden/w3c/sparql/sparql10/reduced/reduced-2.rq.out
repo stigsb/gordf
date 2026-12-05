@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/reduced/reduced-2.rq>
+SELECT REDUCED ?v WHERE { ?x ?p ?v . }

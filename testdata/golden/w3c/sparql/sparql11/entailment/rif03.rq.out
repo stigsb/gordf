@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rif03.rq>
+SELECT ?discount WHERE { <http://example.org/example#customer017> <http://example.org/example#discount> ?discount . }

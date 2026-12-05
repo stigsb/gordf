@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/expr-tripleterm-06.rq>
+CONSTRUCT { ?t <http://example.com/ns#graph> ?g . } WHERE { SELECT ?g ?o ?p ?s ?t WHERE { GRAPH ?g { ?s ?p ?o . BIND(TRIPLE(?s, ?p, ?o) AS ?t) } } }

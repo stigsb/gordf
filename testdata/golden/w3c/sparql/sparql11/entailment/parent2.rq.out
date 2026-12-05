@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/parent2.rq>
+SELECT ?parent WHERE { ?parent <http://example.org/test#hasChild> ?child . }

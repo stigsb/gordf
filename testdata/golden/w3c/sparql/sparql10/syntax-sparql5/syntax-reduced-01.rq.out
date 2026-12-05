@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql5/syntax-reduced-01.rq>
+SELECT REDUCED ?x ?y ?z WHERE { ?x ?y ?z . }

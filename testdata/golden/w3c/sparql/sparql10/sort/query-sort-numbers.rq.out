@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/sort/query-sort-numbers.rq>
+SELECT ?s WHERE { ?s <http://example.org/p> ?o1 .?s <http://example.org/q> ?o2 . } ORDER BY ASC(?o1 + ?o2)

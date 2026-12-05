@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/sparqldl-03.rq>
+SELECT ?x ?c WHERE { ?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?c .?c <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://example.org/x/c> .?x <http://example.org/x/p> _:b0 . }

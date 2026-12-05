@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/struuid01.rq>
+SELECT (STRLEN(?uuid) AS ?length) WHERE {  BIND(STRUUID() AS ?uuid) FILTER((isLITERAL(?uuid) && REGEX(?uuid, "^[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$", "i"))) }

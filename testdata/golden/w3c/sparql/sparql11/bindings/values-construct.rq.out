@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-construct.rq>
+CONSTRUCT { ?s <http://example.org/rank> ?rank . } WHERE { SELECT ?o ?rank ?s WHERE { ?s <http://example.org/p> ?o . VALUES ( ?s ?rank ) { ( <http://example.org/a> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/b> "2"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/d> "4"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strdt03.rq>
+SELECT ?s (STRDT(?o, <http://www.w3.org/2001/XMLSchema#string>) AS ?str1) WHERE { ?s ?p ?o . }

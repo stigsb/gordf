@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-dataset-04.rq>
+SELECT ?x  FROM <http://example.org/g1> FROM <http://example.org/g2> FROM NAMED <http://example.org/graph1> FROM NAMED <http://example.org/graph2> WHERE {  }

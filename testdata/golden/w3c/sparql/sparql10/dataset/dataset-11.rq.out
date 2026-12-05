@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/dataset-11.rq>
+SELECT ?g ?o ?p ?s  FROM <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g1.ttl> FROM NAMED <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g1.ttl> FROM NAMED <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g2.ttl> FROM NAMED <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g3.ttl> FROM NAMED <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g4.ttl> WHERE { { ?s ?p ?o . } UNION { GRAPH ?g { ?s ?p ?o . } } }

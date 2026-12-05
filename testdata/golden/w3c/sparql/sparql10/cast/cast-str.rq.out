@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/cast/cast-str.rq>
+SELECT ?s WHERE { ?s <http://example.org/p> ?v . FILTER((DATATYPE(<http://www.w3.org/2001/XMLSchema#string>(?v)) = <http://www.w3.org/2001/XMLSchema#string>)) }

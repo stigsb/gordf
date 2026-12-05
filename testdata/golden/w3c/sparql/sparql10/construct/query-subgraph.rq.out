@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/construct/query-subgraph.rq>
+CONSTRUCT { ?s <http://xmlns.com/foaf/0.1/name> ?o . } WHERE { SELECT ?o ?s WHERE { ?s <http://xmlns.com/foaf/0.1/name> ?o . } }

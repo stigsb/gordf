@@ -1,0 +1,2 @@
+BASE <http://example/page.html?query>
+SELECT * WHERE { <http://example/a> <http://example/b> <http://example/&param=value> . }

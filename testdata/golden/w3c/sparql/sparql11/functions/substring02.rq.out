@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/substring02.rq>
+SELECT ?s ?str (SUBSTR(?str, "2"^^<http://www.w3.org/2001/XMLSchema#integer>) AS ?substr) WHERE { ?s <http://example.org/str> ?str . }

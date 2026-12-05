@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql3/syn-05.rq>
+SELECT * WHERE {  FILTER((?o > "5"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

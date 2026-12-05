@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/sparqldl-12.rq>
+SELECT ?C WHERE { <foo://bla/names#child> <http://www.w3.org/2000/01/rdf-schema#domain> ?C . }

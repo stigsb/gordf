@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg08b.rq>
+SELECT ?O12 (?g0 AS ?C) WHERE { {SELECT (COUNT(?O1) AS ?g0) ?O12 WHERE { ?S <http://www.example.org/p> ?O1 .?S <http://www.example.org/q> ?O2 . BIND(?O1 + ?O2 AS ?O12) } GROUP BY ?O12} } ORDER BY ASC(?O12)

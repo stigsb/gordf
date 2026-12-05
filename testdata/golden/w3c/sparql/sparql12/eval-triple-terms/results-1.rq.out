@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/results-1.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . }

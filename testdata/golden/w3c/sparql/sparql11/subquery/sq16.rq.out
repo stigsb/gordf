@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq16.rq>
+SELECT ?s ?o WHERE { GRAPH ?g { { SELECT ?s ?o WHERE { ?s <http://example.com/p> ?o . } ORDER BY ASC(?s) ASC(?o) OFFSET 1 LIMIT 2 } } }

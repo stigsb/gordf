@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-count-rows-distinct.rq>
+SELECT ?s (?g0 AS ?count) WHERE { {SELECT (COUNT(DISTINCT *) AS ?g0) ?s WHERE { ?s ?p ?o . } GROUP BY ?s} }

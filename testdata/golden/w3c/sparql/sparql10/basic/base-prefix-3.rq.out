@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/base-prefix-3.rq>
+SELECT ?v WHERE { <http://example.org/x/x> <http://example.org/ns#p> ?v . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/grouping/group01.rq>
+SELECT ?s WHERE { {SELECT ?s WHERE { ?s <http://example/p> ?v . } GROUP BY ?s} }

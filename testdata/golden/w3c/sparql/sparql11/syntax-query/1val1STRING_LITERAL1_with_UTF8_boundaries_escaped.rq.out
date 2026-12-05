@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/1val1STRING_LITERAL1_with_UTF8_boundaries_escaped.rq>
+SELECT ?s WHERE { ?s <http://a.example/p1> "߿ࠀ࿿က쿿퀀퟿�𐀀𿿽񀀀󿿽􀀀􏿽" . }

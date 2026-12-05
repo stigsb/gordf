@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/algebra/opt-filter-1.rq>
+SELECT ?v ?w ?x ?y WHERE { ?x <http://example/p> ?v . OPTIONAL { ?y <http://example/q> ?w . FILTER((?v = "2"^^<http://www.w3.org/2001/XMLSchema#integer>)) } }

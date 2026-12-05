@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/parent9.rq>
+SELECT ?C WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> ._:b0 <http://www.w3.org/2002/07/owl#onProperty> <http://example.org/test#hasChild> ._:b0 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.w3.org/2002/07/owl#Thing> .?C <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b0 . }

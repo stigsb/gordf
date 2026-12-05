@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strafter01.rq>
+SELECT ?s (STRAFTER(?str, "e") AS ?suffix) WHERE { ?s <http://example.org/str> ?str . }

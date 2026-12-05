@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/inline01.rq>
+SELECT ?book ?title ?price WHERE { VALUES ( ?book ) { ( <http://example.org/book/book1> )  } ?book <http://purl.org/dc/elements/1.1/title> ?title .?book <http://example.org/ns#price> ?price . }

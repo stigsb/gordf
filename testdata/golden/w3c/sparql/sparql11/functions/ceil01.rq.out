@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/ceil01.rq>
+SELECT ?s ?num (CEIL(?num) AS ?ceil) WHERE { ?s <http://example.org/num> ?num . }

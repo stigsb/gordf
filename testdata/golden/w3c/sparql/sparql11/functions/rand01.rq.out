@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/rand01.rq>
+ASK WHERE { SELECT ?r WHERE {  BIND(RAND() AS ?r) FILTER((((DATATYPE(?r) = <http://www.w3.org/2001/XMLSchema#double>) && (?r >= "0.0"^^<http://www.w3.org/2001/XMLSchema#decimal>)) && (?r < "1.0"^^<http://www.w3.org/2001/XMLSchema#decimal>))) } }

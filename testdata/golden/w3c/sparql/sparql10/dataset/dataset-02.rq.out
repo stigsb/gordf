@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/dataset-02.rq>
+SELECT ?o ?p ?s  FROM NAMED <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g1.ttl> WHERE { ?s ?p ?o . }

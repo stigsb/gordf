@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/negation/graph-minus.rq>
+SELECT ?a WHERE { GRAPH ?g { ?a <http://example/p> <http://example/o> . MINUS { ?b <http://example/p> <http://example/o> . } } }

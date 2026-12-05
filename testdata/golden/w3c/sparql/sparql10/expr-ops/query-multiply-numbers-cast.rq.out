@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-ops/query-multiply-numbers-cast.rq>
+SELECT ?left ?right (?left * ?right AS ?result) WHERE { _:b0 <http://example.org/p> ?left ._:b1 <http://example.org/p> ?right . }

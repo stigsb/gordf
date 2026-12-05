@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-expr-02.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(REGEX(?o, "foo")) }

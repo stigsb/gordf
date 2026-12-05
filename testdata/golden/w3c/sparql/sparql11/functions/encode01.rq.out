@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/encode01.rq>
+SELECT ?s ?str (ENCODE_FOR_URI(?str) AS ?encoded) WHERE { ?s <http://example.org/str> ?str . }

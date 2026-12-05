@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-groupconcat-5.rq>
+ASK WHERE { SELECT ?g WHERE { { SELECT (?g0 AS ?g) WHERE { {SELECT (GROUP_CONCAT(?o) AS ?g0) WHERE { VALUES ( ?o ) { ( "1"@en ) ( "2"@fr )  } }} } } FILTER(((?g = "1 2") || (?g = "2 1"))) } }

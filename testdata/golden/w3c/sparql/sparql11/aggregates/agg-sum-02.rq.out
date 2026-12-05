@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-sum-02.rq>
+SELECT ?s (?g0 AS ?sum) WHERE { {SELECT (SUM(?o) AS ?g0) ?s WHERE { ?s ?p ?o . } GROUP BY ?s} }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/sparqldl-07.rq>
+SELECT ?X ?Y ?Z WHERE { <http://example.org/test#a> <http://example.org/test#p> _:b0 .?X <http://example.org/test#t> ?Y .?Y <http://example.org/test#s> _:b0 ._:b0 <http://example.org/test#r> ?Z . }

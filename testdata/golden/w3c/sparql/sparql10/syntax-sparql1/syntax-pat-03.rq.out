@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-pat-03.rq>
+SELECT ?a WHERE { ?a <http://example.org/ns#b> <http://example.org/ns#c> . OPTIONAL { <http://example.org/ns#x> <http://example.org/ns#y> <http://example.org/ns#z> . } { <http://example.org/ns#x1> <http://example.org/ns#y1> <http://example.org/ns#z1> . } UNION { <http://example.org/ns#x2> <http://example.org/ns#y2> <http://example.org/ns#z2> . } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/optional/q-opt-complex-1.rq>
+SELECT ?person ?nick ?page ?img ?name ?firstN WHERE { ?person <http://xmlns.com/foaf/0.1/nick> ?nick . OPTIONAL { ?person <http://xmlns.com/foaf/0.1/isPrimaryTopicOf> ?page . } OPTIONAL { ?person <http://xmlns.com/foaf/0.1/name> ?name . { ?person <http://xmlns.com/foaf/0.1/depiction> ?img . } UNION { ?person <http://xmlns.com/foaf/0.1/firstName> ?firstN . } } FILTER(((BOUND(?page) || BOUND(?img)) || BOUND(?firstN))) }

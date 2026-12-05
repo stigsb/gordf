@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/ucase01.rq>
+SELECT ?s (UCASE(?str) AS ?ustr) WHERE { ?s <http://example.org/str> ?str . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strdt01.rq>
+SELECT ?s (STRDT(?str, <http://www.w3.org/2001/XMLSchema#string>) AS ?str1) WHERE { ?s <http://example.org/str> ?str . FILTER(LANGMATCHES(LANG(?str), "en")) }

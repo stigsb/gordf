@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-graph-05.rq>
+SELECT ?a ?g ?g2 ?x WHERE { <http://example.org/x> <http://example.org/p> <http://example.org/z> . GRAPH ?g { <http://example.org/x> <http://example.org/b> ?a . GRAPH ?g2 { <http://example.org/x> <http://example.org/p> ?x . } } }

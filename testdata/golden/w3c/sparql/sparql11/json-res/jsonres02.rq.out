@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/json-res/jsonres02.rq>
+SELECT ?o ?o2 ?p ?p2 ?s WHERE { ?s ?p ?o . OPTIONAL { ?o ?p2 ?o2 . } } ORDER BY ASC(?s) ASC(?p) ASC(?o) ASC(?p2) ASC(?o2)
