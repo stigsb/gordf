@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-union-02.rq>
+SELECT ?a ?b ?c ?o ?p ?r ?s ?t WHERE { { { ?s ?p ?o . } UNION { ?a ?b ?c . } } UNION { ?r ?s ?t . } }

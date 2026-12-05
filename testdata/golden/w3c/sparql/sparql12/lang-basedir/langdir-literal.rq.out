@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/langdir-literal.rq>
+SELECT ?v (LANGDIR(?v) AS ?langdir) WHERE { VALUES ( ?v ) { ( "a"@en ) ( "l"@en--ltr ) ( "r"@en--rtl )  } }

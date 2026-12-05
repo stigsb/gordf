@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq12.rq>
+CONSTRUCT { ?P <http://xmlns.com/foaf/0.1/name> ?FullName . } WHERE { SELECT ?FullName ?P WHERE { { SELECT ?P (CONCAT(?F, " ", ?L) AS ?FullName) WHERE { ?P <http://xmlns.com/foaf/0.1/firstName> ?F .?P <http://xmlns.com/foaf/0.1/lastName> ?L . } } } }

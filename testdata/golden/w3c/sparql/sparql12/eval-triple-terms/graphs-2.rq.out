@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/graphs-2.rq>
+SELECT ?g1 ?g2 ?o ?p ?q ?s ?z WHERE { GRAPH ?g1 { ?s ?p ?o . } GRAPH ?g2 { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?s ?p ?o )>> ._:b0 ?q ?z . } }

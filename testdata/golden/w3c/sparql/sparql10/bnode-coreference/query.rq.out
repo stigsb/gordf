@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/bnode-coreference/query.rq>
+SELECT ?x ?y WHERE { ?x <http://xmlns.com/foaf/0.1/knows> ?y . }

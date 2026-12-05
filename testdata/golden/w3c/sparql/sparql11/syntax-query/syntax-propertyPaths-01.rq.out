@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-propertyPaths-01.rq>
+SELECT ?X WHERE { _:b0 ((<http://www.example.org/p> | <http://www.example.org/q>) | <http://www.example.org/r>) ?X . }

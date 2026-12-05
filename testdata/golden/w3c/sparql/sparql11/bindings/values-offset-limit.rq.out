@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-offset-limit.rq>
+SELECT ?s WHERE { ?s <http://example.org/p> ?o . VALUES ( ?s ) { ( <http://example.org/b> ) ( <http://example.org/c> )  } } ORDER BY ASC(?s) OFFSET 1 LIMIT 1

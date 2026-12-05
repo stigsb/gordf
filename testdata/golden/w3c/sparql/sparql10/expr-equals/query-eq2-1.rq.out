@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-equals/query-eq2-1.rq>
+SELECT ?v1 ?v2 WHERE { ?x1 <http://example.org/things#p> ?v1 .?x2 <http://example.org/things#p> ?v2 . FILTER((?v1 = ?v2)) }

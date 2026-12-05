@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-err-02.rq>
+SELECT ?g (?g0 AS ?avg) WHERE { {SELECT (AVG(IF(isNUMERIC(?p), ?p, COALESCE(<http://www.w3.org/2001/XMLSchema#double>(?p), "0"^^<http://www.w3.org/2001/XMLSchema#integer>))) AS ?g0) ?g WHERE { ?g <http://example.com/data/#p> ?p . } GROUP BY ?g} }

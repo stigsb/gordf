@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/aggregates/agg-group-fn.rq>
+SELECT ?i WHERE { {SELECT ?i WHERE { ?s ?p ?o . BIND(<http://www.w3.org/2001/XMLSchema#integer>(?o) AS ?i) } GROUP BY ?i} }

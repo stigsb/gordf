@@ -1,0 +1,2 @@
+BASE <http://example.org/>
+SELECT ?o (IF((LANG(?o) = "ja"), "true"^^<http://www.w3.org/2001/XMLSchema#boolean>, "false"^^<http://www.w3.org/2001/XMLSchema#boolean>) AS ?integer) WHERE { ?s ?p ?o . }

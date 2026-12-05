@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp04.rq>
+SELECT ?x ?y (?y + ?y AS ?sum) WHERE { ?x <http://www.example.org/schema#p> ?y . } ORDER BY ASC(?sum)

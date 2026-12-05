@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bind/bind01.rq>
+SELECT (?o + "10"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?z) WHERE { ?s ?p ?o . }

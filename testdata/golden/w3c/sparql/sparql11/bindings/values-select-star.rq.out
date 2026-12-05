@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-select-star.rq>
+SELECT ?o ?s ?x WHERE { ?s <http://example.org/p> ?o . VALUES ( ?s ?x ) { ( <http://example.org/a> "10"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/b> "20"^^<http://www.w3.org/2001/XMLSchema#integer> )  } }

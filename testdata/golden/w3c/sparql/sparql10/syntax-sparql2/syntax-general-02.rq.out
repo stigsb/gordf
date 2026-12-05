@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-general-02.rq>
+SELECT * WHERE { <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/a> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/b> _:b0 . }

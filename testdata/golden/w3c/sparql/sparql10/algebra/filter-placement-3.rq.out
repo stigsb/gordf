@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/algebra/filter-placement-3.rq>
+SELECT ?v ?w WHERE { ?s <http://example/p> ?v .?s <http://example/q> ?w . FILTER(((?v = "2"^^<http://www.w3.org/2001/XMLSchema#integer>) && (?w = "3"^^<http://www.w3.org/2001/XMLSchema#integer>))) }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/expr-tripleterm-05.rq>
+SELECT ?t WHERE { ?t <http://example.com/ns#source> <http://example.com/ns#g> . FILTER((((isTRIPLE(?t) && (SUBJECT(?t) = <http://example.com/ns#s>)) && (PREDICATE(?t) = <http://example.com/ns#p>)) && (OBJECT(?t) = <http://example.com/ns#o>))) }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/basic-tripleterm-01.rq>
+SELECT * WHERE { <<( <http://example.com/ns#a> <http://example.com/ns#b> <http://example.com/ns#c> )>> <http://example.com/ns#p1> <http://example.com/ns#o1> . }

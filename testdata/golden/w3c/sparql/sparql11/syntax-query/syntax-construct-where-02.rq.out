@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-construct-where-02.rq>
+CONSTRUCT { ?s ?p "1816"^^<http://www.w3.org/2001/XMLSchema#integer> . } FROM <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/file> WHERE { SELECT ?p ?s WHERE { ?s ?p "1816"^^<http://www.w3.org/2001/XMLSchema#integer> . } }

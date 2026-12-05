@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/replace02.rq>
+SELECT (REPLACE(?str, "ana", "*") AS ?new) WHERE { <http://example.org/s8> <http://example.org/str> ?str . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-qname-01.rq>
+SELECT ?x ?z WHERE { ?x <http://example.org/ns#p> ?z . }

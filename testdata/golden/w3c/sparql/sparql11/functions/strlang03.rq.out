@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/strlang03.rq>
+SELECT ?s (STRLANG(?o, "en-US") AS ?str1) WHERE { ?s ?p ?o . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/cast/cast-int.rq>
+SELECT ?a ?v (<http://www.w3.org/2001/XMLSchema#integer>(?v) AS ?integer) WHERE { ?a <http://example.org/p> ?v . }

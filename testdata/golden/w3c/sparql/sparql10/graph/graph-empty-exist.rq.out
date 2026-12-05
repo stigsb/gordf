@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-empty-exist.rq>
+SELECT * WHERE { GRAPH <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/data-g1.ttl> {  } }

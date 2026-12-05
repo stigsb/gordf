@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-subquery-03.rq>
+SELECT ?o ?p ?s WHERE {  OPTIONAL { { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } } } }

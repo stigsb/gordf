@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq10.rq>
+SELECT ?x WHERE { { SELECT ?x ?y WHERE { ?x <http://www.example.org/schema#p> ?y . } } FILTER(EXISTS { ?x <http://www.example.org/schema#q> ?y . }) }

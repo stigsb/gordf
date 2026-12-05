@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/path-2-2.rq>
+SELECT ?z WHERE { <http://example/a> (<http://example/p>)+ ?z . }

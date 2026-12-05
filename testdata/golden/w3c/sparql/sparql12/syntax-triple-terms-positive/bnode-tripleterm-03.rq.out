@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/bnode-tripleterm-03.rq>
+SELECT * WHERE { <<( _:b0 <http://example.com/ns#p> _:b1 )>> <http://example.com/ns#q> <http://example.com/ns#z> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/spoo-1.rq>
+SELECT ?s WHERE { ?s <http://example.org/ns#p1> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .?s <http://example.org/ns#p1> "2"^^<http://www.w3.org/2001/XMLSchema#integer> . }

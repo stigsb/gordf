@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/sparqldl-04.rq>
+SELECT ?X ?Y1 ?Y2 WHERE { ?X <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/test#Person> .?X <http://example.org/test#name> ?Y1 .?X <http://example.org/test#nick> ?Y2 . }

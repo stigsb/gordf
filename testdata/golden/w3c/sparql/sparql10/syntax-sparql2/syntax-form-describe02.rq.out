@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-form-describe02.rq>
+DESCRIBE * WHERE { SELECT (<https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/u> AS ?g0) ?u WHERE { <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/x> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/q> ?u . } }

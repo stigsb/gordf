@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/construct/constructwhere03.rq>
+CONSTRUCT { <http://example.org/s2> <http://example.org/p> ?o1 . <http://example.org/s2> <http://example.org/p> ?o2 . } WHERE { SELECT ?o1 ?o2 WHERE { <http://example.org/s2> <http://example.org/p> ?o1 .<http://example.org/s2> <http://example.org/p> ?o2 . } }

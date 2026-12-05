@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/algebra/var-scope-join-1.rq>
+SELECT ?X ?Y ?Z WHERE { ?X <http://example/name> "paul" . { ?Y <http://example/name> "george" . OPTIONAL { ?X <http://example/email> ?Z . } } }

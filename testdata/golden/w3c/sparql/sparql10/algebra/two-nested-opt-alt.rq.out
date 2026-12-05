@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/algebra/two-nested-opt-alt.rq>
+SELECT ?v ?w WHERE { <http://example/x1> <http://example/p> ?v . OPTIONAL { <http://example/x3> <http://example/q> ?w . } OPTIONAL { <http://example/x3> <http://example/q> ?w .<http://example/x2> <http://example/p> ?v . } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-function-02.rq>
+SELECT * WHERE {  FILTER(<http://example.org/name>()) }

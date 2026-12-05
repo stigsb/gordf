@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/inside-anonreifier-01.rq>
+SELECT ?P ?Q WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example.com/ns#s> ?P <http://example.com/ns#o> )>> ._:b1 ?Q _:b0 ._:b1 <http://example.com/ns#b> <http://example.com/ns#c> . }

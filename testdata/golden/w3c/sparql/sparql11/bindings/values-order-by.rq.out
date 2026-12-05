@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/bindings/values-order-by.rq>
+SELECT ?s ?rank WHERE { ?s <http://example.org/p> ?o . VALUES ( ?s ?rank ) { ( <http://example.org/a> "3"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/b> "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( <http://example.org/c> "2"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } ORDER BY ASC(?rank)

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/boolean-effective-value/query-boolean-literal.rq>
+SELECT ?x WHERE { ?x <http://example.org/ns#p> "foo" . FILTER("true"^^<http://www.w3.org/2001/XMLSchema#boolean>) }

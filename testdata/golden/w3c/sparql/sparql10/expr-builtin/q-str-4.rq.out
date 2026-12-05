@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-builtin/q-str-4.rq>
+SELECT ?x ?v WHERE { ?x <http://example.org/things#p> ?v . FILTER((STR(?v) = "")) }

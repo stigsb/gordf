@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/i18n/kanji-01.rq>
+SELECT ?name ?food WHERE { _:b0 <http://xmlns.com/foaf/0.1/name> ?name ._:b0 <http://www.w3.org/2001/sw/DataAccess/tests/data/i18n/kanji.ttl#食べる> ?food . }

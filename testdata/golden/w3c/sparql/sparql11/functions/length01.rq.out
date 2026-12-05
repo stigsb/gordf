@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/length01.rq>
+SELECT ?str (STRLEN(?str) AS ?len) WHERE { ?s <http://example.org/str> ?str . }

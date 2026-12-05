@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/property-path/pp36.rq>
+SELECT * WHERE { <http://example.org/a0> (<http://example.org/p>)* <http://example.org/a1> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-builtin/sameTerm-not-eq.rq>
+SELECT ?v1 ?v2 ?x1 ?x2 WHERE { ?x1 <http://example.org/things#p> ?v1 .?x2 <http://example.org/things#p> ?v2 . FILTER((!sameTerm(?v1, ?v2) && (?v1 = ?v2))) }

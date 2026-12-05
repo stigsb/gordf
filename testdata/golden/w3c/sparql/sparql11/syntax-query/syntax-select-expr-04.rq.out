@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-select-expr-04.rq>
+SELECT (<http://example/function>(?x + ?y) AS ?F) ?z WHERE {  }

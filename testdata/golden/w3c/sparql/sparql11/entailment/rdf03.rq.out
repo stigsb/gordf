@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rdf03.rq>
+SELECT ?x WHERE { ?x <http://example.org/ns#b1> _:b0 . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-fed/syntax-service-02.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . SERVICE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-fed/g> { ?s ?p ?o . } ?s ?p ?o . }

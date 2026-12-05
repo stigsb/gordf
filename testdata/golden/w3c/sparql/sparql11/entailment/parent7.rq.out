@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/parent7.rq>
+SELECT ?parent WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> ._:b0 <http://www.w3.org/2002/07/owl#onProperty> <http://example.org/test#hasChild> ._:b0 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> ._:b0 <http://www.w3.org/2002/07/owl#onClass> <http://example.org/test#Female> .?parent <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:b0 . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/solution-seq/slice-22.rq>
+SELECT ?v WHERE { _:b0 ?p ?v . } ORDER BY ASC(?v) OFFSET 100 LIMIT 1

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/rif02.rq>
+SELECT ?S ?O WHERE { ?S <http://xmlns.com/foaf/0.1/knows> ?O . }

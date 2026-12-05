@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/rdf11/plain-string-datatype.rq>
+SELECT (DATATYPE("foo") AS ?dt) WHERE {  }

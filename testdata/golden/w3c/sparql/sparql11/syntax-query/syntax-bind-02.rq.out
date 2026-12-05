@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syntax-bind-02.rq>
+SELECT ?Z WHERE { ?s ?p ?o . BIND(?o + "1"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?Z) BIND(?Z / "2"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?Zby2) }

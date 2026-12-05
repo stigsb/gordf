@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql1/syntax-basic-03.rq>
+SELECT ?x ?y ?z WHERE { ?x ?y ?z . }

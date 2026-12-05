@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/bgp-no-match.rq>
+SELECT ?x WHERE { ?x <http://xmlns.com/foaf/0.1/name> "John Smith" .?x <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Womble> . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/open-world/open-eq-12.rq>
+SELECT ?x ?v1 ?y ?v2 WHERE { ?x <http://example/p> ?v1 .?y <http://example/p> ?v2 . OPTIONAL { ?y <http://example/p> ?v3 . FILTER((!(?v1 = ?v3) || (?v1 = ?v3))) } FILTER(!BOUND(?v3)) }

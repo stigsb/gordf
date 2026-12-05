@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/ask/ask-7.rq>
+ASK WHERE { SELECT ?x WHERE { <http://example/x> <http://example/p> ?x . } }

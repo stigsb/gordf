@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/concat-empty.rq>
+SELECT (CONCAT() AS ?str) WHERE {  }

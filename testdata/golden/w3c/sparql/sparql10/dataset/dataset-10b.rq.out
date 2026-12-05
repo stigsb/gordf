@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/dataset-10b.rq>
+SELECT ?g ?o ?p ?q ?s ?v  FROM <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g3-dup.ttl> FROM NAMED <https://w3c.github.io/rdf-tests/sparql/sparql10/dataset/data-g3.ttl> WHERE { ?s ?p ?o . GRAPH ?g { ?s ?q ?v . } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-08.rq>
+SELECT ?g ?o ?p ?q ?s ?v WHERE { ?s ?p ?o . GRAPH ?g { ?s ?q ?v . } }

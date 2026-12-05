@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/optional-filter/expr-5.rq>
+SELECT ?title ?price WHERE { ?book <http://purl.org/dc/elements/1.1/title> ?title . OPTIONAL { ?book <http://example.org/ns#price> ?price . FILTER((?title = "TITLE 2")) } }

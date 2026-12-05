@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/cast/cast-float.rq>
+SELECT ?a ?v (<http://www.w3.org/2001/XMLSchema#float>(?v) AS ?float) WHERE { ?a <http://example.org/p> ?v . }

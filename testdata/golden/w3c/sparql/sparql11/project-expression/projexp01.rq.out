@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp01.rq>
+SELECT ?x ?y ?z ((?y = ?z) AS ?eq) WHERE { ?x <http://www.example.org/schema#p> ?y .?x <http://www.example.org/schema#q> ?z . }

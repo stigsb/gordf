@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/replace03.rq>
+SELECT (REPLACE(?str, "(ab)|(a)", "[1=$1][2=$2]") AS ?new) WHERE { <http://example.org/s9> <http://example.org/str> ?str . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/construct/query-reif-1.rq>
+CONSTRUCT { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> ?s . _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> ?p . _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> ?o . } WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } }

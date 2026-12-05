@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-9.rq>
+SELECT ?s WHERE { ?s <http://example/p> ?o . FILTER((?o IN (TRIPLE(<http://example/s>, <http://example/p>, "o"), TRIPLE(<http://example/s>, <http://example/p>, "1"^^<http://www.w3.org/2001/XMLSchema#integer>), TRIPLE(<http://example/s>, <http://example/p>, "true"^^<http://www.w3.org/2001/XMLSchema#boolean>), TRIPLE(<http://example/s>, <http://example/p>, TRIPLE(<http://example/st>, <http://example/pt>, <http://example/ot>))))) }

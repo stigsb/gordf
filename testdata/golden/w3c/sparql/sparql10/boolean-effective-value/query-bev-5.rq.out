@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/boolean-effective-value/query-bev-5.rq>
+SELECT ?a WHERE { ?a <http://example.org/ns#p> ?v . OPTIONAL { ?a <http://example.org/ns#q> ?w . } FILTER(?w) }

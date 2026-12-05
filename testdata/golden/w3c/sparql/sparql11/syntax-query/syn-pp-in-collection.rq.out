@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/syntax-query/syn-pp-in-collection.rq>
+SELECT ?p ?s WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:b1 ._:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> ."hello" <http://example.org/r> _:b1 ._:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:b3 ._:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b0 . _:b3 (<http://example.org/p>)* _:b4 . _:b4 <http://example.org/q> "123"^^<http://www.w3.org/2001/XMLSchema#integer> .?s ?p _:b2 . }

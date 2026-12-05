@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/entailment/owlds02.rq>
+SELECT ?x ?y WHERE { ?x <http://example.org/x/p> ?y .?y <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/x/c> . }

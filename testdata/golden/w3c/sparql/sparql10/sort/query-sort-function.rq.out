@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/sort/query-sort-function.rq>
+SELECT ?s WHERE { ?s <http://example.org/p> ?o . } ORDER BY ASC(<http://www.w3.org/2001/XMLSchema#integer>(?o))

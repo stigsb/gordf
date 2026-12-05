@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/basic-reifier-04.rq>
+SELECT ?P ?S ?a ?b ?c WHERE { <http://example.com/ns#iri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?a ?b ?c )>> .?S ?P <http://example.com/ns#iri> . }

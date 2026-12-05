@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/project-expression/projexp07.rq>
+SELECT ?x (DATATYPE(?l) AS ?dt) WHERE { ?x <http://www.example.org/schema#p> ?y . OPTIONAL { ?x <http://www.example.org/schema#q> ?l . } }

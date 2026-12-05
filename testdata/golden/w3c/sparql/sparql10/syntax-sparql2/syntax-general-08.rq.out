@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-general-08.rq>
+SELECT * WHERE { <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/a> <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/b> "-1.0"^^<http://www.w3.org/2001/XMLSchema#decimal> . }

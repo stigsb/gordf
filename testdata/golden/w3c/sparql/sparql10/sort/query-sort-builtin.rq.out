@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/sort/query-sort-builtin.rq>
+SELECT ?s WHERE { ?s <http://example.org/p> ?o . } ORDER BY ASC(STR(?o))

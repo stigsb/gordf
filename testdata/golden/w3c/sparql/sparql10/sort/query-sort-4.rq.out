@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/sort/query-sort-4.rq>
+SELECT ?name ?emp WHERE { ?x <http://xmlns.com/foaf/0.1/name> ?name .?x <http://example.org/things#empId> ?emp . } ORDER BY ASC(?emp)

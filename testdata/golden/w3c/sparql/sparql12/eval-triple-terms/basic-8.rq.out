@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/eval-triple-terms/basic-8.rq>
+SELECT ?s WHERE { VALUES ( ?o ) { ( <<( <http://example/s> <http://example/p> "o" )>> ) ( <<( <http://example/s> <http://example/p> "1"^^<http://www.w3.org/2001/XMLSchema#integer> )>> ) ( <<( <http://example/s> <http://example/p> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> )>> ) ( <<( <http://example/s> <http://example/p> <<( <http://example/st> <http://example/pt> <http://example/ot> )>> )>> )  } ?s <http://example/p> ?o . }

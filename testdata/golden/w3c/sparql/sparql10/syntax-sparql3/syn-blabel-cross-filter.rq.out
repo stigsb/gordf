@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql3/syn-blabel-cross-filter.rq>
+ASK WHERE { SELECT ?homepage ?schoolPage WHERE { _:b0 <http://xmlns.com/foaf/0.1/homepage> ?homepage ._:b0 <http://xmlns.com/foaf/0.1/schoolHomepage> ?schoolPage . FILTER(REGEX(?homepage, "^http://example.org/")) } }

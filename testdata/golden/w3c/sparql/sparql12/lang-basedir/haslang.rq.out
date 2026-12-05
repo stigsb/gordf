@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/lang-basedir/haslang.rq>
+SELECT ?x (hasLANG(?object) AS ?hasLang) WHERE { ?x <http://example/p> ?object . } ORDER BY ASC(?x)

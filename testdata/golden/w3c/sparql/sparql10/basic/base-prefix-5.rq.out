@@ -1,0 +1,2 @@
+BASE <http://example.org/x/>
+SELECT ?v WHERE { <http://example.org/x/#x> <http://example.org/x/#p> ?v . }

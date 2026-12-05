@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/in02.rq>
+ASK WHERE { SELECT * WHERE {  FILTER(("2"^^<http://www.w3.org/2001/XMLSchema#integer> IN ("1"^^<http://www.w3.org/2001/XMLSchema#integer>, "3"^^<http://www.w3.org/2001/XMLSchema#integer>))) } }

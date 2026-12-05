@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/graph/graph-optional.rq>
+SELECT ?g ?s WHERE { GRAPH ?g { ?s ?p ?o . OPTIONAL { ?s ?p ?g . } } }

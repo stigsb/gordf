@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/subquery/sq07.rq>
+SELECT ?x WHERE { { SELECT ?g ?p ?x ?y WHERE { GRAPH ?g { ?x ?p ?y . } } } }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql12/syntax-triple-terms-positive/annotation-reifier-08.rq>
+CONSTRUCT { <http://example.com/ns#iri> <http://example.com/ns#source> ?g . <http://example.com/ns#iri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?s ?p ?o )>> . ?s ?p ?o . } WHERE { SELECT ?g ?o ?p ?s WHERE { GRAPH ?g { ?s ?p ?o . } } }

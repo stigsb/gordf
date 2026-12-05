@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/list-1.rq>
+SELECT ?p WHERE { <http://example.org/ns#x> ?p <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> . }

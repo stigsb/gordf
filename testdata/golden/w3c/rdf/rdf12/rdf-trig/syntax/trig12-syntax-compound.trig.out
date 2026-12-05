@@ -1,0 +1,14 @@
+<http://example/x> <http://example/r> <http://example/z> <http://example/G> .
+<http://example/a> <http://example/b> <http://example/c> <http://example/G> .
+_:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/a> <http://example/b> <http://example/c> )>> <http://example/G> .
+_:b0 <http://example/r> <http://example/z> <http://example/G> .
+_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/x> <http://example/r> <http://example/z> )>> <http://example/G> .
+_:b1 <http://example/p> _:b2 <http://example/G> .
+_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/a> <http://example/b> <http://example/c> )>> <http://example/G> .
+_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/x> <http://example/r> <http://example/z> )>> <http://example/G> .
+_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/a> <http://example/b> <http://example/c> )>> <http://example/G> .
+_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( _:b3 <http://example/p> _:b4 )>> <http://example/G> .
+_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/x> <http://example/r> <http://example/z> )>> <http://example/G> .
+_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <http://example/a> <http://example/b> <http://example/c> )>> <http://example/G> .
+_:b5 <http://example/q> _:b8 <http://example/G> .
+_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( _:b6 <http://example/p> _:b7 )>> <http://example/G> .

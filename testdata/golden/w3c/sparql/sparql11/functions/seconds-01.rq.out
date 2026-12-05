@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql11/functions/seconds-01.rq>
+SELECT ?s (SECONDS(?date) AS ?x) WHERE { ?s <http://example.org/date> ?date . }

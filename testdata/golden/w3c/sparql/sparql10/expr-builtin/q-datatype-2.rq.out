@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/expr-builtin/q-datatype-2.rq>
+SELECT ?x WHERE { ?x <http://example/p> ?v . FILTER(!(DATATYPE(?v) = <http://example/NotADataTypeIRI>)) }

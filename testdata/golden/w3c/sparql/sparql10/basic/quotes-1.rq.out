@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/quotes-1.rq>
+SELECT ?x WHERE { ?x ?p "x" . }

@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/syntax-sparql2/syntax-bnode-02.rq>
+SELECT * WHERE { _:b0 <http://example.org/p> _:b1 . }

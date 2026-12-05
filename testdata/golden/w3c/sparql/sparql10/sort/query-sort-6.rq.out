@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/sort/query-sort-6.rq>
+SELECT ?address WHERE { ?x <http://example.org/things#address> ?address . } ORDER BY ASC(?address)

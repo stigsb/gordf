@@ -1,0 +1,2 @@
+BASE <https://w3c.github.io/rdf-tests/sparql/sparql10/basic/term-3.rq>
+SELECT ?C WHERE { <http://example.org/ns#x> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?C . }
