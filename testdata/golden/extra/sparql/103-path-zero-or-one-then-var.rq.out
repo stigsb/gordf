@@ -1,0 +1,2 @@
+BASE <https://example.test/103-path-zero-or-one-then-var.rq>
+SELECT ?o ?o2 ?s WHERE { ?s (<https://w3id.org/sunstone/claim#a>)? ?o . ?s <https://w3id.org/sunstone/claim#b> ?o2 . }

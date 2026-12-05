@@ -1,0 +1,2 @@
+PREFIX ré: <http://example.org/ré/>
+SELECT ?café ?名前 WHERE { ?café ré:nom ?名前 . ?café ré:ñandú ré:Ωmega }

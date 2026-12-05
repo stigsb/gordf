@@ -1,0 +1,2 @@
+BASE <https://example.test/232-edge-question-mark-path-mod.rq>
+SELECT ?o ?s WHERE { ?s <https://w3id.org/sunstone/claim#a> ?o . }

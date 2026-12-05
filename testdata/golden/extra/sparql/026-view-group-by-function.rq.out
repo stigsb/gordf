@@ -1,0 +1,2 @@
+BASE <https://example.test/026-view-group-by-function.rq>
+SELECT (?g0 AS ?n) WHERE { {SELECT (COUNT(?claim) AS ?g0) ?g1 WHERE { ?claim <http://purl.org/dc/terms/date> ?date . BIND(<http://www.w3.org/2001/XMLSchema#date>(?date) AS ?g1) } GROUP BY ?g1} }

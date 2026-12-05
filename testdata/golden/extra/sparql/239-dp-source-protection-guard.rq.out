@@ -1,0 +1,2 @@
+BASE <https://example.test/239-dp-source-protection-guard.rq>
+SELECT ?doc WHERE { ?doc <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://data.sunstone.example/id/Document> . FILTER((NOT EXISTS { ?doc <https://data.sunstone.example/id/protectionTier> <https://data.sunstone.example/id/ProtectedTier> . } && NOT EXISTS { ?doc <http://www.w3.org/ns/prov#wasAttributedTo> _:b0 ._:b0 <https://data.sunstone.example/id/protectionTier> <https://data.sunstone.example/id/ProtectedTier> . })) }

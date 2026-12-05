@@ -1,0 +1,2 @@
+BASE <https://example.test/045-view-values-literals.rq>
+SELECT ?v WHERE { VALUES ( ?v ) { ( "plain" ) ( "tagged"@en-gb ) ( "dir"@ar--rtl ) ( "typed"^^<http://www.w3.org/2001/XMLSchema#token> ) ( "42"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "4.2"^^<http://www.w3.org/2001/XMLSchema#decimal> ) ( "4.2e1"^^<http://www.w3.org/2001/XMLSchema#double> ) ( "false"^^<http://www.w3.org/2001/XMLSchema#boolean> )  } }

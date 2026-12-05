@@ -1,0 +1,2 @@
+BASE <https://example.test/008-view-datasets-catalog-foaf.rq>
+SELECT ?dataset ?title ?modified ?publisher WHERE { ?dataset <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .?dataset <http://purl.org/dc/terms/title> ?title . OPTIONAL { ?dataset <http://purl.org/dc/terms/modified> ?modified . } OPTIONAL { ?dataset <http://purl.org/dc/terms/publisher> _:b0 ._:b0 <http://xmlns.com/foaf/0.1/name> ?publisher . } } ORDER BY DESC(?modified)

@@ -1,0 +1,2 @@
+BASE <https://example.test/225-edge-bnode-labels-funky.rq>
+SELECT ?p WHERE { _:b0 ?p _:b1 ._:b2 ?p _:b3 . }

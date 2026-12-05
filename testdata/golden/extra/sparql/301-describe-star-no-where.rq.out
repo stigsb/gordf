@@ -1,0 +1,2 @@
+BASE <https://example.test/301-describe-star-no-where.rq>
+DESCRIBE * WHERE { SELECT * WHERE {  } }

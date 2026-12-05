@@ -1,0 +1,2 @@
+BASE <https://example.test/244-dp-reifier-confidence-filter.rq>
+SELECT ?claim ?topic ?conf WHERE { ?r <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?claim <https://w3id.org/sunstone/claim#about> ?topic )>> .?claim <https://w3id.org/sunstone/claim#about> ?topic .?r <https://w3id.org/sunstone/claim#confidence> ?conf . FILTER((?conf >= "0.8"^^<http://www.w3.org/2001/XMLSchema#decimal>)) }

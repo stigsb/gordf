@@ -1,0 +1,2 @@
+BASE <https://example.test/068-pattern-filter-exists.rq>
+SELECT ?claim WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . FILTER(EXISTS { ?claim <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/topic-elections> . }) }

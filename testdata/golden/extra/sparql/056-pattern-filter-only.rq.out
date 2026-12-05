@@ -1,0 +1,2 @@
+BASE <https://example.test/056-pattern-filter-only.rq>
+SELECT * WHERE {  FILTER("true"^^<http://www.w3.org/2001/XMLSchema#boolean>) }

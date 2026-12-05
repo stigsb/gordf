@@ -1,0 +1,2 @@
+BASE <https://example.test/087-triples-object-list.rq>
+SELECT ?claim ?t3 WHERE { ?claim <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/t1> .?claim <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/t2> .?claim <https://w3id.org/sunstone/claim#about> ?t3 .?claim <https://w3id.org/sunstone/claim#lang> "en" .?claim <https://w3id.org/sunstone/claim#lang> "hi" . }

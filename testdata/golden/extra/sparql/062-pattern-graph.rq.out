@@ -1,0 +1,2 @@
+BASE <https://example.test/062-pattern-graph.rq>
+SELECT ?g ?claim WHERE { GRAPH ?g { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } GRAPH <https://data.sunstone.example/id/graph-reviews> { ?review <https://w3id.org/sunstone/claim#reviews> ?claim . } }

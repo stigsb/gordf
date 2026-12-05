@@ -1,0 +1,2 @@
+BASE <https://example.test/019-view-aggregate-distinct-all.rq>
+SELECT (?g0 AS ?s) (?g1 AS ?a) (?g2 AS ?mi) (?g3 AS ?ma) (?g4 AS ?sa) WHERE { {SELECT (SUM(DISTINCT ?w) AS ?g0) (AVG(DISTINCT ?w) AS ?g1) (MIN(DISTINCT ?w) AS ?g2) (MAX(DISTINCT ?w) AS ?g3) (SAMPLE(DISTINCT ?w) AS ?g4) WHERE { ?c <https://w3id.org/sunstone/claim#weight> ?w . }} }

@@ -1,0 +1,2 @@
+BASE <https://example.test/006-view-reduced.rq>
+SELECT REDUCED ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . }

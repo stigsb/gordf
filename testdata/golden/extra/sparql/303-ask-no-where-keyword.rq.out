@@ -1,0 +1,2 @@
+BASE <https://example.test/303-ask-no-where-keyword.rq>
+ASK WHERE { SELECT * WHERE {  } }

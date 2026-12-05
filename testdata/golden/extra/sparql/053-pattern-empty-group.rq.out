@@ -1,0 +1,2 @@
+BASE <https://example.test/053-pattern-empty-group.rq>
+SELECT * WHERE {  }

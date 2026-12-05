@@ -1,0 +1,2 @@
+BASE <https://example.test/265-dp-construct-skos-mapping.rq>
+CONSTRUCT { ?c <http://www.w3.org/2004/02/skos/core#prefLabel> ?l . ?c <http://www.w3.org/2004/02/skos/core#broader> ?b . ?c <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.sunstone.example/id/scheme-topics> . } WHERE { SELECT ?b ?c ?l WHERE { ?c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Topic> .?c <http://www.w3.org/2000/01/rdf-schema#label> ?l . OPTIONAL { ?c <https://w3id.org/sunstone/claim#parent> ?b . } } }

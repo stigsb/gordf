@@ -1,0 +1,2 @@
+BASE <https://example.test/173-rdf12-values-triple.rq>
+SELECT ?r ?t WHERE { VALUES ( ?t ) { ( <<( <https://data.sunstone.example/id/a> <https://w3id.org/sunstone/claim#b> "c" )>> ) ( <<( <https://data.sunstone.example/id/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <<( <https://data.sunstone.example/id/b> <https://w3id.org/sunstone/claim#c> "1"^^<http://www.w3.org/2001/XMLSchema#integer> )>> )>> )  } ?r <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> ?t . }

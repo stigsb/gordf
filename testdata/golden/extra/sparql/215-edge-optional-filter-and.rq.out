@@ -1,0 +1,2 @@
+BASE <https://example.test/215-edge-optional-filter-and.rq>
+SELECT ?o ?p ?q ?r ?s WHERE { ?s ?p ?o . OPTIONAL { ?o ?q ?r . FILTER(((?r > "1"^^<http://www.w3.org/2001/XMLSchema#integer>) && (?r < "9"^^<http://www.w3.org/2001/XMLSchema#integer>))) } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/051-pattern-union-then-triples.rq>
+SELECT ?a ?b ?c ?d ?l WHERE { { ?a ?b ?c . } UNION { ?a ?b ?d . } ?a <http://www.w3.org/2000/01/rdf-schema#label> ?l . }

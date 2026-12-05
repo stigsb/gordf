@@ -1,0 +1,2 @@
+BASE <https://example.test/066-pattern-service-silent-var.rq>
+SELECT ?ep ?o ?p ?s WHERE { ?ep <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://data.sunstone.example/id/Endpoint> . SERVICE SILENT ?ep { ?s ?p ?o . } }

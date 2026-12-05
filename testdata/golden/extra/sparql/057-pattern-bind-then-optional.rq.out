@@ -1,0 +1,2 @@
+BASE <https://example.test/057-pattern-bind-then-optional.rq>
+SELECT ?l ?o ?p ?s ?str WHERE { ?s ?p ?o . BIND(STR(?o) AS ?str) OPTIONAL { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?l . } }

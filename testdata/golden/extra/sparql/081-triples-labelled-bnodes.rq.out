@@ -1,0 +1,2 @@
+BASE <https://example.test/081-triples-labelled-bnodes.rq>
+SELECT ?name WHERE { _:b0 <https://schema.org/name> ?name ._:b0 <https://schema.org/affiliation> _:b1 ._:b1 <https://schema.org/name> "Sunstone" . }

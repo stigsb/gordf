@@ -1,0 +1,2 @@
+BASE <https://example.test/010-view-not-in.rq>
+SELECT ?dist WHERE { ?dist <http://www.w3.org/ns/dcat#mediaType> ?format . FILTER(!(?format IN ("text/html", "application/pdf"))) }

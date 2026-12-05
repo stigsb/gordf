@@ -1,0 +1,2 @@
+BASE <https://example.test/018-view-min-max-sample-sum.rq>
+SELECT ?source (?g0 AS ?first) (?g1 AS ?last) (?g2 AS ?example) (?g3 AS ?total) WHERE { {SELECT (MIN(?date) AS ?g0) (MAX(?date) AS ?g1) (SAMPLE(?claim) AS ?g2) (SUM(?weight) AS ?g3) ?source WHERE { ?claim <http://www.w3.org/ns/prov#wasDerivedFrom> ?source .?claim <http://purl.org/dc/terms/date> ?date .?claim <https://w3id.org/sunstone/claim#weight> ?weight . } GROUP BY ?source} }

@@ -1,0 +1,2 @@
+BASE <https://example.test/134-lex-typed-literals.rq>
+SELECT ?p ?s WHERE { ?s ?p "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .?s ?p "x"^^<http://example.org/dt> .?s ?p "s" .?s ?p "1"^^<http://www.w3.org/2001/XMLSchema#integer> . }

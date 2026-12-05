@@ -1,0 +1,2 @@
+BASE <https://example.test/154-form-construct-from-order-limit.rq>
+CONSTRUCT { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?l . } FROM <https://data.sunstone.example/id/g> WHERE { SELECT ?l ?s WHERE { ?s <http://www.w3.org/2004/02/skos/core#prefLabel> ?l . } ORDER BY ASC(?s) OFFSET 5 LIMIT 10 }

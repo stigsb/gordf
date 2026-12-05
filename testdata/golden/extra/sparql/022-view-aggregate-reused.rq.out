@@ -1,0 +1,2 @@
+BASE <https://example.test/022-view-aggregate-reused.rq>
+SELECT ?topic (?g0 AS ?n) (?g0 * "2"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?twice) WHERE { {SELECT (COUNT(?c) AS ?g0) ?topic WHERE { ?c <https://w3id.org/sunstone/claim#about> ?topic . } GROUP BY ?topic} FILTER((?g0 > "1"^^<http://www.w3.org/2001/XMLSchema#integer>)) }

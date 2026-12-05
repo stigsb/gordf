@@ -1,0 +1,2 @@
+BASE <https://example.test/149-form-ask-where-from.rq>
+ASK FROM <https://data.sunstone.example/id/g> WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } LIMIT 1 }

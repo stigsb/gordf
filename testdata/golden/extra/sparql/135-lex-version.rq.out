@@ -1,0 +1,2 @@
+BASE <https://example.test/135-lex-version.rq>
+SELECT * WHERE { <http://example.org/s> <http://example.org/p> <http://example.org/o> . }

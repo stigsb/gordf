@@ -1,0 +1,2 @@
+BASE <https://example.test/171-rdf12-annotation-inverse.rq>
+SELECT ?c ?o ?r ?s WHERE { ?r <https://w3id.org/sunstone/claim#conf> ?c .?r <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?o <https://w3id.org/sunstone/claim#a> ?s )>> .?o <https://w3id.org/sunstone/claim#a> ?s . }

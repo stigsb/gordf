@@ -1,0 +1,2 @@
+BASE <https://example.test/125-lex-iri-relative.rq>
+SELECT * WHERE { <https://example.test/s> <https://example.test/125-lex-iri-relative.rq#p> <https://example.test/o> .<https://example.test/125-lex-iri-relative.rq?q=1> <https://other.example/x> <https://example.test/125-lex-iri-relative.rq> . }

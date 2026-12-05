@@ -1,0 +1,2 @@
+BASE <https://example.test/245-dp-ask-has-protected.rq>
+ASK WHERE { SELECT ?doc ?src WHERE { ?doc <https://data.sunstone.example/id/protectionTier> <https://data.sunstone.example/id/ProtectedTier> .?doc <http://www.w3.org/ns/prov#wasAttributedTo> ?src . FILTER((!BOUND(?src) || isBLANK(?src))) } }

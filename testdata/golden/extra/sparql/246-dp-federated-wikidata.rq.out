@@ -1,0 +1,2 @@
+BASE <https://example.test/246-dp-federated-wikidata.rq>
+SELECT ?person ?wd ?born WHERE { ?person <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> .?person <http://www.w3.org/2002/07/owl#sameAs> ?wd . SERVICE SILENT <https://query.wikidata.org/sparql> { ?wd <http://www.wikidata.org/prop/direct/P569> ?born .?wd <http://www.wikidata.org/prop/direct/P31> <http://www.wikidata.org/entity/Q5> . } FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/")) }

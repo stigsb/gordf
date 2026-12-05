@@ -1,0 +1,2 @@
+BASE <https://example.test/165-rdf12-reified-triple-anon-reifier.rq>
+SELECT ?x WHERE { _:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <https://data.sunstone.example/id/a> <https://w3id.org/sunstone/claim#b> <https://data.sunstone.example/id/c> )>> ._:b0 <https://w3id.org/sunstone/claim#d> ?x . }

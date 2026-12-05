@@ -1,0 +1,2 @@
+BASE <https://example.test/259-dp-regex-flags-escapes.rq>
+SELECT ?c WHERE { ?c <https://w3id.org/sunstone/claim#text> ?t . FILTER((REGEX(?t, "\\b(vote|ballot)s?\\b", "i") && !REGEX(STR(?c), "^urn:test:"))) }

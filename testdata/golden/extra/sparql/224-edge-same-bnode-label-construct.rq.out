@@ -1,0 +1,2 @@
+BASE <https://example.test/224-edge-same-bnode-label-construct.rq>
+CONSTRUCT { _:b0 ?p ?o . } WHERE { SELECT ?o ?p WHERE { _:b0 ?p ?o . } }

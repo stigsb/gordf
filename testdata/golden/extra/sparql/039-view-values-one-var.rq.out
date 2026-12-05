@@ -1,0 +1,2 @@
+BASE <https://example.test/039-view-values-one-var.rq>
+SELECT ?claim ?topic WHERE { VALUES ( ?topic ) { ( <https://data.sunstone.example/id/topic-elections> ) ( <https://data.sunstone.example/id/topic-health> ) ( <https://data.sunstone.example/id/topic-climate> )  } ?claim <https://w3id.org/sunstone/claim#about> ?topic . }

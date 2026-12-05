@@ -1,0 +1,2 @@
+BASE <https://example.test/133-lex-lang-dir.rq>
+SELECT ?p ?s WHERE { ?s ?p "مرحبا"@ar--rtl .?s ?p "hello"@en--ltr .?s ?p "x"@en-us--ltr . }

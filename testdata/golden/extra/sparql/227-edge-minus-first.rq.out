@@ -1,0 +1,2 @@
+BASE <https://example.test/227-edge-minus-first.rq>
+SELECT * WHERE {  MINUS { ?s ?p ?o . } }

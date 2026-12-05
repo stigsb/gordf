@@ -1,0 +1,2 @@
+BASE <https://example.test/042-view-values-trailing-multi.rq>
+SELECT ?claim WHERE { ?claim <https://w3id.org/sunstone/claim#lang> ?lang .?claim <https://w3id.org/sunstone/claim#score> ?s . VALUES ( ?lang ?s ) { ( "en" "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "hi" "2.5"^^<http://www.w3.org/2001/XMLSchema#decimal> ) ( "ta" "-3e2"^^<http://www.w3.org/2001/XMLSchema#double> ) ( "x" "true"^^<http://www.w3.org/2001/XMLSchema#boolean> )  } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/298-construct-with-dataset-named.rq>
+CONSTRUCT { ?s ?p ?o . } FROM <https://data.sunstone.example/id/g2> FROM NAMED <https://data.sunstone.example/id/g1> WHERE { SELECT ?g ?o ?p ?s WHERE { GRAPH ?g { ?s ?p ?o . } } }

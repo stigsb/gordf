@@ -1,0 +1,2 @@
+BASE <https://example.test/153-form-construct-empty-template.rq>
+CONSTRUCT { } WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } }

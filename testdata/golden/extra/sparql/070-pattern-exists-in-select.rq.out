@@ -1,0 +1,2 @@
+BASE <https://example.test/070-pattern-exists-in-select.rq>
+SELECT ?claim (EXISTS { ?claim <https://w3id.org/sunstone/claim#verdict> ?v . } AS ?reviewed) WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . }

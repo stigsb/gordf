@@ -1,0 +1,2 @@
+BASE <https://example.test/088-triples-semicolons.rq>
+SELECT ?claim ?t WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> .?claim <https://w3id.org/sunstone/claim#about> ?t . }

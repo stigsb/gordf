@@ -1,0 +1,2 @@
+BASE <https://example.test/075-pattern-subquery-nested-aggregates.rq>
+SELECT (?g0 AS ?most) WHERE { {SELECT (MAX(?n) AS ?g0) WHERE { { SELECT ?topic (?g1 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g1) ?topic WHERE { ?c <https://w3id.org/sunstone/claim#about> ?topic . } GROUP BY ?topic} } } }} }

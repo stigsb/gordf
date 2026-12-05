@@ -1,0 +1,2 @@
+BASE <https://example.test/098-path-complex.rq>
+SELECT ?o ?s WHERE { ?s ((<https://w3id.org/sunstone/claim#a> / ((<https://w3id.org/sunstone/claim#b> | <https://w3id.org/sunstone/claim#c>))*))+ _:b0 . ?o (<https://w3id.org/sunstone/claim#d>)? _:b0 . }

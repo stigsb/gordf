@@ -1,0 +1,2 @@
+BASE <https://example.test/041-view-values-trailing.rq>
+SELECT ?claim ?lang WHERE { ?claim <https://w3id.org/sunstone/claim#lang> ?lang . VALUES ( ?lang ) { ( "en" ) ( "hi" ) ( "ta" )  } }

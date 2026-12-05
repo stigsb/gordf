@@ -1,0 +1,2 @@
+BASE <https://example.test/162-rdf12-triple-term-nested.rq>
+SELECT ?r WHERE { ?r <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( <https://data.sunstone.example/id/a> <https://w3id.org/sunstone/claim#says> <<( <https://data.sunstone.example/id/b> <https://w3id.org/sunstone/claim#p> "x"@en )>> )>> . }

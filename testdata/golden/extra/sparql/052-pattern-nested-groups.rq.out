@@ -1,0 +1,2 @@
+BASE <https://example.test/052-pattern-nested-groups.rq>
+SELECT ?l ?o ?p ?s WHERE { ?s ?p ?o .?s <http://www.w3.org/2000/01/rdf-schema#label> ?l . }

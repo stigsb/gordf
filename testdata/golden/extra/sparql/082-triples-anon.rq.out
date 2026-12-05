@@ -1,0 +1,2 @@
+BASE <https://example.test/082-triples-anon.rq>
+SELECT ?claim WHERE { ?claim <https://w3id.org/sunstone/claim#assertedBy> _:b0 ._:b1 <https://w3id.org/sunstone/claim#reviews> ?claim . }

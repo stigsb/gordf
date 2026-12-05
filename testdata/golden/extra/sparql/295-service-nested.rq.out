@@ -1,0 +1,2 @@
+BASE <https://example.test/295-service-nested.rq>
+SELECT ?o ?p ?q ?r ?s WHERE { SERVICE <http://a.example/sparql> { ?s ?p ?o . SERVICE SILENT <http://b.example/sparql> { ?o ?q ?r . } } }

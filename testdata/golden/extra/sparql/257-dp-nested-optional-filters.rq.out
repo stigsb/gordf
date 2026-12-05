@@ -1,0 +1,2 @@
+BASE <https://example.test/257-dp-nested-optional-filters.rq>
+SELECT ?a ?b ?c ?d WHERE { ?a <https://w3id.org/sunstone/claim#p> ?b . OPTIONAL { ?b <https://w3id.org/sunstone/claim#q> ?c . OPTIONAL { ?c <https://w3id.org/sunstone/claim#r> ?d . FILTER((?d > ?b)) } FILTER(!(?c = ?a)) } FILTER((BOUND(?c) || !BOUND(?d))) }

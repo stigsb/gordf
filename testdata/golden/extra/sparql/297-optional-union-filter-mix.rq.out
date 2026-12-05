@@ -1,0 +1,2 @@
+BASE <https://example.test/297-optional-union-filter-mix.rq>
+SELECT ?l ?s ?sx ?x ?y WHERE { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . { ?s <https://w3id.org/sunstone/claim#a> ?x . } UNION { ?s <https://w3id.org/sunstone/claim#b> ?x . } OPTIONAL { ?x <http://www.w3.org/2000/01/rdf-schema#label> ?l . } MINUS { ?s <https://w3id.org/sunstone/claim#c> ?x . } BIND(STR(?x) AS ?sx) ?x <https://w3id.org/sunstone/claim#d> ?y . FILTER(BOUND(?l)) }

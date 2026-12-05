@@ -1,0 +1,2 @@
+BASE <https://example.test/221-edge-projection-uses-projected.rq>
+SELECT ?x (?x AS ?y) WHERE { ?s ?p ?o . BIND(?o AS ?x) }

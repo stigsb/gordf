@@ -1,0 +1,2 @@
+BASE <https://example.test/237-dp-dataset-search.rq>
+SELECT ?dataset ?title (?g0 AS ?keywords) WHERE { {SELECT (GROUP_CONCAT(DISTINCT ?kw; SEPARATOR = "|") AS ?g0) ?dataset ?title WHERE { ?dataset <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .?dataset <http://purl.org/dc/terms/title> ?title . OPTIONAL { ?dataset <http://www.w3.org/ns/dcat#keyword> ?kw . } FILTER((CONTAINS(LCASE(STR(?title)), "election") || EXISTS { ?dataset <http://www.w3.org/ns/dcat#keyword> "elections"@en . })) } GROUP BY ?dataset ?title} } ORDER BY ASC(?title)

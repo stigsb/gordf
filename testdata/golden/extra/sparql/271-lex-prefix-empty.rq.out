@@ -1,0 +1,2 @@
+BASE <https://example.test/271-lex-prefix-empty.rq>
+SELECT * WHERE { <http://example.org/s> <http://example.org/p> <http://example.org/> .<http://example.org/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.org/C> . }

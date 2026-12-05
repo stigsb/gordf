@@ -1,0 +1,2 @@
+BASE <https://example.test/248-dp-top-n-per-group.rq>
+SELECT ?topic ?claim ?score WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic .?claim <https://w3id.org/sunstone/claim#score> ?score . { SELECT ?topic (?g0 AS ?max) WHERE { {SELECT (MAX(?s) AS ?g0) ?topic WHERE { ?c <https://w3id.org/sunstone/claim#about> ?topic .?c <https://w3id.org/sunstone/claim#score> ?s . } GROUP BY ?topic} } } FILTER((?score = ?max)) }

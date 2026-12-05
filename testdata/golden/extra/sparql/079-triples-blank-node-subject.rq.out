@@ -1,0 +1,2 @@
+BASE <https://example.test/079-triples-blank-node-subject.rq>
+SELECT ?name WHERE { _:b0 <https://schema.org/name> ?name ._:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Person> ._:b0 <https://schema.org/affiliation> <https://data.sunstone.example/id/org-1> . }

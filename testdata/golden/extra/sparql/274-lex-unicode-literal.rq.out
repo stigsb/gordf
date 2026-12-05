@@ -1,0 +1,2 @@
+BASE <https://example.test/274-lex-unicode-literal.rq>
+SELECT ?p ?q ?s WHERE { ?s ?p "Ελληνικά 日本語 हिन्दी தமிழ் 🎉" .?s ?q "🎉" . }

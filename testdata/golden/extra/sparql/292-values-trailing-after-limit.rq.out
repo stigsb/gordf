@@ -1,0 +1,2 @@
+BASE <https://example.test/292-values-trailing-after-limit.rq>
+SELECT ?x WHERE { ?x ?p ?o . VALUES ( ?x ) { ( <http://example.org/a> ) ( <http://example.org/b> )  } } LIMIT 5

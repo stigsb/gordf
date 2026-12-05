@@ -1,0 +1,2 @@
+BASE <https://example.test/033-view-limit-zero-leading.rq>
+SELECT ?claim WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } LIMIT 7

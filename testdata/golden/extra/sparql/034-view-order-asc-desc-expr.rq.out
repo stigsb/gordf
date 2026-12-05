@@ -1,0 +1,2 @@
+BASE <https://example.test/034-view-order-asc-desc-expr.rq>
+SELECT ?claim ?score WHERE { ?claim <https://w3id.org/sunstone/claim#score> ?score . } ORDER BY ASC(?score) DESC(STRLEN(STR(?claim))) ASC(?score * -"1"^^<http://www.w3.org/2001/XMLSchema#integer>) ASC(<http://www.w3.org/2001/XMLSchema#integer>(?score))

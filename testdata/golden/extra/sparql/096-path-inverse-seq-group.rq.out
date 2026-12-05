@@ -1,0 +1,2 @@
+BASE <https://example.test/096-path-inverse-seq-group.rq>
+SELECT ?a ?b ?c WHERE { ?b <https://w3id.org/sunstone/claim#p> _:b0 ._:b0 <https://w3id.org/sunstone/claim#q> ?a ._:b1 <https://w3id.org/sunstone/claim#p> ?a ._:b1 <https://w3id.org/sunstone/claim#q> ?c . }

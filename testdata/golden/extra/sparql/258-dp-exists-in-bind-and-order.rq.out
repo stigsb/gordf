@@ -1,0 +1,2 @@
+BASE <https://example.test/258-dp-exists-in-bind-and-order.rq>
+SELECT ?c (EXISTS { ?r <https://w3id.org/sunstone/claim#reviews> ?c . } AS ?hasReview) WHERE { ?c <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . } ORDER BY DESC(?hasReview) ASC(?c)

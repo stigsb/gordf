@@ -1,0 +1,2 @@
+BASE <https://example.test/256-dp-describe-claim.rq>
+DESCRIBE * WHERE { SELECT ?claim ?source WHERE { ?claim <https://w3id.org/sunstone/claim#id> "C-2026-0042" .?claim <http://www.w3.org/ns/prov#wasDerivedFrom> ?source . } }

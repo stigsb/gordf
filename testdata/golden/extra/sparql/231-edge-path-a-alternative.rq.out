@@ -1,0 +1,2 @@
+BASE <https://example.test/231-edge-path-a-alternative.rq>
+SELECT ?o ?s WHERE { ?s (<http://www.w3.org/1999/02/22-rdf-syntax-ns#type> | <http://www.w3.org/2000/01/rdf-schema#subClassOf>) ?o . }

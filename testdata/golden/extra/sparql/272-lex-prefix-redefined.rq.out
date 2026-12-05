@@ -1,0 +1,2 @@
+BASE <https://example.test/272-lex-prefix-redefined.rq>
+SELECT ?o WHERE { <http://example.org/one/s> <http://example.org/one/p> ?o . }

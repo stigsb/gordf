@@ -1,0 +1,2 @@
+BASE <https://example.test/074-pattern-subquery-values.rq>
+SELECT ?s WHERE { { SELECT ?s WHERE { ?s ?p ?o . VALUES ( ?o ) { ( "1"^^<http://www.w3.org/2001/XMLSchema#integer> ) ( "2"^^<http://www.w3.org/2001/XMLSchema#integer> )  } } } }

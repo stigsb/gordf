@@ -1,0 +1,2 @@
+BASE <https://example.test/288-agg-group-by-multiple-expr.rq>
+SELECT ?y ?m (?g0 AS ?n) WHERE { {SELECT (COUNT(*) AS ?g0) ?y ?m ?g1 WHERE { ?c <http://purl.org/dc/terms/date> ?d . BIND(YEAR(?d) AS ?y) BIND(MONTH(?d) AS ?m) BIND(DAY(?d) AS ?g1) } GROUP BY ?y ?m ?g1} }

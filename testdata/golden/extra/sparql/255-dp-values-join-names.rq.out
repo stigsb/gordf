@@ -1,0 +1,2 @@
+BASE <https://example.test/255-dp-values-join-names.rq>
+SELECT ?name ?claim WHERE { VALUES ( ?name ?org ) { ( "Weidong Yang" UNDEF ) ( "Paco Nathan" <https://data.sunstone.example/id/org-derwen> ) ( "Friedrich Lindenberg" <https://data.sunstone.example/id/org-opensanctions> )  } ?person <https://schema.org/name> ?name . OPTIONAL { ?person <https://schema.org/affiliation> ?org . } ?claim <https://w3id.org/sunstone/claim#assertedBy> ?person . }

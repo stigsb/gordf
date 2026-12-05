@@ -1,0 +1,2 @@
+BASE <https://example.test/111-lex-select-no-space.rq>
+SELECT ?s WHERE { ?s ?p ?o . }

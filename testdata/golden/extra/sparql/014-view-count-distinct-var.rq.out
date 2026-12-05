@@ -1,0 +1,2 @@
+BASE <https://example.test/014-view-count-distinct-var.rq>
+SELECT ?topic (?g0 AS ?claims) WHERE { {SELECT (COUNT(DISTINCT ?claim) AS ?g0) ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . } GROUP BY ?topic} }

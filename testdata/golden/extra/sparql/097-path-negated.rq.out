@@ -1,0 +1,2 @@
+BASE <https://example.test/097-path-negated.rq>
+SELECT ?o ?o2 ?o3 ?o4 ?o5 ?o6 ?s WHERE { ?s !(<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>) ?o . ?s !(<http://www.w3.org/1999/02/22-rdf-syntax-ns#type> | <http://www.w3.org/2000/01/rdf-schema#label>) ?o2 . ?o3 !(<https://w3id.org/sunstone/claim#p>) ?s . ?s (!(<https://w3id.org/sunstone/claim#q>) | ^(!(<https://w3id.org/sunstone/claim#p> | <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>))) ?o4 . ?s !(<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>) ?o5 . ?o6 !(<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>) ?s . }

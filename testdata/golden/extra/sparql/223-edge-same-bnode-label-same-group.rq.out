@@ -1,0 +1,2 @@
+BASE <https://example.test/223-edge-same-bnode-label-same-group.rq>
+SELECT ?o ?p ?q ?r WHERE { _:b0 ?p ?o ._:b0 ?q ?r . }

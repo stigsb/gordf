@@ -1,0 +1,2 @@
+BASE <https://example.test/073-pattern-subquery-distinct.rq>
+SELECT DISTINCT ?s WHERE { { SELECT ?s WHERE { ?s ?p ?o . } } }

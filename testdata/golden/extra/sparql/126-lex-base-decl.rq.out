@@ -1,0 +1,2 @@
+BASE <http://example.org/base/dir/>
+SELECT * WHERE { <http://example.org/base/dir/s> <http://example.org/base/dir/p> <http://example.org/base/o> . }

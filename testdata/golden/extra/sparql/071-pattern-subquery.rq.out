@@ -1,0 +1,2 @@
+BASE <https://example.test/071-pattern-subquery.rq>
+SELECT ?topic ?n ?label WHERE { { SELECT ?topic (?g0 AS ?n) WHERE { {SELECT (COUNT(?claim) AS ?g0) ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . } GROUP BY ?topic} } ORDER BY DESC(?n) LIMIT 5 } ?topic <http://www.w3.org/2004/02/skos/core#prefLabel> ?label . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/105-path-space-before-mod.rq>
+SELECT ?o ?p ?s WHERE { ?s (<https://w3id.org/sunstone/claim#a>)* ?o . ?s (<https://w3id.org/sunstone/claim#b>)+ ?p . }

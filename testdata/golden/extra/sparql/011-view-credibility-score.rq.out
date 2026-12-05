@@ -1,0 +1,2 @@
+BASE <https://example.test/011-view-credibility-score.rq>
+SELECT ?claim (?g0 AS ?credibility) (?g1 AS ?reviews) WHERE { {SELECT (AVG(?score) AS ?g0) (COUNT(?review) AS ?g1) ?claim WHERE { ?review <https://w3id.org/sunstone/claim#reviews> ?claim .?review <https://w3id.org/sunstone/claim#score> ?score . } GROUP BY ?claim} FILTER((?g1 >= "3"^^<http://www.w3.org/2001/XMLSchema#integer>)) } ORDER BY DESC(?credibility)

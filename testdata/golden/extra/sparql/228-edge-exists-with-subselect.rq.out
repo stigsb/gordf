@@ -1,0 +1,2 @@
+BASE <https://example.test/228-edge-exists-with-subselect.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(EXISTS { { SELECT ?s WHERE { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?t . } } }) }

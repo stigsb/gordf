@@ -1,0 +1,2 @@
+BASE <https://example.test/124-lex-iri-escapes.rq>
+SELECT ?o WHERE { <http://example.org/café> <http://example.org/😀> ?o . }

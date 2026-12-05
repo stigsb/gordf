@@ -1,0 +1,2 @@
+BASE <https://example.test/170-rdf12-annotation-path.rq>
+SELECT ?d ?o ?s WHERE { _:b0 <https://w3id.org/sunstone/claim#b> _:b1 ._:b1 <https://w3id.org/sunstone/claim#c> ?d ._:b0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#reifies> <<( ?s <https://w3id.org/sunstone/claim#a> ?o )>> .?s <https://w3id.org/sunstone/claim#a> ?o . }

@@ -1,0 +1,2 @@
+BASE <https://example.test/120-lex-long-strings.rq>
+SELECT ?s WHERE { ?s <https://w3id.org/sunstone/claim#text> "A long claim with \"quotes\", \"\"double quotes\"\" and\na newline, a tab\tand a backslash escape \\ and é." .?s <https://w3id.org/sunstone/claim#note> "It's \"fine\" with ''two'' apostrophes" . }

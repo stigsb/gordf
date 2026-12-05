@@ -1,0 +1,2 @@
+BASE <https://example.test/230-edge-ask-values-groupby.rq>
+ASK WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . VALUES ( ?s ) { ( <http://example.org/a> )  } } }

@@ -1,0 +1,2 @@
+BASE <https://example.test/027-view-group-by-var-as.rq>
+SELECT ?d (?g0 AS ?n) WHERE { {SELECT (COUNT(*) AS ?g0) ?d WHERE { ?claim <http://purl.org/dc/terms/date> ?d . } GROUP BY ?d} }

@@ -1,0 +1,2 @@
+BASE <https://example.test/021-view-aggregate-expression.rq>
+SELECT ?topic (?g0 / ?g1 AS ?mean) WHERE { {SELECT (SUM(?w) AS ?g0) (COUNT(?w) AS ?g1) ?topic WHERE { ?c <https://w3id.org/sunstone/claim#about> ?topic .?c <https://w3id.org/sunstone/claim#weight> ?w . } GROUP BY ?topic} }

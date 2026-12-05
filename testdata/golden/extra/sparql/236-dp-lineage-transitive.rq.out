@@ -1,0 +1,2 @@
+BASE <https://example.test/236-dp-lineage-transitive.rq>
+SELECT DISTINCT ?upstream WHERE { <https://data.sunstone.example/id/dataset/election-claims-v3> (<http://www.w3.org/ns/prov#wasDerivedFrom>)+ ?upstream . ?upstream <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> . }

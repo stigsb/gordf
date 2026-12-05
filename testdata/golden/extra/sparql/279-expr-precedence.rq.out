@@ -1,0 +1,2 @@
+BASE <https://example.test/279-expr-precedence.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(((?a || (?b && ?c)) || (!?d && (?e || ?f)))) }

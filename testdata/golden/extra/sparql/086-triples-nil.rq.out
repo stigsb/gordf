@@ -1,0 +1,2 @@
+BASE <https://example.test/086-triples-nil.rq>
+SELECT ?x ?y WHERE { ?x <https://w3id.org/sunstone/claim#list> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .<http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> <https://w3id.org/sunstone/claim#empty> ?y . }

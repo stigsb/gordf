@@ -1,0 +1,2 @@
+BASE <https://example.test/282-expr-not-in-spacing.rq>
+SELECT ?o ?p ?s WHERE { ?s ?p ?o . FILTER(!(?o IN ("1"^^<http://www.w3.org/2001/XMLSchema#integer>, "2"^^<http://www.w3.org/2001/XMLSchema#integer>))) }

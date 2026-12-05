@@ -1,0 +1,2 @@
+BASE <https://example.test/293-values-with-group.rq>
+SELECT ?t (?g0 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g0) ?t WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} VALUES ( ?t ) { ( <https://data.sunstone.example/id/t1> )  } }

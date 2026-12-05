@@ -1,0 +1,2 @@
+BASE <https://example.test/036-view-bind-if-coalesce.rq>
+SELECT ?claim (IF((?v = "false"), "debunked", IF(BOUND(?verdict), ?v, "pending")) AS ?status) WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . OPTIONAL { ?claim <https://w3id.org/sunstone/claim#verdict> ?verdict . } BIND(COALESCE(?verdict, "unreviewed") AS ?v) }

@@ -1,0 +1,2 @@
+BASE <https://example.test/139-fn-term.rq>
+SELECT ?b1 ?b2 ?dt ?iri ?lang ?o ?p ?s ?str ?tagged ?typed ?uri WHERE { ?s ?p ?o . BIND(STR(?o) AS ?str) BIND(LANG(?o) AS ?lang) BIND(DATATYPE(?o) AS ?dt) BIND(IRI(CONCAT("http://example.org/", ?str)) AS ?iri) BIND(IRI("x") AS ?uri) BIND(BNODE() AS ?b1) BIND(BNODE(?str) AS ?b2) BIND(STRDT(?str, <http://www.w3.org/2001/XMLSchema#string>) AS ?typed) BIND(STRLANG(?str, "en") AS ?tagged) FILTER((((((isIRI(?s) && isIRI(?p)) && !isBLANK(?o)) && isLITERAL(?o)) && isNUMERIC(?o)) && sameTerm(?s, ?s))) }

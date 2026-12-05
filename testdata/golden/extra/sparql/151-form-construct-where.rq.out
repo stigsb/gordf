@@ -1,0 +1,2 @@
+BASE <https://example.test/151-form-construct-where.rq>
+CONSTRUCT { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> . ?claim <https://w3id.org/sunstone/claim#about> ?topic . } WHERE { SELECT ?claim ?topic WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> .?claim <https://w3id.org/sunstone/claim#about> ?topic . } }

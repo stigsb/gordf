@@ -1,0 +1,2 @@
+BASE <https://example.test/229-edge-select-dataset-spacing.rq>
+SELECT DISTINCT ?s  FROM <http://example.org/g> WHERE { ?s ?p ?o . } LIMIT 1

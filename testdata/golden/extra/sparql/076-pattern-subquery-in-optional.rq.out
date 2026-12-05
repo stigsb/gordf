@@ -1,0 +1,2 @@
+BASE <https://example.test/076-pattern-subquery-in-optional.rq>
+SELECT ?n ?t WHERE { ?t <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> . OPTIONAL { { SELECT ?t (?g0 AS ?n) WHERE { {SELECT (COUNT(?c) AS ?g0) ?t WHERE { ?c <https://w3id.org/sunstone/claim#about> ?t . } GROUP BY ?t} } } } }

@@ -1,0 +1,3 @@
+PREFIX ex.v1: <http://example.org/v1/>
+PREFIX e-x_2: <http://example.org/2/>
+SELECT * WHERE { ex.v1:s e-x_2:p ex.v1:o }

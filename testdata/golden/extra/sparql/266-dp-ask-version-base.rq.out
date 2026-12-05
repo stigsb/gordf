@@ -1,0 +1,2 @@
+BASE <https://data.sunstone.example/>
+ASK WHERE { SELECT * WHERE { <https://data.sunstone.example/id/claim-1> <https://w3id.org/sunstone/claim#about> <https://data.sunstone.example/id/topic-elections> . } }

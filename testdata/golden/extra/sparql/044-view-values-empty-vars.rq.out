@@ -1,0 +1,2 @@
+BASE <https://example.test/044-view-values-empty-vars.rq>
+SELECT * WHERE { VALUES ( ) { ( ) ( )  } }

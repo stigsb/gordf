@@ -46,6 +46,7 @@ gen w3c "$W3C" "$BASE_W3C" \( -path './rdf/rdf1[12]/rdf-turtle/*' -o -path './rd
   -o -path './rdf/rdf1[12]/rdf-xml/*' \
   -o -path './sparql/sparql1[012]/*.rq' \)
 gen oxigraph testdata/oxigraph-tests "$BASE_OXI" -path '*'
+rm -rf "$OUT/extra/sparql"; gen extra/sparql testdata/sparql-extra https://example.test/ -name '*.rq'
 echo "accepted: $(find "$OUT" -name '*.out' | wc -l)  rejected: $(find "$OUT" -name '*.err' | wc -l)"
 
 # Unit-level results for the langtag and rdf packages.

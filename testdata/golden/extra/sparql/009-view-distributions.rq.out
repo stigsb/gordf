@@ -1,0 +1,2 @@
+BASE <https://example.test/009-view-distributions.rq>
+SELECT ?dataset ?dist ?format ?url WHERE { ?dataset <http://www.w3.org/ns/dcat#distribution> ?dist .?dist <http://www.w3.org/ns/dcat#mediaType> ?format .?dist <http://www.w3.org/ns/dcat#downloadURL> ?url . FILTER((?format IN ("text/csv", "application/parquet", "application/json"))) }

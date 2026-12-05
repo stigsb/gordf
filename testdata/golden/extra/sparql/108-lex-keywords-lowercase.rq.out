@@ -1,0 +1,2 @@
+BASE <https://example.test/108-lex-keywords-lowercase.rq>
+SELECT DISTINCT ?s WHERE { ?s <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> ?o . OPTIONAL { ?s <http://www.w3.org/2000/01/rdf-schema#label> ?l . } FILTER(BOUND(?l)) } ORDER BY DESC(?s) LIMIT 5

@@ -1,0 +1,2 @@
+BASE <https://example.test/013-view-count-distinct-star.rq>
+SELECT (?g0 AS ?n) WHERE { {SELECT (COUNT(DISTINCT *) AS ?g0) WHERE { ?s <https://w3id.org/sunstone/claim#about> ?o . }} }

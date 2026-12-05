@@ -1,0 +1,2 @@
+BASE <https://example.test/156-form-construct-bnode-template.rq>
+CONSTRUCT { _:b0 <https://w3id.org/sunstone/claim#of> ?s . _:b0 <https://w3id.org/sunstone/claim#val> ?o . } WHERE { SELECT ?o ?p ?s WHERE { ?s ?p ?o . } }

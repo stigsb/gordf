@@ -1,0 +1,2 @@
+BASE <https://example.test/028-view-group-no-aggregate.rq>
+SELECT ?topic WHERE { {SELECT ?topic WHERE { ?claim <https://w3id.org/sunstone/claim#about> ?topic . } GROUP BY ?topic} }

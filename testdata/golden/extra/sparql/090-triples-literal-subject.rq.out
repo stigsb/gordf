@@ -1,0 +1,2 @@
+BASE <https://example.test/090-triples-literal-subject.rq>
+SELECT ?o ?p WHERE { "literal" ?p ?o ."42"^^<http://www.w3.org/2001/XMLSchema#integer> ?p ?o ."true"^^<http://www.w3.org/2001/XMLSchema#boolean> ?p ?o . }

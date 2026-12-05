@@ -1,0 +1,27 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX schema: <https://schema.org/>
+PREFIX cla: <https://w3id.org/sunstone/claim#>
+PREFIX ss: <https://data.sunstone.example/id/>
+# View: claim counts per language and topic, for the AI & Democracy dashboard.
+SELECT ?lang ?topicLabel (COUNT(DISTINCT ?claim) AS ?claims) (SAMPLE(?text) AS ?example)
+FROM <https://data.sunstone.example/graph/claims>
+WHERE {
+  ?claim a cla:Claim ;
+         cla:lang ?lang ;
+         cla:text ?text ;
+         cla:about ?topic .
+  ?topic skos:prefLabel ?topicLabel .
+  FILTER(lang(?topicLabel) = "en")
+  FILTER(?lang IN ("en", "hi", "ta"))
+}
+GROUP BY ?lang ?topicLabel
+HAVING (COUNT(DISTINCT ?claim) > 0)
+ORDER BY ?lang DESC(?claims)
+LIMIT 500

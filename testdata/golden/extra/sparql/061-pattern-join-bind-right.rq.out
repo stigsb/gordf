@@ -1,0 +1,2 @@
+BASE <https://example.test/061-pattern-join-bind-right.rq>
+SELECT ?o ?one ?p ?q ?r ?s WHERE { ?s ?p ?o . { ?s ?q ?r . BIND("1"^^<http://www.w3.org/2001/XMLSchema#integer> AS ?one) } }

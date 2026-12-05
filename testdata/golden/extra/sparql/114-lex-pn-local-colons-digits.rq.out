@@ -1,0 +1,2 @@
+BASE <https://example.test/114-lex-pn-local-colons-digits.rq>
+SELECT * WHERE { <http://example.org/ns/123> <http://example.org/ns/a:b:c> <http://example.org/default/local> .<http://example.org/default/> <http://example.org/default/p> <http://example.org/default/:> .<http://example.org/ns/_under> <http://example.org/ns/a.b> <http://example.org/ns/x> . }

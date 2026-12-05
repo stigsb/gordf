@@ -1,0 +1,2 @@
+BASE <https://example.test/116-lex-pn-prefix-dots.rq>
+SELECT * WHERE { <http://example.org/v1/s> <http://example.org/2/p> <http://example.org/v1/o> . }

@@ -1,0 +1,4 @@
+VERSION "1.2"
+BASE <https://data.sunstone.example/>
+PREFIX cla: <https://w3id.org/sunstone/claim#>
+ASK { <id/claim-1> cla:about <id/topic-elections> }

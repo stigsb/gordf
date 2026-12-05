@@ -1,0 +1,2 @@
+BASE <https://example.test/150-form-construct.rq>
+CONSTRUCT { _:b0 <https://schema.org/name> ?who . ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://schema.org/Claim> . ?claim <https://schema.org/text> ?text . ?claim <https://schema.org/author> _:b0 . } WHERE { SELECT ?claim ?text ?who WHERE { ?claim <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/sunstone/claim#Claim> .?claim <https://w3id.org/sunstone/claim#text> ?text .?claim <https://w3id.org/sunstone/claim#assertedBy> _:b1 ._:b1 <https://schema.org/name> ?who . } }
