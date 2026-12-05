@@ -16,6 +16,7 @@
 //!
 //! Parse errors print the error to stderr and exit with status 1.
 
+mod ttl;
 mod units;
 
 use oxrdf::{BlankNode, GraphName, NamedOrBlankNode, Quad, Term, Triple};
@@ -234,6 +235,7 @@ fn main() {
     if args.first().map(String::as_str) == Some("units") {
         return units::run();
     }
+    if args.first().map(String::as_str) == Some("serialize") { return ttl::run(&args[1..]); }
     let mut input = Vec::new();
     io::stdin()
         .read_to_end(&mut input)
